@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -20,7 +20,8 @@
     "Why your nose gets crusty and how to clear it safely",
     "Nasal polyps: symptoms and what they mean",
     "Dry nose caused by antihistamines and allergy medicine",
-    "The nasal microbiome: what scientists are learning"
+    "The nasal microbiome: what scientists are learning",
+    "Dry nose and nosebleeds at high altitude and in the desert"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -33,11 +34,13 @@
     "openverse:70ffea62-0ae6-4e5f-a90c-49c6d4f6694c",
     "openverse:5229b018-4445-480d-88bf-634c8bd42a84",
     "openverse:a46308bd-ec97-4b56-960b-a43542546efc",
-    "openverse:86f5759a-5436-4985-9465-f0c2e93247a0"
+    "openverse:86f5759a-5436-4985-9465-f0c2e93247a0",
+    "openverse:07cb117a-aead-4d07-8918-f7be22b6491a",
+    "openverse:5a3c5a61-b98a-40ed-92e3-cdf57b2615f2"
   ],
   "lastPost": {
-    "date": "2026-11-27",
-    "slug": "nasal-microbiome-what-scientists-are-learning",
-    "topic": "The nasal microbiome: what scientists are learning"
+    "date": "2026-11-29",
+    "slug": "dry-nose-nosebleeds-high-altitude-desert",
+    "topic": "Dry nose and nosebleeds at high altitude and in the desert"
   }
 }
