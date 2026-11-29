@@ -1,5 +1,5 @@
 {
-  "slot": 1,
+  "slot": 2,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -15,7 +15,8 @@
     "Air conditioning and your sinuses",
     "Swimming, chlorine and sinus problems",
     "Deviated septum and septoplasty",
-    "Tooth pain from your sinuses: how to tell"
+    "Tooth pain from your sinuses: how to tell",
+    "The sinus microbiome: new research"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -35,11 +36,13 @@
     "openverse:9ca14cd8-3acf-4e74-8c42-74a8f950335b",
     "openverse:c316ab1a-b775-4e91-8cec-9dbf7e25e5a4",
     "openverse:2a56d716-df71-43a6-9c67-7a5ca19369fb",
-    "openverse:0714973e-5d94-415f-a1ad-b23b16fcf212"
+    "openverse:0714973e-5d94-415f-a1ad-b23b16fcf212",
+    "openverse:b450c7b1-b7e2-49f0-b8ba-62c1f8adae7c",
+    "openverse:3d49702b-2507-481b-a80a-621cbc2ac05e"
   ],
   "lastPost": {
-    "date": "2026-11-27",
-    "slug": "tooth-pain-from-sinuses-how-to-tell",
-    "topic": "Tooth pain from your sinuses: how to tell"
+    "date": "2026-11-29",
+    "slug": "sinus-microbiome-research-explained",
+    "topic": "The sinus microbiome: new research"
   }
 }

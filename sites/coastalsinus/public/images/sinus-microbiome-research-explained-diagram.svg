@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A" textLength="1070" lengthAdjust="spacingAndGlyphs">Sinus Microbiome Research: What Bacteria Studies Show So Far</text>
+  <text x="60" y="110" font-size="20" fill="#4E5E6E">Three bacterial patterns in 410 sinus swabs</text>
+
+  <!-- Header row -->
+  <rect x="270" y="135" width="283" height="65" rx="10" fill="#1F7AA3"/>
+  <rect x="563" y="135" width="283" height="65" rx="10" fill="#D9774B"/>
+  <rect x="856" y="135" width="283" height="65" rx="10" fill="#10253A"/>
+  <g fill="#FFFFFF" text-anchor="middle">
+    <text x="411.5" y="161" font-size="17">Pattern 1</text>
+    <text x="411.5" y="187" font-size="22" font-weight="bold">Corynebacterium</text>
+    <text x="704.5" y="161" font-size="17">Pattern 2</text>
+    <text x="704.5" y="187" font-size="22" font-weight="bold">Staphylococcus</text>
+    <text x="997.5" y="161" font-size="17">Pattern 3</text>
+    <text x="997.5" y="187" font-size="22" font-weight="bold">Mixed group</text>
+  </g>
+
+  <!-- Row labels -->
+  <rect x="60" y="210" width="200" height="68" rx="10" fill="#F5F0E7"/>
+  <rect x="60" y="288" width="200" height="56" rx="10" fill="#F5F0E7"/>
+  <rect x="60" y="354" width="200" height="70" rx="10" fill="#F5F0E7"/>
+  <rect x="60" y="434" width="200" height="56" rx="10" fill="#F5F0E7"/>
+  <g fill="#10253A" font-size="17" font-weight="bold">
+    <text x="74" y="250">Dominant bacteria</text>
+    <text x="74" y="322">Healthy vs diseased</text>
+    <text x="74" y="383">2024 review</text>
+    <text x="74" y="407" font-weight="normal" fill="#4E5E6E">group averages</text>
+    <text x="74" y="468">Bacterial variety</text>
+  </g>
+
+  <!-- Row 1 cells -->
+  <rect x="270" y="210" width="283" height="68" rx="10" fill="#FFFFFF"/>
+  <rect x="563" y="210" width="283" height="68" rx="10" fill="#FFFFFF"/>
+  <rect x="856" y="210" width="283" height="68" rx="10" fill="#FFFFFF"/>
+  <g fill="#10253A" text-anchor="middle">
+    <text x="411.5" y="250" font-size="20" font-weight="bold">Corynebacterium</text>
+    <text x="704.5" y="250" font-size="20" font-weight="bold">Staphylococcus</text>
+    <text x="997.5" y="237" font-size="17">Streptococcus, Haemophilus,</text>
+    <text x="997.5" y="261" font-size="17">Moraxella, Pseudomonas</text>
+  </g>
+
+  <!-- Row 2 merged -->
+  <rect x="270" y="288" width="869" height="56" rx="10" fill="#FFFFFF"/>
+  <rect x="270" y="288" width="8" height="56" rx="4" fill="#1F7AA3"/>
+  <text x="704.5" y="322" font-size="20" font-weight="bold" fill="#10253A" text-anchor="middle">About equally common in healthy and diseased sinuses</text>
+
+  <!-- Row 3 -->
+  <rect x="270" y="354" width="283" height="70" rx="10" fill="#FFFFFF"/>
+  <rect x="563" y="354" width="283" height="70" rx="10" fill="#FFFFFF"/>
+  <rect x="856" y="354" width="283" height="70" rx="10" fill="#FFFFFF"/>
+  <g text-anchor="middle" font-size="17">
+    <text x="411.5" y="383" fill="#1F7AA3" font-weight="bold">More common in</text>
+    <text x="411.5" y="407" fill="#1F7AA3" font-weight="bold">healthy people</text>
+    <text x="704.5" y="383" fill="#D9774B" font-weight="bold">More common in</text>
+    <text x="704.5" y="407" fill="#D9774B" font-weight="bold">chronic sinusitis (CRS)</text>
+    <text x="997.5" y="383" fill="#4E5E6E">No finding described</text>
+    <text x="997.5" y="407" fill="#4E5E6E">in this review</text>
+  </g>
+
+  <!-- Row 4 merged -->
+  <rect x="270" y="434" width="869" height="56" rx="10" fill="#FFFFFF"/>
+  <rect x="270" y="434" width="8" height="56" rx="4" fill="#D9774B"/>
+  <text x="704.5" y="468" font-size="20" font-weight="bold" fill="#10253A" text-anchor="middle">Studies conflict on whether variety differs in CRS</text>
+
+  <!-- Takeaway banner -->
+  <rect x="60" y="508" width="1079" height="76" rx="14" fill="#10253A"/>
+  <rect x="60" y="508" width="12" height="76" rx="6" fill="#D9774B"/>
+  <text x="96" y="540" font-size="20" font-weight="bold" fill="#FFFFFF">No paper shows that changing sinus bacteria helps people</text>
+  <text x="96" y="566" font-size="20" fill="#D8CFBE">with sinus problems, whether by probiotics or anything else.</text>
+
+  <text x="60" y="614" font-size="17" fill="#4E5E6E">Sources: Bassiouni et al. 2020 (410 swabs); 2024 narrative review.</text>
+</svg>
