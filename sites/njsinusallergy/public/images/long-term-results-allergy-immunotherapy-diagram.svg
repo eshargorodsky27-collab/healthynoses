@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+<text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A" textLength="1040" lengthAdjust="spacingAndGlyphs">Long-Term Results of Allergy Immunotherapy: 9-Year Study</text>
+<text x="60" y="110" font-size="20" fill="#5A6455">Drop in prescriptions over 9 years, 11,036 children</text>
+
+<rect x="60" y="134" width="22" height="22" rx="4" fill="#C98A12"/>
+<text x="92" y="152" font-size="18" fill="#1E2A1A">Drop in comparison group</text>
+<rect x="400" y="134" width="22" height="22" rx="4" fill="#4F7F23"/>
+<text x="432" y="152" font-size="18" fill="#1E2A1A">Extra drop with immunotherapy</text>
+
+<line x1="400" y1="174" x2="400" y2="480" stroke="#5A6455" stroke-width="2"/>
+
+<text x="60" y="205" font-size="18" font-weight="bold" fill="#1E2A1A">Allergic rhinitis medicine</text>
+<text x="60" y="225" font-size="17" fill="#5A6455">all children</text>
+<rect x="400" y="185" width="549" height="44" fill="#C98A12"/>
+<rect x="949" y="185" width="81" height="44" fill="#4F7F23"/>
+<text x="416" y="214" font-size="20" font-weight="bold" fill="#1E2A1A">61%</text>
+<text x="989" y="214" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+9%</text>
+
+<text x="60" y="285" font-size="18" font-weight="bold" fill="#1E2A1A">Asthma medicine</text>
+<text x="60" y="305" font-size="17" fill="#5A6455">children with asthma</text>
+<rect x="400" y="265" width="432" height="44" fill="#C98A12"/>
+<rect x="832" y="265" width="189" height="44" fill="#4F7F23"/>
+<text x="416" y="294" font-size="20" font-weight="bold" fill="#1E2A1A">48%</text>
+<text x="926" y="294" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+21%</text>
+
+<text x="60" y="365" font-size="18" font-weight="bold" fill="#1E2A1A">Severe asthma attacks</text>
+<text x="60" y="385" font-size="17" fill="#5A6455">children with asthma</text>
+<rect x="400" y="345" width="324" height="44" fill="#C98A12"/>
+<rect x="724" y="345" width="189" height="44" fill="#4F7F23"/>
+<text x="416" y="374" font-size="20" font-weight="bold" fill="#1E2A1A">36%</text>
+<text x="818" y="374" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+21%</text>
+
+<text x="60" y="445" font-size="18" font-weight="bold" fill="#1E2A1A">New oral steroid prescriptions</text>
+<text x="60" y="465" font-size="17" fill="#5A6455">children with asthma</text>
+<rect x="400" y="425" width="369" height="44" fill="#C98A12"/>
+<rect x="769" y="425" width="297" height="44" fill="#4F7F23"/>
+<text x="416" y="454" font-size="20" font-weight="bold" fill="#1E2A1A">41%</text>
+<text x="917" y="454" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">+33%</text>
+
+<rect x="60" y="505" width="530" height="86" rx="12" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="2"/>
+<text x="80" y="534" font-size="18" font-weight="bold" fill="#4F7F23">Younger children gained more</text>
+<text x="80" y="558" font-size="17" fill="#1E2A1A">Allergy medicine drop was larger at ages 0-11</text>
+<text x="80" y="579" font-size="17" fill="#5A6455">than at ages 12-17 (authors' interpretation)</text>
+
+<rect x="610" y="505" width="530" height="86" rx="12" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="2"/>
+<text x="630" y="534" font-size="18" font-weight="bold" fill="#C98A12">Read with care</text>
+<text x="630" y="558" font-size="17" fill="#1E2A1A">Observational; tracked prescriptions, not symptoms.</text>
+<text x="630" y="579" font-size="17" fill="#5A6455">Several authors work for an immunotherapy maker.</text>
+
+<text x="60" y="618" font-size="17" fill="#5A6455">Source: Woehlk et al., Allergy 2025 (REACT project)</text>
+</svg>

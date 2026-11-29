@@ -1,5 +1,5 @@
 {
-  "slot": 1,
+  "slot": 2,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -16,7 +16,8 @@
     "Saline rinses for allergies and sinus congestion",
     "When does a sinus infection need antibiotics?",
     "Mold allergy after rain, storms and flooding",
-    "Grass pollen allergies in late spring and early summer"
+    "Grass pollen allergies in late spring and early summer",
+    "Long-term results of allergy immunotherapy"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -34,8 +35,8 @@
     "openverse:f942fa7f-6b7c-489b-970a-03ed279882c1"
   ],
   "lastPost": {
-    "date": "2026-11-27",
-    "slug": "grass-pollen-allergy-nj-late-spring-summer",
-    "topic": "Grass pollen allergies in late spring and early summer"
+    "date": "2026-11-29",
+    "slug": "long-term-results-allergy-immunotherapy",
+    "topic": "Long-term results of allergy immunotherapy"
   }
 }
