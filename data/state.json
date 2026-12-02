@@ -1,5 +1,5 @@
 {
-  "slot": 3,
+  "slot": 0,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -21,7 +21,8 @@
     "Nasal polyps: symptoms and what they mean",
     "Dry nose caused by antihistamines and allergy medicine",
     "The nasal microbiome: what scientists are learning",
-    "Dry nose and nosebleeds at high altitude and in the desert"
+    "Dry nose and nosebleeds at high altitude and in the desert",
+    "Nose pressure and congestion on flights"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -36,11 +37,13 @@
     "openverse:a46308bd-ec97-4b56-960b-a43542546efc",
     "openverse:86f5759a-5436-4985-9465-f0c2e93247a0",
     "openverse:07cb117a-aead-4d07-8918-f7be22b6491a",
-    "openverse:5a3c5a61-b98a-40ed-92e3-cdf57b2615f2"
+    "openverse:5a3c5a61-b98a-40ed-92e3-cdf57b2615f2",
+    "openverse:3bbdd2dd-4954-4d46-9c3d-12c09648e999",
+    "openverse:1b35fbf7-be7a-4be2-89d4-066ddd081453"
   ],
   "lastPost": {
-    "date": "2026-11-29",
-    "slug": "dry-nose-nosebleeds-high-altitude-desert",
-    "topic": "Dry nose and nosebleeds at high altitude and in the desert"
+    "date": "2026-12-02",
+    "slug": "nose-pressure-congestion-on-flights",
+    "topic": "Nose pressure and congestion on flights"
   }
 }

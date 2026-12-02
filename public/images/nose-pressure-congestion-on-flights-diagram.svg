@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+<text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E" textLength="1060" lengthAdjust="spacingAndGlyphs">Nose Pressure and Congestion on Flights: Causes and Fixes</text>
+<text x="60" y="112" font-size="20" fill="#536866">What to do at each stage of a flight</text>
+
+<!-- Card 1 -->
+<rect x="60" y="140" width="255" height="300" rx="16" fill="#FFFFFF"/>
+<circle cx="98" cy="176" r="18" fill="#1FA5A0"/>
+<text x="98" y="183" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="126" y="183" font-size="22" font-weight="bold" fill="#12302E">Before flying</text>
+<text x="80" y="220" font-size="17" fill="#536866">Keep the nose open</text>
+<line x1="80" y1="234" x2="295" y2="234" stroke="#C9DAD7" stroke-width="2"/>
+<g font-size="17" fill="#12302E">
+<text x="80" y="262">Start allergy sprays</text>
+<text x="80" y="288">days ahead, not at</text>
+<text x="80" y="314">the airport.</text>
+<text x="80" y="340">Saline spray at the</text>
+<text x="80" y="366">gate and before descent.</text>
+<text x="80" y="392">Drink water.</text>
+</g>
+
+<!-- Card 2 -->
+<rect x="335" y="140" width="255" height="300" rx="16" fill="#FFFFFF"/>
+<circle cx="373" cy="176" r="18" fill="#1FA5A0"/>
+<text x="373" y="183" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="401" y="183" font-size="22" font-weight="bold" fill="#12302E">Climb</text>
+<text x="355" y="220" font-size="17" fill="#536866">Sinus air expands</text>
+<line x1="355" y1="234" x2="570" y2="234" stroke="#C9DAD7" stroke-width="2"/>
+<g font-size="17" fill="#12302E">
+<text x="355" y="262">Cabin air is held at</text>
+<text x="355" y="288">about 6,000–8,000 ft.</text>
+<text x="355" y="314">Gas expands as pressure</text>
+<text x="355" y="340">drops, so sinus air</text>
+<text x="355" y="366">expands too.</text>
+<text x="355" y="392">Congestion is common.</text>
+</g>
+
+<!-- Card 3 -->
+<rect x="610" y="140" width="255" height="300" rx="16" fill="#FFFFFF" stroke="#C7607D" stroke-width="3"/>
+<circle cx="648" cy="176" r="18" fill="#1FA5A0"/>
+<text x="648" y="183" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="676" y="183" font-size="22" font-weight="bold" fill="#12302E">Descent</text>
+<rect x="630" y="200" width="116" height="28" rx="14" fill="#C7607D"/>
+<text x="688" y="220" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Often worst</text>
+<line x1="630" y1="238" x2="845" y2="238" stroke="#C9DAD7" stroke-width="2"/>
+<g font-size="17" fill="#12302E">
+<text x="630" y="264">Air must flow back in</text>
+<text x="630" y="288">through swollen sinus</text>
+<text x="630" y="312">openings.</text>
+<text x="630" y="338">Use spray as the label</text>
+<text x="630" y="362">directs, ~30 min before.</text>
+<text x="630" y="388">Blow gently, one side</text>
+<text x="630" y="412">at a time.</text>
+</g>
+
+<!-- Card 4 -->
+<rect x="885" y="140" width="255" height="300" rx="16" fill="#FFFFFF"/>
+<circle cx="923" cy="176" r="18" fill="#1FA5A0"/>
+<text x="923" y="183" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="951" y="183" font-size="22" font-weight="bold" fill="#12302E">After landing</text>
+<text x="905" y="220" font-size="17" fill="#536866">Let it settle</text>
+<line x1="905" y1="234" x2="1120" y2="234" stroke="#C9DAD7" stroke-width="2"/>
+<g font-size="17" fill="#12302E">
+<text x="905" y="262">Rest and give pressure</text>
+<text x="905" y="288">a few hours to settle.</text>
+<text x="905" y="314">Pain should ease</text>
+<text x="905" y="340">within hours.</text>
+<text x="905" y="366">Pain that stays, grows</text>
+<text x="905" y="392">or brings fever needs</text>
+<text x="905" y="418">attention.</text>
+</g>
+
+<!-- Decongestant note -->
+<rect x="60" y="454" width="1080" height="60" rx="14" fill="#EEF4F3"/>
+<rect x="60" y="454" width="10" height="60" rx="5" fill="#1FA5A0"/>
+<text x="90" y="480" font-size="18" font-weight="bold" fill="#12302E">Decongestant spray: labels usually limit use to about 3 days.</text>
+<text x="90" y="503" font-size="18" fill="#536866">Fine for one flight, not for a long trip.</text>
+
+<!-- Warning -->
+<rect x="60" y="526" width="1080" height="64" rx="14" fill="#FFFFFF"/>
+<rect x="60" y="526" width="10" height="64" rx="5" fill="#C7607D"/>
+<text x="90" y="553" font-size="18" font-weight="bold" fill="#C7607D">Get it checked if pressure keeps returning with flights,</text>
+<text x="90" y="577" font-size="18" fill="#12302E">affects one side only, or lasts after landing.</text>
+
+<text x="60" y="620" font-size="17" fill="#536866">Sources: 2025 narrative review; 2024 dental filling case</text>
+</svg>
