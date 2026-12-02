@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <defs>
+    <clipPath id="tbl"><rect x="60" y="136" width="1080" height="372" rx="14"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Mold After a Shore Storm: What to Toss, What to Save</text>
+  <text x="60" y="112" font-size="20" fill="#4E5E6E">Mold can start growing in 24 to 48 hours, so dry fast.</text>
+
+  <rect x="60" y="136" width="1080" height="372" rx="14" fill="#FFFFFF"/>
+  <g clip-path="url(#tbl)">
+    <rect x="60" y="136" width="1080" height="36" fill="#10253A"/>
+    <rect x="60" y="220" width="1080" height="48" fill="#F5F0E7"/>
+    <rect x="60" y="316" width="1080" height="48" fill="#F5F0E7"/>
+    <rect x="60" y="412" width="1080" height="48" fill="#F5F0E7"/>
+  </g>
+  <text x="84" y="160" font-size="17" font-weight="bold" fill="#FFFFFF">Material</text>
+  <text x="430" y="160" font-size="17" font-weight="bold" fill="#FFFFFF">Usually toss?</text>
+  <text x="590" y="160" font-size="17" font-weight="bold" fill="#FFFFFF">Why</text>
+
+  <!-- Row 1 y=172 -->
+  <text x="84" y="202" font-size="17" font-weight="bold" fill="#10253A">Flood-soaked drywall, insulation</text>
+  <rect x="430" y="181" width="140" height="30" rx="15" fill="#D9774B"/>
+  <text x="500" y="202" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes, toss</text>
+  <text x="590" y="202" font-size="17" fill="#4E5E6E">Mold grows inside and behind the surface</text>
+
+  <!-- Row 2 y=220 -->
+  <text x="84" y="250" font-size="17" font-weight="bold" fill="#10253A">Carpet, padding, upholstery</text>
+  <rect x="430" y="229" width="140" height="30" rx="15" fill="#D9774B"/>
+  <text x="500" y="250" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes, toss</text>
+  <text x="590" y="250" font-size="17" fill="#4E5E6E">Hard to dry fully, especially after floodwater</text>
+
+  <!-- Row 3 y=268 -->
+  <text x="84" y="298" font-size="17" font-weight="bold" fill="#10253A">Ceiling tiles</text>
+  <rect x="430" y="277" width="140" height="30" rx="15" fill="#D9774B"/>
+  <text x="500" y="298" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes, toss</text>
+  <text x="590" y="298" font-size="17" fill="#4E5E6E">Porous and stain easily</text>
+
+  <!-- Row 4 y=316 -->
+  <text x="84" y="346" font-size="17" font-weight="bold" fill="#10253A">Mattresses, pillows, stuffed items</text>
+  <rect x="430" y="325" width="140" height="30" rx="15" fill="#D9774B"/>
+  <text x="500" y="346" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes, toss</text>
+  <text x="590" y="346" font-size="17" fill="#4E5E6E">Cannot be cleaned deeply</text>
+
+  <!-- Row 5 y=364 -->
+  <text x="84" y="394" font-size="17" font-weight="bold" fill="#10253A">Solid wood furniture</text>
+  <rect x="430" y="373" width="140" height="30" rx="15" fill="#D8CFBE"/>
+  <text x="500" y="394" font-size="17" font-weight="bold" fill="#10253A" text-anchor="middle">Sometimes</text>
+  <text x="590" y="394" font-size="17" fill="#4E5E6E">Dry thoroughly, then clean surfaces</text>
+
+  <!-- Row 6 y=412 -->
+  <text x="84" y="442" font-size="17" font-weight="bold" fill="#10253A">Glass, metal, hard plastic, tile</text>
+  <rect x="430" y="421" width="140" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="500" y="442" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Usually no</text>
+  <text x="590" y="442" font-size="17" fill="#4E5E6E">Clean with detergent and water, then dry</text>
+
+  <!-- Row 7 y=460 -->
+  <text x="84" y="490" font-size="17" font-weight="bold" fill="#10253A">Photos and papers</text>
+  <rect x="430" y="469" width="140" height="30" rx="15" fill="#D8CFBE"/>
+  <text x="500" y="490" font-size="17" font-weight="bold" fill="#10253A" text-anchor="middle">Case by case</text>
+  <text x="590" y="490" font-size="17" fill="#4E5E6E">Freeze or air-dry quickly if they matter</text>
+
+  <!-- Callout -->
+  <rect x="60" y="526" width="1080" height="54" rx="14" fill="#10253A"/>
+  <circle cx="92" cy="553" r="10" fill="#D9774B"/>
+  <text x="92" y="559" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="116" y="559" font-size="18" fill="#FFFFFF">Soaked about two days? Soft items usually go. Bag debris first.</text>
+
+  <text x="60" y="614" font-size="17" fill="#4E5E6E">Source: CDC and EPA guidance, as summarized in the article.</text>
+</svg>

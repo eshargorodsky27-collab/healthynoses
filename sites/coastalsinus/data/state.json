@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -16,7 +16,8 @@
     "Swimming, chlorine and sinus problems",
     "Deviated septum and septoplasty",
     "Tooth pain from your sinuses: how to tell",
-    "The sinus microbiome: new research"
+    "The sinus microbiome: new research",
+    "Mold in shore houses after storms and flooding"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -38,11 +39,13 @@
     "openverse:2a56d716-df71-43a6-9c67-7a5ca19369fb",
     "openverse:0714973e-5d94-415f-a1ad-b23b16fcf212",
     "openverse:b450c7b1-b7e2-49f0-b8ba-62c1f8adae7c",
-    "openverse:3d49702b-2507-481b-a80a-621cbc2ac05e"
+    "openverse:3d49702b-2507-481b-a80a-621cbc2ac05e",
+    "openverse:eafd02a3-3545-4055-ae59-4e7940a845f8",
+    "openverse:8f950511-a1da-4387-95e9-15d90d42662a"
   ],
   "lastPost": {
-    "date": "2026-11-29",
-    "slug": "sinus-microbiome-research-explained",
-    "topic": "The sinus microbiome: new research"
+    "date": "2026-12-02",
+    "slug": "mold-shore-house-after-flooding-guide",
+    "topic": "Mold in shore houses after storms and flooding"
   }
 }
