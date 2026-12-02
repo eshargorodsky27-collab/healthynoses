@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -17,7 +17,8 @@
     "When does a sinus infection need antibiotics?",
     "Mold allergy after rain, storms and flooding",
     "Grass pollen allergies in late spring and early summer",
-    "Long-term results of allergy immunotherapy"
+    "Long-term results of allergy immunotherapy",
+    "Postnasal drip from allergies: causes and relief"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -32,11 +33,13 @@
     "openverse:adfb0120-d102-410c-bcbf-a9a10973215a",
     "openverse:a1a5de49-dafa-4d68-8c74-ed9323ed7b1c",
     "openverse:65b25c97-14a8-4231-8631-af4e7f7471b6",
-    "openverse:f942fa7f-6b7c-489b-970a-03ed279882c1"
+    "openverse:f942fa7f-6b7c-489b-970a-03ed279882c1",
+    "openverse:3bbf4532-5645-4b21-b314-7d3905448a47",
+    "openverse:2c7a10d1-970e-4a58-8091-481ef07a356b"
   ],
   "lastPost": {
-    "date": "2026-11-29",
-    "slug": "long-term-results-allergy-immunotherapy",
-    "topic": "Long-term results of allergy immunotherapy"
+    "date": "2026-12-02",
+    "slug": "postnasal-drip-allergies-causes-relief",
+    "topic": "Postnasal drip from allergies: causes and relief"
   }
 }

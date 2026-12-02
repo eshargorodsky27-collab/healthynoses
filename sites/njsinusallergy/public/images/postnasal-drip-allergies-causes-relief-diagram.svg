@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Postnasal Drip From Allergies: Causes and What Helps</text>
+  <text x="60" y="110" font-size="20" fill="#5A6455">Same feeling, different causes: match the clues</text>
+
+  <!-- header -->
+  <rect x="60" y="128" width="1080" different="0" height="36" rx="8" fill="#1E2A1A"/>
+  <text x="80" y="153" font-size="18" font-weight="bold" fill="#FFFFFF">Likely cause</text>
+  <text x="320" y="153" font-size="18" font-weight="bold" fill="#FFFFFF">Typical clues</text>
+  <text x="820" y="153" font-size="18" font-weight="bold" fill="#FFFFFF">Usual next step</text>
+
+  <!-- row 1 allergies (highlight) -->
+  <rect x="60" y="170" width="1080" height="68" rx="8" fill="#FFFFFF" stroke="#4F7F23" stroke-width="2"/>
+  <rect x="60" y="170" width="10" height="68" rx="4" fill="#4F7F23"/>
+  <text x="84" y="210" font-size="20" font-weight="bold" fill="#4F7F23">Allergies</text>
+  <text x="320" y="199" font-size="17" fill="#1E2A1A">Clear, thin mucus; itchy nose or eyes;</text>
+  <text x="320" y="222" font-size="17" fill="#1E2A1A">sneezing; seasonal or indoor triggers</text>
+  <text x="820" y="199" font-size="17" fill="#1E2A1A">Avoid triggers,</text>
+  <text x="820" y="222" font-size="17" fill="#1E2A1A">try allergy medicine</text>
+
+  <!-- row 2 cold -->
+  <rect x="60" y="244" width="1080" height="68" rx="8" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="1.5"/>
+  <text x="84" y="284" font-size="20" font-weight="bold" fill="#1E2A1A">Cold</text>
+  <text x="320" y="273" font-size="17" fill="#1E2A1A">Sore throat, tiredness, mucus that thickens;</text>
+  <text x="320" y="296" font-size="17" fill="#1E2A1A">lasts about a week or so</text>
+  <text x="820" y="284" font-size="17" fill="#1E2A1A">Rest, fluids, wait</text>
+
+  <!-- row 3 sinus infection -->
+  <rect x="60" y="318" width="1080" height="68" rx="8" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="1.5"/>
+  <text x="84" y="358" font-size="20" font-weight="bold" fill="#1E2A1A">Sinus infection</text>
+  <text x="320" y="347" font-size="17" fill="#1E2A1A">Thick colored mucus, facial pain,</text>
+  <text x="320" y="370" font-size="17" fill="#1E2A1A">symptoms past 10 days or worsening</text>
+  <text x="820" y="358" font-size="17" font-weight="bold" fill="#C98A12">See a doctor</text>
+
+  <!-- row 4 reflux -->
+  <rect x="60" y="392" width="1080" height="68" rx="8" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="1.5"/>
+  <text x="84" y="432" font-size="20" font-weight="bold" fill="#1E2A1A">Reflux</text>
+  <text x="320" y="421" font-size="17" fill="#1E2A1A">Throat clearing, hoarseness, sour taste,</text>
+  <text x="320" y="444" font-size="17" fill="#1E2A1A">worse after meals or lying down</text>
+  <text x="820" y="421" font-size="17" fill="#1E2A1A">Ask a doctor</text>
+  <text x="820" y="444" font-size="17" fill="#1E2A1A">about reflux</text>
+
+  <!-- row 5 non-allergic rhinitis -->
+  <rect x="60" y="466" width="1080" height="68" rx="8" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="1.5"/>
+  <text x="84" y="498" font-size="20" font-weight="bold" fill="#1E2A1A">Non-allergic</text>
+  <text x="84" y="520" font-size="20" font-weight="bold" fill="#1E2A1A">rhinitis</text>
+  <text x="320" y="495" font-size="17" fill="#1E2A1A">Set off by smells, smoke or weather changes;</text>
+  <text x="320" y="518" font-size="17" fill="#1E2A1A">little itching</text>
+  <text x="820" y="495" font-size="17" fill="#1E2A1A">Doctor visit to rule out</text>
+  <text x="820" y="518" font-size="17" fill="#1E2A1A">allergy</text>
+
+  <!-- note -->
+  <circle cx="72" cy="568" r="7" fill="#C98A12"/>
+  <text x="90" y="574" font-size="17" fill="#1E2A1A">Drip is a symptom, not a diagnosis. These are general patterns.</text>
+  <text x="60" y="610" font-size="17" fill="#5A6455">Source: StatPearls 2023; Smallwood et al., 2024 review</text>
+</svg>
