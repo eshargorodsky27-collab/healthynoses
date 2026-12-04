@@ -1,5 +1,5 @@
 {
-  "slot": 3,
+  "slot": 0,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -18,7 +18,8 @@
     "Mold allergy after rain, storms and flooding",
     "Grass pollen allergies in late spring and early summer",
     "Long-term results of allergy immunotherapy",
-    "Postnasal drip from allergies: causes and relief"
+    "Postnasal drip from allergies: causes and relief",
+    "Allergies or a cold? How to tell the difference"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -35,11 +36,13 @@
     "openverse:65b25c97-14a8-4231-8631-af4e7f7471b6",
     "openverse:f942fa7f-6b7c-489b-970a-03ed279882c1",
     "openverse:3bbf4532-5645-4b21-b314-7d3905448a47",
-    "openverse:2c7a10d1-970e-4a58-8091-481ef07a356b"
+    "openverse:2c7a10d1-970e-4a58-8091-481ef07a356b",
+    "openverse:d26c49ce-21b8-460a-a1ee-ca1645af2ff7",
+    "openverse:22a8b26a-41f4-42ca-a1fa-67429c05cdf8"
   ],
   "lastPost": {
-    "date": "2026-12-02",
-    "slug": "postnasal-drip-allergies-causes-relief",
-    "topic": "Postnasal drip from allergies: causes and relief"
+    "date": "2026-12-04",
+    "slug": "allergies-or-cold-how-to-tell",
+    "topic": "Allergies or a cold? How to tell the difference"
   }
 }

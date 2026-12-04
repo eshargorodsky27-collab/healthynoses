@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Allergies or a Cold? How to Tell the Difference</text>
+  <text x="60" y="110" font-size="20" fill="#5A6455">Itching and fever are the fastest clues; timing helps too</text>
+
+  <!-- header -->
+  <rect x="60" y="130" width="320" height="42" fill="#1E2A1A"/>
+  <rect x="380" y="130" width="380" height="42" fill="#4F7F23"/>
+  <rect x="760" y="130" width="380" height="42" fill="#C98A12"/>
+  <text x="76" y="158" font-size="19" font-weight="bold" fill="#FFFFFF">Feature</text>
+  <text x="396" y="158" font-size="19" font-weight="bold" fill="#FFFFFF">Allergies</text>
+  <text x="776" y="158" font-size="19" font-weight="bold" fill="#FFFFFF">Cold</text>
+
+  <!-- rows -->
+  <rect x="60" y="172" width="1080" height="36" fill="#FFFFFF"/>
+  <rect x="60" y="208" width="1080" height="36" fill="#F6F5EE"/>
+  <rect x="60" y="244" width="1080" height="36" fill="#FFFFFF"/>
+  <rect x="60" y="280" width="1080" height="36" fill="#F6F5EE"/>
+  <rect x="60" y="316" width="1080" height="36" fill="#FFFFFF"/>
+  <rect x="60" y="352" width="1080" height="36" fill="#F6F5EE"/>
+  <rect x="60" y="388" width="1080" height="36" fill="#FFFFFF"/>
+  <rect x="60" y="424" width="1080" height="36" fill="#F6F5EE"/>
+  <line x1="380" y1="172" x2="380" y2="460" stroke="#D9D8C6" stroke-width="1.5"/>
+  <line x1="760" y1="172" x2="760" y2="460" stroke="#D9D8C6" stroke-width="1.5"/>
+  <rect x="60" y="130" width="1080" height="330" fill="none" stroke="#D9D8C6" stroke-width="1.5"/>
+
+  <g font-size="18" font-weight="bold" fill="#1E2A1A">
+    <text x="76" y="196">Itchy eyes, nose, throat</text>
+    <text x="76" y="232">Sneezing</text>
+    <text x="76" y="268">Mucus</text>
+    <text x="76" y="304">Fever</text>
+    <text x="76" y="340">Body aches</text>
+    <text x="76" y="376">How it starts</text>
+    <text x="76" y="412">How long it lasts</text>
+    <text x="76" y="448">Spreads to others</text>
+  </g>
+  <g font-size="18" fill="#1E2A1A">
+    <text x="396" y="196">Common</text>
+    <text x="396" y="232">Often in repeated bursts</text>
+    <text x="396" y="268">Thin and clear</text>
+    <text x="396" y="304">No</text>
+    <text x="396" y="340">No</text>
+    <text x="396" y="376">Fast, after a trigger</text>
+    <text x="396" y="412">Weeks, while exposed</text>
+    <text x="396" y="448">No</text>
+
+    <text x="776" y="196">Uncommon</text>
+    <text x="776" y="232">Common, usually early</text>
+    <text x="776" y="268">Clear at first, may thicken</text>
+    <text x="776" y="304">Sometimes, usually low</text>
+    <text x="776" y="340">Common, usually mild</text>
+    <text x="776" y="376">Gradual, over 1 to 2 days</text>
+    <text x="776" y="412">About 7 to 10 days</text>
+    <text x="776" y="448">Yes</text>
+  </g>
+
+  <!-- doctor box -->
+  <rect x="60" y="478" width="1080" height="96" rx="10" fill="#FFFFFF" stroke="#D9D8C6" stroke-width="1.5"/>
+  <rect x="60" y="478" width="10" height="96" rx="4" fill="#C98A12"/>
+  <text x="90" y="509" font-size="20" font-weight="bold" fill="#1E2A1A">Time to see a doctor</text>
+  <text x="90" y="537" font-size="18" fill="#5A6455">Wheezing, trouble breathing, a high fever, or symptoms</text>
+  <text x="90" y="561" font-size="18" fill="#5A6455">that keep getting worse. Some people have both at once.</text>
+</svg>
