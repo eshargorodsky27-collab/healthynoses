@@ -1,5 +1,5 @@
 {
-  "slot": 0,
+  "slot": 1,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -22,7 +22,8 @@
     "Dry nose caused by antihistamines and allergy medicine",
     "The nasal microbiome: what scientists are learning",
     "Dry nose and nosebleeds at high altitude and in the desert",
-    "Nose pressure and congestion on flights"
+    "Nose pressure and congestion on flights",
+    "Using a humidifier correctly for nasal comfort"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -42,8 +43,8 @@
     "openverse:1b35fbf7-be7a-4be2-89d4-066ddd081453"
   ],
   "lastPost": {
-    "date": "2026-12-02",
-    "slug": "nose-pressure-congestion-on-flights",
-    "topic": "Nose pressure and congestion on flights"
+    "date": "2026-12-04",
+    "slug": "using-humidifier-correctly-nasal-comfort",
+    "topic": "Using a humidifier correctly for nasal comfort"
   }
 }
