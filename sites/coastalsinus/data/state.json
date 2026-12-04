@@ -1,5 +1,5 @@
 {
-  "slot": 3,
+  "slot": 0,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -17,7 +17,8 @@
     "Deviated septum and septoplasty",
     "Tooth pain from your sinuses: how to tell",
     "The sinus microbiome: new research",
-    "Mold in shore houses after storms and flooding"
+    "Mold in shore houses after storms and flooding",
+    "Recovering from sinus surgery: the first two weeks"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -41,11 +42,13 @@
     "openverse:b450c7b1-b7e2-49f0-b8ba-62c1f8adae7c",
     "openverse:3d49702b-2507-481b-a80a-621cbc2ac05e",
     "openverse:eafd02a3-3545-4055-ae59-4e7940a845f8",
-    "openverse:8f950511-a1da-4387-95e9-15d90d42662a"
+    "openverse:8f950511-a1da-4387-95e9-15d90d42662a",
+    "openverse:e49f4bc2-1c33-45b0-a102-627ed87cfc33",
+    "openverse:d1651922-a6a5-4a78-a144-cb971bfc3415"
   ],
   "lastPost": {
-    "date": "2026-12-02",
-    "slug": "mold-shore-house-after-flooding-guide",
-    "topic": "Mold in shore houses after storms and flooding"
+    "date": "2026-12-04",
+    "slug": "sinus-surgery-recovery-first-two-weeks",
+    "topic": "Recovering from sinus surgery: the first two weeks"
   }
 }

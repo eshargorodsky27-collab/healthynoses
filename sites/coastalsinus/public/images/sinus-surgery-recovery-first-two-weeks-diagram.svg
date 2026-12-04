@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A" textLength="1060" lengthAdjust="spacingAndGlyphs">Sinus Surgery Recovery: What to Expect in the First 2 Weeks</text>
+  <text x="60" y="112" font-size="20" fill="#4E5E6E">Typical ranges. Your surgeon's written rules come first.</text>
+
+  <!-- Card 1 -->
+  <rect x="60" y="136" width="344" height="274" rx="16" fill="#FFFFFF"/>
+  <path d="M60 152 a16 16 0 0 1 16 -16 h312 a16 16 0 0 1 16 16 v46 h-344 z" fill="#D9774B"/>
+  <text x="80" y="165" font-size="22" font-weight="bold" fill="#FFFFFF">Days 1 to 3</text>
+  <text x="80" y="188" font-size="17" fill="#FFFFFF">Roughest stretch</text>
+  <text x="80" y="226" font-size="17" font-weight="bold" fill="#1F7AA3">WHAT'S TYPICAL</text>
+  <text x="80" y="251" font-size="17" fill="#10253A">Blocked-feeling breathing</text>
+  <text x="80" y="273" font-size="17" fill="#10253A">Pressure, pink or bloody drainage</text>
+  <text x="80" y="295" font-size="17" fill="#10253A">Packs (if used): hardest night 1</text>
+  <line x1="80" y1="310" x2="384" y2="310" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="80" y="333" font-size="17" font-weight="bold" fill="#1F7AA3">FOCUS ON</text>
+  <text x="80" y="357" font-size="17" fill="#10253A">Rest with head raised</text>
+  <text x="80" y="379" font-size="17" fill="#10253A">Pain medicine as directed</text>
+  <text x="80" y="401" font-size="17" fill="#10253A">No blowing: about a week or more</text>
+
+  <!-- Card 2 -->
+  <rect x="428" y="136" width="344" height="274" rx="16" fill="#FFFFFF"/>
+  <path d="M428 152 a16 16 0 0 1 16 -16 h312 a16 16 0 0 1 16 16 v46 h-344 z" fill="#1F7AA3"/>
+  <text x="448" y="165" font-size="22" font-weight="bold" fill="#FFFFFF">Days 4 to 7</text>
+  <text x="448" y="188" font-size="17" fill="#FFFFFF">Less bleeding</text>
+  <text x="448" y="226" font-size="17" font-weight="bold" fill="#1F7AA3">WHAT'S TYPICAL</text>
+  <text x="448" y="251" font-size="17" fill="#10253A">Less bleeding</text>
+  <text x="448" y="273" font-size="17" fill="#10253A">Thick mucus and crusts</text>
+  <text x="448" y="295" font-size="17" fill="#10253A">Still congested</text>
+  <line x1="448" y1="310" x2="752" y2="310" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="448" y="333" font-size="17" font-weight="bold" fill="#1F7AA3">FOCUS ON</text>
+  <text x="448" y="357" font-size="17" fill="#10253A">Rinses, if your surgeon ordered</text>
+  <text x="448" y="379" font-size="17" fill="#10253A">Short walks</text>
+  <text x="448" y="401" font-size="17" fill="#10253A">First follow-up visit</text>
+
+  <!-- Card 3 -->
+  <rect x="796" y="136" width="344" height="274" rx="16" fill="#FFFFFF"/>
+  <path d="M796 152 a16 16 0 0 1 16 -16 h312 a16 16 0 0 1 16 16 v46 h-344 z" fill="#1F7AA3"/>
+  <text x="816" y="165" font-size="22" font-weight="bold" fill="#FFFFFF">Days 8 to 14</text>
+  <text x="816" y="188" font-size="17" fill="#FFFFFF">Easier breathing</text>
+  <text x="816" y="226" font-size="17" font-weight="bold" fill="#1F7AA3">WHAT'S TYPICAL</text>
+  <text x="816" y="251" font-size="17" fill="#10253A">Easier breathing</text>
+  <text x="816" y="273" font-size="17" fill="#10253A">Less drainage</text>
+  <text x="816" y="295" font-size="17" fill="#10253A">Some crusting</text>
+  <line x1="816" y1="310" x2="1120" y2="310" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="816" y="333" font-size="17" font-weight="bold" fill="#1F7AA3">FOCUS ON</text>
+  <text x="816" y="357" font-size="17" fill="#10253A">Gradual return to normal tasks</text>
+  <text x="816" y="379" font-size="17" fill="#10253A">No heavy exertion until cleared</text>
+  <text x="816" y="401" font-size="17" fill="#10253A">No picking at crusts</text>
+
+  <!-- Red flags band -->
+  <rect x="60" y="428" width="1080" height="150" rx="16" fill="#10253A"/>
+  <circle cx="108" cy="468" r="24" fill="#D9774B"/>
+  <text x="108" y="478" font-size="30" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="146" y="474" font-size="24" font-weight="bold" fill="#FFFFFF">Red flags</text>
+  <text x="84" y="520" font-size="17" fill="#FFFFFF">Call the same day or get</text>
+  <text x="84" y="542" font-size="17" fill="#FFFFFF">emergency care for any of these:</text>
+
+  <rect x="400" y="448" width="340" height="52" rx="12" fill="#F5F0E7"/>
+  <rect x="400" y="508" width="340" height="52" rx="12" fill="#F5F0E7"/>
+  <rect x="760" y="448" width="360" height="52" rx="12" fill="#F5F0E7"/>
+  <rect x="760" y="508" width="360" height="52" rx="12" fill="#F5F0E7"/>
+  <circle cx="424" cy="474" r="7" fill="#D9774B"/>
+  <circle cx="424" cy="534" r="7" fill="#D9774B"/>
+  <circle cx="784" cy="474" r="7" fill="#D9774B"/>
+  <circle cx="784" cy="534" r="7" fill="#D9774B"/>
+  <text x="442" y="481" font-size="18" font-weight="bold" fill="#10253A">Clear, watery drainage</text>
+  <text x="442" y="541" font-size="18" font-weight="bold" fill="#10253A">Vision changes</text>
+  <text x="802" y="481" font-size="18" font-weight="bold" fill="#10253A">Stiff neck or fever</text>
+  <text x="802" y="541" font-size="18" font-weight="bold" fill="#10253A">Bleeding that will not stop</text>
+
+  <text x="60" y="613" font-size="17" fill="#4E5E6E">Pack note: J Laryngol Otol technical note (2010), not a trial.</text>
+</svg>
