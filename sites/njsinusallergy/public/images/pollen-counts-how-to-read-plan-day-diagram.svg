@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Pollen Counts Explained: Read Them, Plan Your Day</text>
+  <text x="60" y="112" font-size="20" fill="#5A6455">Grains per cubic meter of air, on a traffic-light scale</text>
+
+  <!-- Scale bar, proportional to 0-150 -->
+  <rect x="60" y="148" width="216" height="84" fill="#4F7F23"/>
+  <rect x="276" y="148" width="144" height="84" fill="#C98A12"/>
+  <rect x="420" y="148" width="720" height="84" fill="#1E2A1A"/>
+  <text x="168" y="187" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Low</text>
+  <text x="168" y="213" font-size="17" fill="#FFFFFF" text-anchor="middle">0–30</text>
+  <text x="348" y="187" font-size="18" font-weight="bold" fill="#1E2A1A" text-anchor="middle">Intermediate</text>
+  <text x="348" y="213" font-size="17" fill="#1E2A1A" text-anchor="middle">31–50</text>
+  <text x="780" y="187" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">High</text>
+  <text x="780" y="213" font-size="17" fill="#FFFFFF" text-anchor="middle">51–150</text>
+  <text x="60" y="258" font-size="17" fill="#5A6455">0</text>
+  <text x="276" y="258" font-size="17" fill="#5A6455" text-anchor="middle">30</text>
+  <text x="420" y="258" font-size="17" fill="#5A6455" text-anchor="middle">50</text>
+  <text x="1140" y="258" font-size="17" fill="#5A6455" text-anchor="end">150</text>
+
+  <!-- Advice cards -->
+  <rect x="60" y="280" width="340" height="140" rx="12" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="2"/>
+  <rect x="60" y="280" width="340" height="10" fill="#4F7F23"/>
+  <text x="80" y="320" font-size="20" font-weight="bold" fill="#1E2A1A">Low</text>
+  <text x="80" y="350" font-size="17" fill="#1E2A1A">Most days are normal.</text>
+  <text x="80" y="374" font-size="17" fill="#1E2A1A">Very sensitive people may</text>
+  <text x="80" y="398" font-size="17" fill="#1E2A1A">still notice symptoms.</text>
+
+  <rect x="430" y="280" width="340" height="140" rx="12" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="2"/>
+  <rect x="430" y="280" width="340" height="10" fill="#C98A12"/>
+  <text x="450" y="320" font-size="20" font-weight="bold" fill="#1E2A1A">Intermediate</text>
+  <text x="450" y="350" font-size="17" fill="#1E2A1A">Take your usual medicine on time.</text>
+  <text x="450" y="374" font-size="17" fill="#1E2A1A">Keep outdoor time shorter.</text>
+
+  <rect x="800" y="280" width="340" height="140" rx="12" fill="#F6F5EE" stroke="#D9D8C6" stroke-width="2"/>
+  <rect x="800" y="280" width="340" height="10" fill="#1E2A1A"/>
+  <text x="820" y="320" font-size="20" font-weight="bold" fill="#1E2A1A">High</text>
+  <text x="820" y="350" font-size="17" fill="#1E2A1A">Plan around it. Move hard</text>
+  <text x="820" y="374" font-size="17" fill="#1E2A1A">workouts indoors or to a</text>
+  <text x="820" y="398" font-size="17" fill="#1E2A1A">safer time.</text>
+
+  <!-- Caveats strip -->
+  <rect x="60" y="440" width="1080" height="120" rx="12" fill="#FFFFFF" stroke="#D9D8C6" stroke-width="2"/>
+  <line x1="420" y1="458" x2="420" y2="542" stroke="#D9D8C6" stroke-width="2"/>
+  <line x1="790" y1="458" x2="790" y2="542" stroke="#D9D8C6" stroke-width="2"/>
+
+  <text x="84" y="476" font-size="18" font-weight="bold" fill="#4F7F23">Counts run old</text>
+  <text x="84" y="504" font-size="17" fill="#1E2A1A">A traditional count is about a</text>
+  <text x="84" y="528" font-size="17" fill="#1E2A1A">day old when you see it.</text>
+
+  <text x="444" y="476" font-size="18" font-weight="bold" fill="#C98A12">Triggers differ</text>
+  <text x="444" y="504" font-size="17" fill="#1E2A1A">Symptom levels vary by pollen</text>
+  <text x="444" y="528" font-size="17" fill="#1E2A1A">type and person. “Low” can hurt.</text>
+
+  <text x="814" y="476" font-size="18" font-weight="bold" fill="#4F7F23">Plan ahead</text>
+  <text x="814" y="500" font-size="17" fill="#1E2A1A">Check the forecast for your</text>
+  <text x="814" y="522" font-size="17" fill="#1E2A1A">trigger: tree, grass or ragweed.</text>
+  <text x="814" y="544" font-size="17" fill="#1E2A1A">Take medicine before going out.</text>
+
+  <text x="60" y="590" font-size="17" fill="#5A6455">Source: 2019 review (Geller-Bernstein and Portnoy).</text>
+  <text x="60" y="612" font-size="17" fill="#5A6455">Cutoffs are from one system; the advice is practical.</text>
+</svg>
