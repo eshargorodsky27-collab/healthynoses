@@ -1,5 +1,5 @@
 {
-  "slot": 1,
+  "slot": 2,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -19,7 +19,8 @@
     "The sinus microbiome: new research",
     "Mold in shore houses after storms and flooding",
     "Recovering from sinus surgery: the first two weeks",
-    "Dry, irritated nose after sinus rinses and sprays"
+    "Dry, irritated nose after sinus rinses and sprays",
+    "Biologics for nasal polyps: what the trials showed"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -47,11 +48,13 @@
     "openverse:e49f4bc2-1c33-45b0-a102-627ed87cfc33",
     "openverse:d1651922-a6a5-4a78-a144-cb971bfc3415",
     "openverse:eab80d6e-2171-4825-bce6-1fe3e4a1260a",
-    "openverse:17acab3c-3951-417b-9065-9734b6986e24"
+    "openverse:17acab3c-3951-417b-9065-9734b6986e24",
+    "openverse:89fde67a-c796-468d-9d20-212444265818",
+    "openverse:f391213c-e716-4677-9f60-b3a535c3aeae"
   ],
   "lastPost": {
-    "date": "2026-12-05",
-    "slug": "dry-nose-after-sinus-rinses-sprays",
-    "topic": "Dry, irritated nose after sinus rinses and sprays"
+    "date": "2026-12-07",
+    "slug": "biologics-nasal-polyps-trials-showed",
+    "topic": "Biologics for nasal polyps: what the trials showed"
   }
 }

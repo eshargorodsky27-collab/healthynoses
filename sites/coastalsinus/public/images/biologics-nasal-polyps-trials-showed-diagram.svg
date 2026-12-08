@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Biologics for Nasal Polyps: What the Trials Showed</text>
+  <text x="60" y="110" font-size="20" fill="#4E5E6E">Injected antibodies that block one inflammation signal</text>
+
+  <!-- Column headers -->
+  <rect x="212" y="130" width="300" height="56" rx="12" fill="#1F7AA3"/>
+  <text x="362" y="165" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">EVEREST</text>
+  <rect x="522" y="130" width="300" height="56" rx="12" fill="#D9774B"/>
+  <text x="672" y="165" font-size="22" font-weight="bold" fill="#10253A" text-anchor="middle">ANCHOR-1 and -2</text>
+  <rect x="832" y="130" width="300" height="56" rx="12" fill="#10253A"/>
+  <text x="982" y="165" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Cochrane review</text>
+
+  <!-- Row label cells -->
+  <rect x="60" y="196" width="140" height="70" rx="12" fill="#F5F0E7"/>
+  <text x="130" y="237" font-size="18" font-weight="bold" fill="#4E5E6E" text-anchor="middle">Design</text>
+  <rect x="60" y="274" width="140" height="86" rx="12" fill="#F5F0E7"/>
+  <text x="130" y="322" font-size="18" font-weight="bold" fill="#4E5E6E" text-anchor="middle">Question</text>
+  <rect x="60" y="368" width="140" height="72" rx="12" fill="#F5F0E7"/>
+  <text x="130" y="410" font-size="18" font-weight="bold" fill="#4E5E6E" text-anchor="middle">Size</text>
+  <rect x="60" y="448" width="140" height="70" rx="12" fill="#F5F0E7"/>
+  <text x="130" y="489" font-size="18" font-weight="bold" fill="#4E5E6E" text-anchor="middle">Caveat</text>
+
+  <!-- Design row -->
+  <rect x="212" y="196" width="300" height="70" rx="12" fill="#FFFFFF"/>
+  <rect x="522" y="196" width="300" height="70" rx="12" fill="#FFFFFF"/>
+  <rect x="832" y="196" width="300" height="70" rx="12" fill="#FFFFFF"/>
+  <g font-size="17" fill="#10253A">
+    <text x="226" y="224">Phase 4, head-to-head,</text>
+    <text x="226" y="248">randomized, double-blind</text>
+    <text x="536" y="224">Two matching phase 3 trials,</text>
+    <text x="536" y="248">placebo-controlled</text>
+    <text x="846" y="224">Systematic review of</text>
+    <text x="846" y="248">randomized trials</text>
+  </g>
+
+  <!-- Question row -->
+  <rect x="212" y="274" width="300" height="86" rx="12" fill="#FFFFFF"/>
+  <rect x="522" y="274" width="300" height="86" rx="12" fill="#FFFFFF"/>
+  <rect x="832" y="274" width="300" height="86" rx="12" fill="#FFFFFF"/>
+  <g font-size="17" fill="#10253A">
+    <text x="226" y="304">Dupilumab vs omalizumab in</text>
+    <text x="226" y="328">severe polyps plus asthma</text>
+    <text x="536" y="304">Can twice-yearly depemokimab</text>
+    <text x="536" y="328">(an IL-5 blocker) work</text>
+    <text x="536" y="352">better than placebo?</text>
+    <text x="846" y="304">Do biologics beat placebo</text>
+    <text x="846" y="328">or no treatment overall?</text>
+  </g>
+
+  <!-- Size row -->
+  <rect x="212" y="368" width="300" height="72" rx="12" fill="#FFFFFF"/>
+  <rect x="522" y="368" width="300" height="72" rx="12" fill="#FFFFFF"/>
+  <rect x="832" y="368" width="300" height="72" rx="12" fill="#FFFFFF"/>
+  <g font-size="26" font-weight="bold">
+    <text x="226" y="399" fill="#1F7AA3">100 centres</text>
+    <text x="536" y="399" fill="#D9774B">190 centres</text>
+    <text x="846" y="399" fill="#10253A">10 trials</text>
+  </g>
+  <g font-size="17" fill="#4E5E6E">
+    <text x="226" y="426">in 17 countries</text>
+    <text x="536" y="426">in 16 countries</text>
+    <text x="846" y="426">1,262 adults pooled</text>
+  </g>
+
+  <!-- Caveat row -->
+  <rect x="212" y="448" width="300" height="70" rx="12" fill="#FFFFFF"/>
+  <rect x="522" y="448" width="300" height="70" rx="12" fill="#FFFFFF"/>
+  <rect x="832" y="448" width="300" height="70" rx="12" fill="#FFFFFF"/>
+  <g font-size="17" fill="#4E5E6E">
+    <text x="226" y="476">Digest covers design and</text>
+    <text x="226" y="500">aims, not outcomes</text>
+    <text x="536" y="476">Outcomes are in the full</text>
+    <text x="536" y="500">paper, not restated</text>
+    <text x="846" y="476">All included studies were</text>
+    <text x="846" y="500">industry sponsored/supported</text>
+  </g>
+
+  <!-- Takeaway bar -->
+  <rect x="60" y="534" width="1072" height="46" rx="12" fill="#10253A"/>
+  <text x="596" y="564" font-size="19" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Cochrane search ended Sept 2020, before the newer trials</text>
+
+  <text x="60" y="614" font-size="17" fill="#4E5E6E">Sources: EVEREST, ANCHOR papers (2025); Cochrane review</text>
+</svg>
