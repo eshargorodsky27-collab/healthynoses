@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -24,7 +24,8 @@
     "Dry nose and nosebleeds at high altitude and in the desert",
     "Nose pressure and congestion on flights",
     "Using a humidifier correctly for nasal comfort",
-    "Mouth breathing vs nose breathing: what the research shows"
+    "Mouth breathing vs nose breathing: what the research shows",
+    "Dry nose from isotretinoin and other acne medications"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -43,11 +44,12 @@
     "openverse:3bbdd2dd-4954-4d46-9c3d-12c09648e999",
     "openverse:1b35fbf7-be7a-4be2-89d4-066ddd081453",
     "openverse:0a4424af-0fcb-422d-b523-a2ed605589ed",
-    "openverse:34aa89fb-16b5-4fb2-8809-4a618a0e893b"
+    "openverse:34aa89fb-16b5-4fb2-8809-4a618a0e893b",
+    "openverse:742fa55b-2d89-46e8-8dd9-198c16a22647"
   ],
   "lastPost": {
-    "date": "2026-12-05",
-    "slug": "mouth-vs-nose-breathing-research",
-    "topic": "Mouth breathing vs nose breathing: what the research shows"
+    "date": "2026-12-07",
+    "slug": "isotretinoin-dry-nose-nosebleeds-guide",
+    "topic": "Dry nose from isotretinoin and other acne medications"
   }
 }

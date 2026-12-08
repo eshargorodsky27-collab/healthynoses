@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E">Dry Nose From Isotretinoin:</text>
+  <text x="60" y="118" font-size="34" font-weight="bold" fill="#12302E">Causes, Nosebleeds and What Helps</text>
+  <text x="60" y="154" font-size="20" fill="#536866">Share of people reporting nosebleeds on isotretinoin</text>
+
+  <!-- Row 1 -->
+  <text x="60" y="206" font-size="18" font-weight="bold" fill="#12302E">Turkish study, 40 patients</text>
+  <text x="60" y="228" font-size="17" fill="#536866">13 of 40 had mild nosebleeds</text>
+  <rect x="420" y="190" width="640" height="42" rx="8" fill="#EEF4F3"/>
+  <rect x="420" y="190" width="205" height="42" rx="8" fill="#1FA5A0"/>
+  <text x="613" y="219" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="end">32%</text>
+
+  <!-- Row 2 -->
+  <text x="60" y="282" font-size="18" font-weight="bold" fill="#12302E">Saudi survey, all 230 patients</text>
+  <text x="60" y="304" font-size="17" fill="#536866">About 5 times baseline</text>
+  <rect x="420" y="266" width="640" height="42" rx="8" fill="#EEF4F3"/>
+  <rect x="420" y="266" width="289" height="42" rx="8" fill="#1FA5A0"/>
+  <text x="697" y="295" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="end">45.2%</text>
+
+  <!-- Row 3 -->
+  <text x="60" y="358" font-size="18" font-weight="bold" fill="#12302E">Saudi: obstructed nose</text>
+  <text x="60" y="380" font-size="17" fill="#536866">Higher-risk group</text>
+  <rect x="420" y="342" width="640" height="42" rx="8" fill="#EEF4F3"/>
+  <rect x="420" y="342" width="440" height="42" rx="8" fill="#C7607D"/>
+  <text x="848" y="371" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="end">68.8%</text>
+
+  <!-- Row 4 -->
+  <text x="60" y="434" font-size="18" font-weight="bold" fill="#12302E">Saudi: past nosebleeds</text>
+  <text x="60" y="456" font-size="17" fill="#536866">Higher-risk group</text>
+  <rect x="420" y="418" width="640" height="42" rx="8" fill="#EEF4F3"/>
+  <rect x="420" y="418" width="576" height="42" rx="8" fill="#C7607D"/>
+  <text x="984" y="447" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="end">90%</text>
+
+  <!-- Takeaway -->
+  <rect x="60" y="486" width="1080" height="76" rx="14" fill="#FFFFFF" stroke="#C9DAD7" stroke-width="2"/>
+  <rect x="60" y="486" width="10" height="76" rx="5" fill="#1FA5A0"/>
+  <text x="92" y="518" font-size="18" fill="#12302E">Most nosebleeds were mild, but a few needed emergency care.</text>
+  <text x="92" y="545" font-size="18" fill="#536866">Tell the prescriber about past nosebleeds before starting.</text>
+
+  <text x="60" y="604" font-size="17" fill="#536866">Sources: Saudi survey 2024 (230); Turkey study 2010 (40)</text>
+</svg>
