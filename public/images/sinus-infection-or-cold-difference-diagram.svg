@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+<text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E">Sinus Infection or Cold? How to Tell the Difference</text>
+<text x="60" y="108" font-size="20" fill="#536866">Most cases are viral and clear up in 7 to 10 days</text>
+
+<!-- table header -->
+<rect x="60" y="128" width="220" height="40" fill="#12302E"/>
+<rect x="280" y="128" width="380" height="40" fill="#1FA5A0"/>
+<rect x="660" y="128" width="480" height="40" fill="#C7607D"/>
+<text x="76" y="154" font-size="18" font-weight="bold" fill="#FFFFFF">Feature</text>
+<text x="296" y="154" font-size="18" font-weight="bold" fill="#FFFFFF">Typical cold</text>
+<text x="676" y="154" font-size="18" font-weight="bold" fill="#FFFFFF">Raises concern for bacterial</text>
+
+<!-- rows -->
+<rect x="60" y="168" width="1080" height="52" fill="#FFFFFF"/>
+<rect x="60" y="220" width="1080" height="52" fill="#EEF4F3"/>
+<rect x="60" y="272" width="1080" height="52" fill="#FFFFFF"/>
+<rect x="60" y="324" width="1080" height="52" fill="#EEF4F3"/>
+<rect x="60" y="376" width="1080" height="52" fill="#FFFFFF"/>
+<line x1="280" y1="168" x2="280" y2="428" stroke="#C9DAD7" stroke-width="2"/>
+<line x1="660" y1="168" x2="660" y2="428" stroke="#C9DAD7" stroke-width="2"/>
+
+<g font-size="18" fill="#12302E">
+<text x="76" y="200" font-weight="bold">Facial pain</text>
+<text x="296" y="200">Mild, if any</text>
+<text x="676" y="200">One-sided, notable pain or pressure</text>
+
+<text x="76" y="252" font-weight="bold">Fever</text>
+<text x="296" y="252">Absent or mild</text>
+<text x="676" y="252">Above 102°F (39°C)</text>
+
+<text x="76" y="304" font-weight="bold">Discharge</text>
+<text x="296" y="304">Clear, then often thicker</text>
+<text x="676" y="304">Thick, colored, with a blocked nose</text>
+
+<text x="76" y="356" font-weight="bold">Course</text>
+<text x="296" y="356">Slowly improves</text>
+<text x="676" y="356">Severe at first, or worse later</text>
+
+<text x="76" y="408" font-weight="bold">Length</text>
+<text x="296" y="408">About 7 to 10 days</text>
+<text x="676" y="408">7 or more days, no improvement</text>
+</g>
+
+<!-- box 1 -->
+<rect x="60" y="448" width="340" height="124" rx="14" fill="#FFFFFF" stroke="#1FA5A0" stroke-width="3"/>
+<text x="80" y="478" font-size="18" font-weight="bold" fill="#1FA5A0">Doctors think bacterial if:</text>
+<g font-size="17" fill="#12302E">
+<text x="80" y="506">• Severe for 3 or more days</text>
+<text x="80" y="530">• Worse after 3 to 5 days</text>
+<text x="80" y="554">• Lasts 7 or more days</text>
+</g>
+
+<!-- box 2 -->
+<rect x="430" y="448" width="340" height="124" rx="14" fill="#FFFFFF" stroke="#536866" stroke-width="3"/>
+<text x="450" y="478" font-size="18" font-weight="bold" fill="#536866">Not proof of bacteria:</text>
+<g font-size="17" fill="#12302E">
+<text x="450" y="506">• Green or yellow mucus</text>
+<text x="450" y="530">• Fever</text>
+<text x="450" y="554" fill="#536866">Viruses can cause both.</text>
+</g>
+
+<!-- box 3 -->
+<rect x="800" y="448" width="340" height="124" rx="14" fill="#FFFFFF" stroke="#C7607D" stroke-width="3"/>
+<text x="820" y="478" font-size="18" font-weight="bold" fill="#C7607D">Urgent medical care for:</text>
+<g font-size="17" fill="#12302E">
+<text x="820" y="506">• Swelling around the eye</text>
+<text x="820" y="530">• Vision changes</text>
+<text x="820" y="554">• Stiff neck or confusion</text>
+</g>
+
+<text x="60" y="604" font-size="17" fill="#536866">Sources: American Family Physician review (2025); StatPearls (2025)</text>
+</svg>

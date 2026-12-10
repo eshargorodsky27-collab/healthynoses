@@ -1,5 +1,5 @@
 {
-  "slot": 3,
+  "slot": 0,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -25,7 +25,8 @@
     "Nose pressure and congestion on flights",
     "Using a humidifier correctly for nasal comfort",
     "Mouth breathing vs nose breathing: what the research shows",
-    "Dry nose from isotretinoin and other acne medications"
+    "Dry nose from isotretinoin and other acne medications",
+    "Sinus infection or cold? How to tell the difference"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -45,11 +46,13 @@
     "openverse:1b35fbf7-be7a-4be2-89d4-066ddd081453",
     "openverse:0a4424af-0fcb-422d-b523-a2ed605589ed",
     "openverse:34aa89fb-16b5-4fb2-8809-4a618a0e893b",
-    "openverse:742fa55b-2d89-46e8-8dd9-198c16a22647"
+    "openverse:742fa55b-2d89-46e8-8dd9-198c16a22647",
+    "openverse:3bbf4532-5645-4b21-b314-7d3905448a47",
+    "openverse:58b6cd08-92b9-430d-9440-2091349a07a2"
   ],
   "lastPost": {
-    "date": "2026-12-07",
-    "slug": "isotretinoin-dry-nose-nosebleeds-guide",
-    "topic": "Dry nose from isotretinoin and other acne medications"
+    "date": "2026-12-09",
+    "slug": "sinus-infection-or-cold-difference",
+    "topic": "Sinus infection or cold? How to tell the difference"
   }
 }
