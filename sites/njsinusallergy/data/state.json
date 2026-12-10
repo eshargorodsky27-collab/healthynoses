@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -21,7 +21,8 @@
     "Postnasal drip from allergies: causes and relief",
     "Allergies or a cold? How to tell the difference",
     "Pollen counts: how to read them and plan your day",
-    "Air pollution and worse allergy symptoms: the evidence"
+    "Air pollution and worse allergy symptoms: the evidence",
+    "Weather changes and sinus pain: is it real?"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -43,11 +44,13 @@
     "openverse:22a8b26a-41f4-42ca-a1fa-67429c05cdf8",
     "openverse:5a5a8fb6-d683-429f-b766-6ce3d35b7aa7",
     "openverse:45385a80-d0c9-4668-8d1c-34d56de52e7a",
-    "openverse:f9cbe46e-a21c-4240-885c-6d0165f14be4"
+    "openverse:f9cbe46e-a21c-4240-885c-6d0165f14be4",
+    "openverse:7d952271-8a9f-43b8-9281-c8d7aed9e3b9",
+    "openverse:2c14dbda-407b-4e9a-94d7-8457c9eadeb8"
   ],
   "lastPost": {
-    "date": "2026-12-07",
-    "slug": "air-pollution-allergy-symptoms-evidence",
-    "topic": "Air pollution and worse allergy symptoms: the evidence"
+    "date": "2026-12-10",
+    "slug": "weather-changes-sinus-pain-real",
+    "topic": "Weather changes and sinus pain: is it real?"
   }
 }

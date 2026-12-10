@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Weather Changes and Sinus Pain: Is the Link Real?</text>
+  <text x="60" y="112" font-size="20" fill="#5A6455">What 116 webpages claimed about air pressure changes</text>
+
+  <!-- Chart card -->
+  <rect x="60" y="140" width="640" height="420" rx="16" fill="#FFFFFF" stroke="#D9D8C6" stroke-width="2"/>
+  <text x="90" y="182" font-size="20" font-weight="bold" fill="#1E2A1A">Share of pages linking pressure changes to:</text>
+
+  <text x="90" y="228" font-size="18" fill="#1E2A1A">Sinusitis (36 pages), called unsubstantiated</text>
+  <rect x="90" y="242" width="580" height="44" rx="8" fill="#F6F5EE"/>
+  <rect x="90" y="242" width="180" height="44" rx="8" fill="#C98A12"/>
+  <text x="284" y="275" font-size="28" font-weight="bold" fill="#1E2A1A">31%</text>
+
+  <text x="90" y="332" font-size="18" fill="#1E2A1A">Migraine (67 pages)</text>
+  <rect x="90" y="346" width="580" height="44" rx="8" fill="#F6F5EE"/>
+  <rect x="90" y="346" width="336" height="44" rx="8" fill="#4F7F23"/>
+  <text x="440" y="379" font-size="28" font-weight="bold" fill="#1E2A1A">58%</text>
+
+  <line x1="90" y1="424" x2="670" y2="424" stroke="#D9D8C6" stroke-width="2"/>
+  <text x="90" y="460" font-size="18" fill="#1E2A1A">Migraine can feel like sinus pressure in the face.</text>
+  <text x="90" y="492" font-size="17" fill="#5A6455">The study counted website claims, not patient pain.</text>
+  <text x="90" y="522" font-size="17" fill="#5A6455">Bars show percent of all 116 pages reviewed.</text>
+
+  <!-- Right top card -->
+  <rect x="730" y="140" width="410" height="150" rx="16" fill="#FFFFFF" stroke="#D9D8C6" stroke-width="2"/>
+  <rect x="730" y="140" width="10" height="150" rx="4" fill="#4F7F23"/>
+  <text x="764" y="182" font-size="20" font-weight="bold" fill="#1E2A1A">Air can still irritate the nose</text>
+  <text x="764" y="218" font-size="17" fill="#1E2A1A">Cold, dry, humid or stormy air can</text>
+  <text x="764" y="244" font-size="17" fill="#1E2A1A">cause congestion without infection.</text>
+  <text x="764" y="270" font-size="17" fill="#5A6455">The nose reacts; the sinuses may be fine.</text>
+
+  <!-- Right bottom card -->
+  <rect x="730" y="306" width="410" height="254" rx="16" fill="#FFFFFF" stroke="#D9D8C6" stroke-width="2"/>
+  <rect x="730" y="306" width="10" height="254" rx="4" fill="#C98A12"/>
+  <text x="764" y="348" font-size="20" font-weight="bold" fill="#1E2A1A">See a doctor if you have:</text>
+  <circle cx="774" cy="388" r="8" fill="#C98A12"/>
+  <text x="796" y="394" font-size="18" fill="#1E2A1A">Fever</text>
+  <circle cx="774" cy="430" r="8" fill="#C98A12"/>
+  <text x="796" y="436" font-size="18" fill="#1E2A1A">Thick colored mucus</text>
+  <circle cx="774" cy="472" r="8" fill="#C98A12"/>
+  <text x="796" y="478" font-size="18" fill="#1E2A1A">Swelling around the eyes</text>
+  <circle cx="774" cy="514" r="8" fill="#C98A12"/>
+  <text x="796" y="520" font-size="18" fill="#1E2A1A">Symptoms lasting past 10 days</text>
+
+  <text x="60" y="604" font-size="17" fill="#5A6455">Source: 2024 review of 116 webpages, ENT journal</text>
+</svg>
