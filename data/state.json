@@ -1,5 +1,5 @@
 {
-  "slot": 0,
+  "slot": 1,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -26,7 +26,8 @@
     "Using a humidifier correctly for nasal comfort",
     "Mouth breathing vs nose breathing: what the research shows",
     "Dry nose from isotretinoin and other acne medications",
-    "Sinus infection or cold? How to tell the difference"
+    "Sinus infection or cold? How to tell the difference",
+    "Rose geranium oil and other botanical oils used in the nose"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -48,11 +49,13 @@
     "openverse:34aa89fb-16b5-4fb2-8809-4a618a0e893b",
     "openverse:742fa55b-2d89-46e8-8dd9-198c16a22647",
     "openverse:3bbf4532-5645-4b21-b314-7d3905448a47",
-    "openverse:58b6cd08-92b9-430d-9440-2091349a07a2"
+    "openverse:58b6cd08-92b9-430d-9440-2091349a07a2",
+    "openverse:1e863656-14b6-4b92-a76b-275753bdab9e",
+    "openverse:720c2cd8-7b30-4a57-a706-798d1d8a8da5"
   ],
   "lastPost": {
-    "date": "2026-12-09",
-    "slug": "sinus-infection-or-cold-difference",
-    "topic": "Sinus infection or cold? How to tell the difference"
+    "date": "2026-12-12",
+    "slug": "rose-geranium-oil-botanical-oils-nose",
+    "topic": "Rose geranium oil and other botanical oils used in the nose"
   }
 }

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E">Rose Geranium Oil in the Nose: What Research Shows</text>
+  <text x="60" y="112" font-size="20" fill="#536866">Four studies reviewed, none tested inside a human nose</text>
+
+  <text x="80" y="170" font-size="17" font-weight="bold" fill="#536866">Study</text>
+  <text x="330" y="170" font-size="17" font-weight="bold" fill="#536866">What was tested</text>
+  <text x="640" y="170" font-size="17" font-weight="bold" fill="#536866">What it found</text>
+  <text x="990" y="170" font-size="17" font-weight="bold" fill="#536866">Nose tested?</text>
+  <line x1="60" y1="180" x2="1140" y2="180" stroke="#C9DAD7" stroke-width="2"/>
+
+  <!-- Row 1 -->
+  <rect x="60" y="190" width="1080" height="70" rx="14" fill="#FFFFFF"/>
+  <rect x="60" y="190" width="8" height="70" rx="4" fill="#1FA5A0"/>
+  <text x="80" y="220" font-size="18" font-weight="bold" fill="#12302E">Michalak, 2023</text>
+  <text x="80" y="244" font-size="17" fill="#536866">Skin-care review</text>
+  <text x="330" y="220" font-size="17" fill="#12302E">Review of plant extracts</text>
+  <text x="330" y="244" font-size="17" fill="#12302E">used in skin care</text>
+  <text x="640" y="220" font-size="17" fill="#12302E">Geranium listed as protective,</text>
+  <text x="640" y="244" font-size="17" fill="#12302E">aromatic agent, not moisturizer</text>
+  <rect x="990" y="212" width="130" height="34" rx="17" fill="#C7607D"/>
+  <text x="1055" y="235" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">No</text>
+
+  <!-- Row 2 -->
+  <rect x="60" y="270" width="1080" height="70" rx="14" fill="#FFFFFF"/>
+  <rect x="60" y="270" width="8" height="70" rx="4" fill="#1FA5A0"/>
+  <text x="80" y="300" font-size="18" font-weight="bold" fill="#12302E">Boyko et al., 2021</text>
+  <text x="80" y="324" font-size="17" fill="#536866">Lab test, a parasite</text>
+  <text x="330" y="300" font-size="17" fill="#12302E">14 essential oils at 0.5%,</text>
+  <text x="330" y="324" font-size="17" fill="#12302E">72 hours</text>
+  <text x="640" y="300" font-size="17" fill="#12302E">Rose geranium had no effect</text>
+  <text x="640" y="324" font-size="17" fill="#12302E">on sporulation</text>
+  <rect x="990" y="292" width="130" height="34" rx="17" fill="#C7607D"/>
+  <text x="1055" y="315" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">No</text>
+
+  <!-- Row 3 -->
+  <rect x="60" y="350" width="1080" height="70" rx="14" fill="#FFFFFF"/>
+  <rect x="60" y="350" width="8" height="70" rx="4" fill="#1FA5A0"/>
+  <text x="80" y="380" font-size="18" font-weight="bold" fill="#12302E">Zmozinski et al., 2024</text>
+  <text x="80" y="404" font-size="17" fill="#536866">Boat-hull coating</text>
+  <text x="330" y="380" font-size="17" fill="#12302E">Silicone coatings blended</text>
+  <text x="330" y="404" font-size="17" fill="#12302E">with geranium oil, at sea</text>
+  <text x="640" y="380" font-size="17" fill="#12302E">Less biofilm from one marine</text>
+  <text x="640" y="404" font-size="17" fill="#12302E">bacterium; no human tissue</text>
+  <rect x="990" y="372" width="130" height="34" rx="17" fill="#C7607D"/>
+  <text x="1055" y="395" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">No</text>
+
+  <!-- Row 4 -->
+  <rect x="60" y="430" width="1080" height="70" rx="14" fill="#FFFFFF"/>
+  <rect x="60" y="430" width="8" height="70" rx="4" fill="#1FA5A0"/>
+  <text x="80" y="460" font-size="18" font-weight="bold" fill="#12302E">Torres Neto et al., 2022</text>
+  <text x="80" y="484" font-size="17" fill="#536866">Lab cell study</text>
+  <text x="330" y="460" font-size="17" fill="#12302E">12 essential oils vs. viral</text>
+  <text x="330" y="484" font-size="17" fill="#12302E">cell entry, in lab cells</text>
+  <text x="640" y="460" font-size="17" fill="#12302E">Cell work only; no protection</text>
+  <text x="640" y="484" font-size="17" fill="#12302E">shown for oils in a nose</text>
+  <rect x="990" y="452" width="130" height="34" rx="17" fill="#C7607D"/>
+  <text x="1055" y="475" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">No</text>
+
+  <!-- Takeaway -->
+  <rect x="60" y="514" width="1080" height="68" rx="14" fill="#12302E"/>
+  <text x="84" y="541" font-size="18" font-weight="bold" fill="#FFFFFF">Results for one oil do not carry over to another oil.</text>
+  <text x="84" y="568" font-size="17" fill="#EEF4F3">Pure essential oils can irritate the nasal lining.</text>
+
+  <text x="60" y="613" font-size="17" fill="#536866">Source: four studies, 2021 to 2024, as reviewed in the article</text>
+</svg>
