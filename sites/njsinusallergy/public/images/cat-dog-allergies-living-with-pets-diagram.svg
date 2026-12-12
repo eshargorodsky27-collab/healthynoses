@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">A Positive Dog Allergy Test Is Not the Whole Story</text>
+  <text x="60" y="112" font-size="20" fill="#5A6455">What happened in 507 children with a positive skin test to dog</text>
+
+  <text x="380" y="146" font-size="17" fill="#5A6455">0%</text>
+  <text x="940" y="146" font-size="17" fill="#5A6455" text-anchor="end">100%</text>
+
+  <!-- Row 1 -->
+  <text x="60" y="178" font-size="18" font-weight="bold" fill="#1E2A1A">Symptoms after dog exposure</text>
+  <text x="60" y="200" font-size="17" fill="#5A6455">164 of 507 children</text>
+  <rect x="380" y="160" width="560" height="40" rx="8" fill="#D9D8C6"/>
+  <rect x="380" y="160" width="180.9" height="40" rx="8" fill="#C98A12"/>
+  <text x="960" y="190" font-size="28" font-weight="bold" fill="#C98A12">32.3%</text>
+
+  <!-- Row 2 -->
+  <text x="60" y="253" font-size="18" font-weight="bold" fill="#1E2A1A">Allergic rhinitis</text>
+  <text x="60" y="275" font-size="17" fill="#5A6455">of the 507 children</text>
+  <rect x="380" y="235" width="560" height="40" rx="8" fill="#D9D8C6"/>
+  <rect x="380" y="235" width="468.2" height="40" rx="8" fill="#4F7F23"/>
+  <text x="960" y="265" font-size="28" font-weight="bold" fill="#4F7F23">83.6%</text>
+
+  <!-- Row 3 -->
+  <text x="60" y="328" font-size="18" font-weight="bold" fill="#1E2A1A">Asthma</text>
+  <text x="60" y="350" font-size="17" fill="#5A6455">of the 507 children</text>
+  <rect x="380" y="310" width="560" height="40" rx="8" fill="#D9D8C6"/>
+  <rect x="380" y="310" width="258.7" height="40" rx="8" fill="#4F7F23"/>
+  <text x="960" y="340" font-size="28" font-weight="bold" fill="#4F7F23">46.2%</text>
+
+  <!-- Row 4 -->
+  <text x="60" y="403" font-size="18" font-weight="bold" fill="#1E2A1A">Allergic to several things</text>
+  <text x="60" y="425" font-size="17" fill="#5A6455">such as pollen or cats</text>
+  <rect x="380" y="385" width="560" height="40" rx="8" fill="#D9D8C6"/>
+  <rect x="380" y="385" width="546.6" height="40" rx="8" fill="#4F7F23"/>
+  <text x="960" y="415" font-size="28" font-weight="bold" fill="#4F7F23">97.6%</text>
+
+  <!-- Takeaway -->
+  <rect x="60" y="460" width="1080" height="96" rx="14" fill="#FFFFFF"/>
+  <rect x="60" y="460" width="12" height="96" rx="6" fill="#C98A12"/>
+  <text x="96" y="499" font-size="22" font-weight="bold" fill="#1E2A1A">A positive test means the immune system noticed</text>
+  <text x="96" y="530" font-size="22" fill="#1E2A1A">the animal. It does not always mean you get sick.</text>
+
+  <text x="60" y="600" font-size="17" fill="#5A6455">Source: 2024 study, one children's hospital in Ankara, Turkey</text>
+</svg>
