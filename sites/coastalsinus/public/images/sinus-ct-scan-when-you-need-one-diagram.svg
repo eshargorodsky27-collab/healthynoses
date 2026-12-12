@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Sinus CT Scans: When You Need One and When You Don't</text>
+  <text x="60" y="112" font-size="20" fill="#4E5E6E">Most first sinus infections are diagnosed without imaging</text>
+
+  <!-- Left card -->
+  <rect x="60" y="140" width="340" height="420" rx="16" fill="#F5F0E7" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="84" y="185" font-size="22" font-weight="bold" fill="#10253A">Usually not needed</text>
+  <line x1="84" y1="205" x2="376" y2="205" stroke="#D8CFBE" stroke-width="2"/>
+
+  <circle cx="92" cy="242" r="10" fill="#4E5E6E"/>
+  <line x1="87" y1="242" x2="97" y2="242" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="114" y="240" font-size="18" fill="#10253A">First sinus infection,</text>
+  <text x="114" y="262" font-size="18" fill="#10253A">and it is improving</text>
+
+  <circle cx="92" cy="307" r="10" fill="#4E5E6E"/>
+  <line x1="87" y1="307" x2="97" y2="307" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="114" y="305" font-size="18" fill="#10253A">Headache only, with no</text>
+  <text x="114" y="327" font-size="18" fill="#10253A">nasal symptoms</text>
+
+  <line x1="84" y1="352" x2="376" y2="352" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="84" y="382" font-size="18" font-weight="bold" fill="#1F7AA3">Also worth knowing</text>
+  <text x="84" y="410" font-size="17" fill="#4E5E6E">Sinuplasty needs both symptoms</text>
+  <text x="84" y="432" font-size="17" fill="#4E5E6E">and CT findings, not just one.</text>
+  <text x="84" y="466" font-size="17" fill="#4E5E6E">Ultra-low-dose cone-beam CT was</text>
+  <text x="84" y="488" font-size="17" fill="#4E5E6E">sufficient in 99% of scans when</text>
+  <text x="84" y="510" font-size="17" fill="#4E5E6E">sinuses were mostly clear (n=33).</text>
+
+  <!-- Right card -->
+  <rect x="420" y="140" width="720" height="420" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="446" y="185" font-size="22" font-weight="bold" fill="#10253A">CT is usually considered when…</text>
+  <line x1="446" y1="205" x2="1114" y2="205" stroke="#D8CFBE" stroke-width="2"/>
+
+  <!-- rows -->
+  <circle cx="460" cy="235" r="10" fill="#1F7AA3"/>
+  <path d="M455 235 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="484" y="241" font-size="18" fill="#10253A">Returning or months-long despite treatment</text>
+  <rect x="980" y="220" width="130" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="1045" y="241" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes, often</text>
+
+  <line x1="446" y1="258" x2="1114" y2="258" stroke="#D8CFBE" stroke-width="1"/>
+  <circle cx="460" cy="281" r="10" fill="#1F7AA3"/>
+  <path d="M455 281 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="484" y="287" font-size="18" fill="#10253A">Blockage on one side that won't go away</text>
+  <rect x="980" y="266" width="130" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="1045" y="287" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes</text>
+
+  <line x1="446" y1="304" x2="1114" y2="304" stroke="#D8CFBE" stroke-width="1"/>
+  <circle cx="460" cy="327" r="10" fill="#1F7AA3"/>
+  <path d="M455 327 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="484" y="333" font-size="18" fill="#10253A">Nosebleeds with blockage</text>
+  <rect x="980" y="312" width="130" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="1045" y="333" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes</text>
+
+  <line x1="446" y1="350" x2="1114" y2="350" stroke="#D8CFBE" stroke-width="1"/>
+  <circle cx="460" cy="373" r="10" fill="#1F7AA3"/>
+  <path d="M455 373 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="484" y="379" font-size="18" fill="#10253A">Facial pain that is hard to explain</text>
+  <rect x="980" y="358" width="130" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="1045" y="379" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes</text>
+
+  <line x1="446" y1="396" x2="1114" y2="396" stroke="#D8CFBE" stroke-width="1"/>
+  <circle cx="460" cy="419" r="10" fill="#1F7AA3"/>
+  <path d="M455 419 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="484" y="425" font-size="18" fill="#10253A">A mass seen during nasal endoscopy</text>
+  <rect x="980" y="404" width="130" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="1045" y="425" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes</text>
+
+  <line x1="446" y1="442" x2="1114" y2="442" stroke="#D8CFBE" stroke-width="1"/>
+  <circle cx="460" cy="465" r="10" fill="#1F7AA3"/>
+  <path d="M455 465 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="484" y="471" font-size="18" fill="#10253A">Planning sinus surgery</text>
+  <rect x="980" y="450" width="130" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="1045" y="471" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes</text>
+
+  <line x1="446" y1="488" x2="1114" y2="488" stroke="#D8CFBE" stroke-width="1"/>
+  <circle cx="460" cy="511" r="10" fill="#D9774B"/>
+  <rect x="458.500" y="503" width="3" height="10" fill="#FFFFFF"/>
+  <circle cx="460" cy="516" r="1.800" fill="#FFFFFF"/>
+  <text x="484" y="517" font-size="18" font-weight="bold" fill="#10253A">Eye or neurological symptoms</text>
+  <rect x="965" y="496" width="145" height="30" rx="15" fill="#D9774B"/>
+  <text x="1037" y="517" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Yes, urgently</text>
+
+  <text x="60" y="603" font-size="17" fill="#4E5E6E">Sources: Whyte &amp; Boeddinghaus 2020; Cingi et al. 2019; Tamminen et al. 2023</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "slot": 3,
+  "slot": 0,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -21,7 +21,8 @@
     "Recovering from sinus surgery: the first two weeks",
     "Dry, irritated nose after sinus rinses and sprays",
     "Biologics for nasal polyps: what the trials showed",
-    "Fall weather swings at the shore and sinus symptoms"
+    "Fall weather swings at the shore and sinus symptoms",
+    "Sinus CT scans: when you need one"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -53,11 +54,13 @@
     "openverse:89fde67a-c796-468d-9d20-212444265818",
     "openverse:f391213c-e716-4677-9f60-b3a535c3aeae",
     "openverse:56561d05-d135-454e-b298-112c808c8402",
-    "openverse:0efbefe6-b0ba-4ddd-96f8-51af936fc539"
+    "openverse:0efbefe6-b0ba-4ddd-96f8-51af936fc539",
+    "openverse:78583437-84ff-4ef3-a814-beaa9ae981b0",
+    "openverse:d9ee5d49-e37e-4555-944c-ebabd8b510b4"
   ],
   "lastPost": {
-    "date": "2026-12-10",
-    "slug": "fall-weather-swings-sinus-symptoms-shore",
-    "topic": "Fall weather swings at the shore and sinus symptoms"
+    "date": "2026-12-12",
+    "slug": "sinus-ct-scan-when-you-need-one",
+    "topic": "Sinus CT scans: when you need one"
   }
 }
