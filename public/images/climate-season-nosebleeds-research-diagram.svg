@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E" textLength="1040" lengthAdjust="spacingAndGlyphs">Climate, Season and Nosebleeds: What the Research Shows</text>
+  <text x="60" y="112" font-size="20" fill="#536866">Three studies, three different answers</text>
+
+  <!-- Card 1 -->
+  <rect x="60" y="140" width="340" height="340" rx="16" fill="#FFFFFF"/>
+  <text x="80" y="178" font-size="22" font-weight="bold" fill="#12302E">Alberta, adults (2014)</text>
+  <text x="80" y="206" font-size="17" fill="#536866">4,315 ER visits over 3 years</text>
+  <line x1="80" y1="224" x2="380" y2="224" stroke="#1FA5A0" stroke-width="3"/>
+  <text x="80" y="256" font-size="17" fill="#536866">More visits on</text>
+  <text x="80" y="306" font-size="40" font-weight="bold" fill="#1FA5A0">Colder days</text>
+  <text x="80" y="345" font-size="17" fill="#12302E">Monthly temperature: r = -0.835</text>
+  <text x="80" y="372" font-size="17" fill="#12302E">Daily temperature: r = -0.55</text>
+  <rect x="80" y="410" width="300" height="42" rx="10" fill="#EEF4F3"/>
+  <text x="96" y="437" font-size="17" font-weight="bold" fill="#12302E">Humidity: no link</text>
+
+  <!-- Card 2 -->
+  <rect x="430" y="140" width="340" height="340" rx="16" fill="#FFFFFF"/>
+  <text x="450" y="178" font-size="22" font-weight="bold" fill="#12302E">Children, review (2024)</text>
+  <text x="450" y="206" font-size="17" fill="#536866">8 studies, 55,176 children</text>
+  <line x1="450" y1="224" x2="750" y2="224" stroke="#C7607D" stroke-width="3"/>
+  <text x="450" y="256" font-size="17" fill="#536866">Nosebleeds peaked in</text>
+  <text x="450" y="306" font-size="40" font-weight="bold" fill="#C7607D">Summer</text>
+  <text x="450" y="345" font-size="17" fill="#12302E">Heat, sun and ozone higher</text>
+  <text x="450" y="372" font-size="17" fill="#12302E">Lower air pressure also linked</text>
+  <rect x="450" y="410" width="300" height="42" rx="10" fill="#EEF4F3"/>
+  <text x="466" y="437" font-size="17" font-weight="bold" fill="#12302E">Humidity: no link</text>
+
+  <!-- Card 3 -->
+  <rect x="800" y="140" width="340" height="340" rx="16" fill="#FFFFFF"/>
+  <text x="820" y="178" font-size="22" font-weight="bold" fill="#12302E">UK hospitals (2026)</text>
+  <text x="820" y="206" font-size="17" fill="#536866">2,201 cases over 2 years</text>
+  <line x1="820" y1="224" x2="1120" y2="224" stroke="#1FA5A0" stroke-width="3"/>
+  <text x="820" y="256" font-size="17" fill="#12302E">ER visits peak in winter</text>
+  <rect x="820" y="266" width="300" height="30" rx="6" fill="#C9DAD7"/>
+  <rect x="820" y="266" width="274" height="30" rx="6" fill="#1FA5A0"/>
+  <text x="834" y="288" font-size="17" font-weight="bold" fill="#FFFFFF">27.0%</text>
+  <text x="820" y="332" font-size="17" fill="#12302E">Admissions peak in spring</text>
+  <rect x="820" y="342" width="300" height="30" rx="6" fill="#C9DAD7"/>
+  <rect x="820" y="342" width="300" height="30" rx="6" fill="#C7607D"/>
+  <text x="834" y="364" font-size="17" font-weight="bold" fill="#FFFFFF">29.6%</text>
+  <rect x="820" y="410" width="300" height="42" rx="10" fill="#EEF4F3"/>
+  <text x="836" y="437" font-size="17" font-weight="bold" fill="#12302E">10°C threshold split groups</text>
+
+  <!-- Takeaway -->
+  <rect x="60" y="500" width="1080" height="76" rx="16" fill="#12302E"/>
+  <text x="84" y="530" font-size="20" font-weight="bold" fill="#FFFFFF">Patterns, not causes.</text>
+  <text x="84" y="558" font-size="20" fill="#FFFFFF">A 2026 pilot found weather links can flip year to year.</text>
+
+  <text x="60" y="610" font-size="17" fill="#536866">Sources: Alberta ER study, 2024 review, UK hospital studies</text>
+</svg>
