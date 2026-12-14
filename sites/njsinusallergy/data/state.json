@@ -1,5 +1,5 @@
 {
-  "slot": 0,
+  "slot": 1,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -23,7 +23,8 @@
     "Pollen counts: how to read them and plan your day",
     "Air pollution and worse allergy symptoms: the evidence",
     "Weather changes and sinus pain: is it real?",
-    "Cat and dog allergies: living with pets when you sneeze"
+    "Cat and dog allergies: living with pets when you sneeze",
+    "Allergy testing: skin prick test vs blood test"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -49,11 +50,13 @@
     "openverse:7d952271-8a9f-43b8-9281-c8d7aed9e3b9",
     "openverse:2c14dbda-407b-4e9a-94d7-8457c9eadeb8",
     "openverse:0ab9b5fa-32ac-439e-9a71-1780eaef67f9",
-    "openverse:65b5f72f-f6f1-49be-812c-66c8c568349d"
+    "openverse:65b5f72f-f6f1-49be-812c-66c8c568349d",
+    "openverse:b9d11536-cf89-4e03-8381-34fbe781811d",
+    "openverse:5913abd7-85f6-4de7-b2a3-102980a6b803"
   ],
   "lastPost": {
-    "date": "2026-12-12",
-    "slug": "cat-dog-allergies-living-with-pets",
-    "topic": "Cat and dog allergies: living with pets when you sneeze"
+    "date": "2026-12-14",
+    "slug": "skin-prick-vs-blood-allergy-test",
+    "topic": "Allergy testing: skin prick test vs blood test"
   }
 }

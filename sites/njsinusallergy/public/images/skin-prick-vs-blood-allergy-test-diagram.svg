@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Skin Prick vs Blood Allergy Test: Which Is Better?</text>
+  <text x="60" y="110" font-size="20" fill="#5A6455">Both look for IgE antibodies, but they differ in key ways</text>
+
+  <!-- column headers -->
+  <rect x="320" y="136" width="380" height="48" rx="12" fill="#4F7F23"/>
+  <text x="340" y="168" font-size="22" font-weight="bold" fill="#FFFFFF">Skin prick test</text>
+  <rect x="710" y="136" width="430" height="48" rx="12" fill="#C98A12"/>
+  <text x="730" y="168" font-size="22" font-weight="bold" fill="#1E2A1A">Blood test (specific IgE)</text>
+
+  <!-- row 1 -->
+  <rect x="60" y="196" width="1080" height="84" rx="14" fill="#FFFFFF"/>
+  <text x="80" y="245" font-size="20" font-weight="bold" fill="#1E2A1A">Time to result</text>
+  <text x="340" y="248" font-size="26" font-weight="bold" fill="#4F7F23">15 to 20 minutes</text>
+  <text x="730" y="248" font-size="26" font-weight="bold" fill="#C98A12">Usually a few days</text>
+  <line x1="705" y1="210" x2="705" y2="266" stroke="#D9D8C6" stroke-width="2"/>
+
+  <!-- row 2 -->
+  <rect x="60" y="290" width="1080" height="84" rx="14" fill="#FFFFFF"/>
+  <text x="80" y="326" font-size="20" font-weight="bold" fill="#1E2A1A">Stop antihistamines</text>
+  <text x="80" y="352" font-size="20" font-weight="bold" fill="#1E2A1A">first?</text>
+  <text x="340" y="333" font-size="22" font-weight="bold" fill="#4F7F23">Usually yes, for days</text>
+  <text x="340" y="358" font-size="17" fill="#5A6455">They can hide a skin reaction</text>
+  <text x="730" y="333" font-size="22" font-weight="bold" fill="#C98A12">No break needed</text>
+  <text x="730" y="358" font-size="17" fill="#5A6455">Handy if you cannot pause pills</text>
+  <line x1="705" y1="304" x2="705" y2="360" stroke="#D9D8C6" stroke-width="2"/>
+
+  <!-- row 3 -->
+  <rect x="60" y="384" width="1080" height="84" rx="14" fill="#FFFFFF"/>
+  <text x="80" y="420" font-size="20" font-weight="bold" fill="#1E2A1A">Same grade,</text>
+  <text x="80" y="446" font-size="20" font-weight="bold" fill="#1E2A1A">different people</text>
+  <text x="340" y="427" font-size="22" font-weight="bold" fill="#4F7F23">One grade (e.g. ++++)</text>
+  <text x="340" y="452" font-size="17" fill="#5A6455">can lump together unlike people</text>
+  <text x="730" y="427" font-size="22" font-weight="bold" fill="#C98A12">IgE number tells them apart</text>
+  <text x="730" y="452" font-size="17" fill="#5A6455">Values differed at the same skin grade</text>
+  <line x1="705" y1="398" x2="705" y2="454" stroke="#D9D8C6" stroke-width="2"/>
+
+  <!-- takeaway banner -->
+  <rect x="60" y="486" width="1080" height="80" rx="14" fill="#1E2A1A"/>
+  <rect x="60" y="486" width="12" height="80" rx="6" fill="#C98A12"/>
+  <text x="96" y="519" font-size="22" font-weight="bold" fill="#FFFFFF">A positive result shows sensitization only.</text>
+  <text x="96" y="548" font-size="20" fill="#F6F5EE">It counts as an allergy when it matches real symptoms.</text>
+
+  <text x="60" y="604" font-size="17" fill="#5A6455">Source: Italian study, 610 patients (PMID 21244783)</text>
+</svg>
