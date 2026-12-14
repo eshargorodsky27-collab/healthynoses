@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Sinus Pressure When Flying or Diving</text>
+  <text x="60" y="110" font-size="20" fill="#4E5E6E">Which sinus gets hit most, and where it hurts</text>
+
+  <text x="60" y="160" font-size="17" fill="#4E5E6E">Share of patients with CT findings</text>
+  <line x1="360" y1="172" x2="360" y2="520" stroke="#D8CFBE" stroke-width="2"/>
+
+  <!-- Frontal -->
+  <text x="60" y="206" font-size="20" font-weight="bold" fill="#10253A">Frontal</text>
+  <text x="60" y="232" font-size="17" fill="#4E5E6E">Forehead, above the eyebrows</text>
+  <rect x="360" y="188" width="322" height="40" rx="6" fill="#D9774B"/>
+  <text x="696" y="217" font-size="24" font-weight="bold" fill="#10253A">58.6%</text>
+
+  <!-- Maxillary -->
+  <text x="60" y="301" font-size="20" font-weight="bold" fill="#10253A">Maxillary</text>
+  <text x="60" y="327" font-size="17" fill="#4E5E6E">Cheeks, upper teeth</text>
+  <rect x="360" y="283" width="125" height="40" rx="6" fill="#1F7AA3"/>
+  <text x="499" y="312" font-size="24" font-weight="bold" fill="#10253A">22.8%</text>
+
+  <!-- Ethmoid -->
+  <text x="60" y="396" font-size="20" font-weight="bold" fill="#10253A">Ethmoid</text>
+  <text x="60" y="422" font-size="17" fill="#4E5E6E">Between the eyes, bridge of nose</text>
+  <rect x="360" y="378" width="85" height="40" rx="6" fill="#1F7AA3"/>
+  <text x="459" y="407" font-size="24" font-weight="bold" fill="#10253A">15.5%</text>
+
+  <!-- Sphenoid -->
+  <text x="60" y="491" font-size="20" font-weight="bold" fill="#10253A">Sphenoid</text>
+  <text x="60" y="517" font-size="17" fill="#4E5E6E">Deep in the head, behind the eyes</text>
+  <rect x="360" y="473" width="36" height="40" rx="6" fill="#1F7AA3"/>
+  <text x="410" y="502" font-size="24" font-weight="bold" fill="#10253A">6.5%</text>
+
+  <text x="60" y="556" font-size="17" fill="#10253A">Frontal pain and nosebleeds were the top symptoms.</text>
+
+  <!-- Side card -->
+  <rect x="800" y="150" width="340" height="390" rx="16" fill="#FFFFFF"/>
+  <text x="826" y="188" font-size="20" font-weight="bold" fill="#10253A">Cases by trigger</text>
+  <text x="826" y="252" font-size="48" font-weight="bold" fill="#1F7AA3">57.3%</text>
+  <text x="826" y="280" font-size="17" fill="#4E5E6E">from diving</text>
+  <text x="826" y="342" font-size="48" font-weight="bold" fill="#D9774B">26.7%</text>
+  <text x="826" y="370" font-size="17" fill="#4E5E6E">from airplane descent</text>
+  <line x1="826" y1="396" x2="1114" y2="396" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="826" y="428" font-size="17" font-weight="bold" fill="#10253A">Biggest setup: congestion</text>
+  <text x="826" y="456" font-size="17" fill="#10253A">A stuffy nose before a flight</text>
+  <text x="826" y="483" font-size="17" fill="#10253A">or dive is the thing to take</text>
+  <text x="826" y="510" font-size="17" fill="#10253A">seriously.</text>
+
+  <text x="60" y="592" font-size="17" fill="#4E5E6E">Source: systematic review of 232 case-report patients.</text>
+  <text x="60" y="616" font-size="17" fill="#4E5E6E">Shows patterns among people who sought care, not your odds.</text>
+</svg>
