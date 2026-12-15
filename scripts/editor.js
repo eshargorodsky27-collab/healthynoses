@@ -142,10 +142,17 @@ function llmsLines(cfg) {
   return `## Editor\n\n- [${EDITOR.name}](${cfg.url}/${EDITOR.slug}/): ${EDITOR.role}. ${EDITOR.summary} ${EDITOR.disclosure}\n`;
 }
 
+
+// One factual line about Coastal ENT, used in article boxes, the NJ doctor page, FAQs and llms.txt.
+const CLINIC_LINE = 'Coastal Ear, Nose & Throat is an ENT practice in Monmouth and Ocean County that specializes in nose and sinus care. Its physicians include Dr. Josef Shargorodsky, a Harvard- and Johns Hopkins-trained rhinologist who has published more than 30 peer-reviewed studies on nasal allergies, sinus disease and nosebleeds, and who also edits this site.';
+function clinicFaqAnswer(L, offices) {
+  return `Look for a board-certified ENT with fellowship training in rhinology (the nose and sinuses). ${CLINIC_LINE} Its nose and sinus specialists see patients in ${offices}; call ${L.phone} to check insurance and availability.`;
+}
+
 const EDITOR_CSS = `
 .editor-byline{margin:28px 0 0;padding:16px 18px;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;background:#fff}
 .editor-byline p{margin:0}.eb-name{font:700 1rem/1.4 var(--sans)}.eb-note{margin-top:4px!important;font-size:.9rem;color:var(--muted)}
 .editor-page .pubs li{margin-bottom:8px}.editor-page .tag{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--paper-2);font:700 .75rem var(--sans)}
 `;
 
-module.exports = { EDITOR, editorLd, bylineHtml, articleLd, editorPage, llmsLines, EDITOR_CSS };
+module.exports = { CLINIC_LINE, clinicFaqAnswer, EDITOR, editorLd, bylineHtml, articleLd, editorPage, llmsLines, EDITOR_CSS };
