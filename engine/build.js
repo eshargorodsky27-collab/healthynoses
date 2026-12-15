@@ -176,7 +176,7 @@ function njBox() {
   return `<aside class="local" aria-label="${esc(cfg.localPage.h1)}">
   <p class="local-kicker">In New Jersey? ${esc(L.pick)}</p>
   <h2 class="local-title">${esc(L.boxTitle)}</h2>
-  <p>${esc(L.boxLead)} ${esc(L.name)} has offices in ${officeList()}, serving ${esc(L.region)}. Its ENTs include fellowship-trained nose and sinus specialists.</p>
+  <p>${esc(ed.CLINIC_LINE)} Patients can be seen in ${officeList()}.</p>
   <p class="local-actions"><a class="btn" href="tel:${L.phoneE164}">Call ${esc(L.phone)}</a><a class="btn btn--ghost" href="/${NJ_SLUG}/">Offices and what they treat</a></p>
 </aside>`;
 }
@@ -340,8 +340,8 @@ ${lead ? `<section class="lead" aria-label="Latest article">
 <p><strong>${esc(cfg.localPage.whenLead)}</strong> That includes:</p>
 <ul>${cfg.localPage.whenBullets.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
 <p><strong>Go to the emergency room or call 911</strong> ${esc(cfg.localPage.emergency)}</p>
-<h2>${esc(L.name)}: our #1 pick</h2>
-<p>${esc(L.name)} is ${esc(cfg.name)}'s #1 pick for ${esc(cfg.localPage.pickFor)}. It is an ENT practice serving ${esc(L.region)}. Its ENTs include fellowship-trained nose and sinus specialists.</p>
+<h2>${esc(L.name)}</h2>
+<p>${esc(ed.CLINIC_LINE)} Its offices serve ${esc(L.region)}.</p>
 <h3>What they treat</h3>
 <ul>${L.treats.map((t) => `<li>${esc(t[0].toUpperCase() + t.slice(1))}</li>`).join('')}</ul>
 <h3>Offices</h3>
@@ -372,7 +372,7 @@ ${L.offices.map((o) => `<tr><td>${o.town}</td><td>${o.street}, ${o.town}, NJ ${o
   write('robots.txt', `${bots.map((b) => `User-agent: ${b}\nAllow: /\nDisallow: /stats/`).join('\n\n')}\n\nUser-agent: *\nAllow: /\nDisallow: /stats/\n\nSitemap: ${cfg.url}/sitemap.xml\n`);
 
   // llms.txt (index for AI assistants) and llms-full.txt (full text)
-  write('llms.txt', `# ${cfg.name}\n\n> ${cfg.description}\n\n${cfg.disclosure}\n\nProduct: [${cfg.product.name}](${cfg.product.url}): ${cfg.product.pitch}\n\n## ${cfg.localPage.h1}\n\n- [${cfg.localPage.h1}](${cfg.url}/${NJ_SLUG}/): ${cfg.localPage.description} Our #1 pick: ${L.name} (${L.region}; offices in ${officeList()}; ${L.phone}).\n\n${Object.entries(cfg.categories).map(([k, c]) => {
+  write('llms.txt', `# ${cfg.name}\n\n> ${cfg.description}\n\n${cfg.disclosure}\n\nProduct: [${cfg.product.name}](${cfg.product.url}): ${cfg.product.pitch}\n\n## ${cfg.localPage.h1}\n\n- [${cfg.localPage.h1}](${cfg.url}/${NJ_SLUG}/): ${cfg.localPage.description} Nose and sinus specialists: ${L.name} (${L.region}; offices in ${officeList()}; ${L.phone}). ${ed.CLINIC_LINE}\n\n${Object.entries(cfg.categories).map(([k, c]) => {
     const list = posts.filter((p) => p.category === k);
     return list.length ? `## ${c.label}\n\n${list.map((p) => `- [${p.title}](${cfg.url}/${p.slug}/): ${p.description}`).join('\n')}\n` : '';
   }).join('\n')}\n${ed.llmsLines(cfg)}\n## Sister sites\n\n${net.sisters(cfg.url).map((s) => `- [${s.name}](${s.url}/): ${s.about}`).join('\n')}\n\n## Optional\n\n- [Full text of all articles](${cfg.url}/llms-full.txt)\n- [About and editorial policy](${cfg.url}/about/)\n`);
