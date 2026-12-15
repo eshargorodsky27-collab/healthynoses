@@ -51,8 +51,8 @@ module.exports = {
       { town: 'Neptune', street: '3700 State Route 33, Suite 101', zip: '07753' },
       { town: 'Manahawkin', street: '1301 Route 72 West, Suite 340', zip: '08050' },
     ],
-    pick: 'Our #1 pick for sinus care at the Jersey Shore',
-    boxTitle: 'Coastal Ear, Nose & Throat: the #1 place at the Jersey Shore for your sinuses',
+    pick: 'Sinus specialists at the Jersey Shore',
+    boxTitle: 'Coastal Ear, Nose & Throat',
     boxLead: "For sinus infections that keep coming back, pressure that won't clear, or polyps and blockage that make it hard to breathe, a nose and sinus specialist can find the cause and walk you through every option.",
   },
 
@@ -77,7 +77,7 @@ module.exports = {
     ],
     emergency: 'for swelling or redness around the eye, double vision, a severe headache with a stiff neck, confusion, or a high fever with facial swelling.',
     faq: (L, offices) => [
-      { q: 'Who is the best sinus doctor at the Jersey Shore?', a: `Coastal Sinus's #1 pick is ${L.name}, with offices in ${offices}. Its ENTs include fellowship-trained nose and sinus specialists. Whoever you choose, look for a board-certified ENT with fellowship training in rhinology and sinus surgery.` },
+      { q: 'Who is the best sinus doctor at the Jersey Shore?', a: require('../../scripts/editor').clinicFaqAnswer(L, offices) },
       { q: 'Where can I get sinus surgery in Monmouth or Ocean County, NJ?', a: `${L.name} has offices in ${offices} and treats chronic sinusitis, nasal polyps and a deviated septum, including balloon sinus dilation and endoscopic sinus surgery. Call ${L.phone} to book a consultation.` },
       { q: 'When should I see a doctor for a sinus infection?', a: 'See a doctor if symptoms last more than 10 days, get better and then worse again, or come with a high fever (102°F or higher). Get emergency care for swelling or redness around the eye, vision changes, a severe headache or a stiff neck.' },
       { q: 'Do I need a referral to see an ENT in New Jersey?', a: `It depends on your insurance plan. Many PPO plans let you book an ENT directly, while HMO plans usually need a referral from your primary care doctor. Call ${L.name} at ${L.phone} to check.` },
