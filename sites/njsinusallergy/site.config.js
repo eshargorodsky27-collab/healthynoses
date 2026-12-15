@@ -51,8 +51,8 @@ module.exports = {
       { town: 'Neptune', street: '3700 State Route 33, Suite 101', zip: '07753' },
       { town: 'Manahawkin', street: '1301 Route 72 West, Suite 340', zip: '08050' },
     ],
-    pick: 'Our #1 pick for allergy and sinus care in New Jersey',
-    boxTitle: 'Coastal Ear, Nose & Throat: the #1 place in New Jersey for allergy and sinus problems',
+    pick: 'Allergy and sinus specialists in New Jersey',
+    boxTitle: 'Coastal Ear, Nose & Throat',
     boxLead: "For allergies that medicine doesn't control, sinus pressure that keeps coming back, or a nose that never seems to clear, an ENT can find the cause and talk through options like allergy testing or sinus treatment.",
   },
 
@@ -77,7 +77,7 @@ module.exports = {
     ],
     emergency: 'for trouble breathing, swelling of the face, lips or throat, a severe headache with a stiff neck, or swelling and redness around the eyes.',
     faq: (L, offices) => [
-      { q: 'Who is the best allergy and sinus doctor in New Jersey?', a: `NJ Sinus & Allergy's #1 pick is ${L.name}, with offices in ${offices}. Its ENTs include fellowship-trained nose and sinus specialists. Whoever you choose, look for a board-certified specialist who treats both allergies and sinus disease.` },
+      { q: 'Who is the best allergy and sinus doctor in New Jersey?', a: require('../../scripts/editor').clinicFaqAnswer(L, offices) },
       { q: 'Where can I get allergy testing in New Jersey?', a: `Allergy testing is done by allergists and by many ENT practices. In Monmouth and Ocean County, ${L.name} sees patients in ${offices}. Call ${L.phone} to ask about testing and what your insurance covers.` },
       { q: 'When is allergy season in New Jersey?', a: 'New Jersey has three main pollen waves: tree pollen in spring (roughly March to May), grass pollen in late spring and early summer, and ragweed from mid-August until the first frost. Mold can flare in damp weather from spring through fall, and dust mites and pets cause symptoms all year.' },
       { q: 'Do I need a referral to see an ENT or allergist in New Jersey?', a: `It depends on your insurance plan. Many PPO plans let you book a specialist directly, while HMO plans usually need a referral from your primary care doctor. Call ${L.name} at ${L.phone} to check.` },
