@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Acupuncture for Allergic Rhinitis: What the Trials Found</text>
+  <text x="60" y="112" font-size="20" fill="#5A6455">Two reviews of randomized trials, adults unless noted</text>
+
+  <!-- header -->
+  <text x="80" y="160" font-size="17" font-weight="bold" fill="#5A6455">COMPARISON</text>
+  <text x="420" y="160" font-size="17" font-weight="bold" fill="#5A6455">WHAT THEY FOUND</text>
+  <text x="810" y="160" font-size="17" font-weight="bold" fill="#5A6455">HOW SOLID IS IT?</text>
+  <line x1="60" y1="171" x2="1140" y2="171" stroke="#D9D8C6" stroke-width="2"/>
+
+  <!-- row 1 -->
+  <rect x="60" y="178" width="1080" height="82" rx="12" fill="#FFFFFF"/>
+  <rect x="60" y="178" width="8" height="82" rx="4" fill="#C98A12"/>
+  <text x="84" y="208" font-size="20" font-weight="bold" fill="#1E2A1A">vs sham acupuncture</text>
+  <text x="84" y="231" font-size="17" fill="#5A6455">2022 review, 30 trials</text>
+  <text x="84" y="251" font-size="17" fill="#5A6455">4,413 people</text>
+  <text x="420" y="214" font-size="19" fill="#1E2A1A">Better on nasal symptoms and</text>
+  <text x="420" y="240" font-size="19" fill="#1E2A1A">quality of life</text>
+  <circle cx="816" cy="209" r="9" fill="#C98A12"/>
+  <text x="838" y="214" font-size="18" font-weight="bold" fill="#1E2A1A">Stress test did not</text>
+  <text x="838" y="240" font-size="18" font-weight="bold" fill="#1E2A1A">confirm the result</text>
+
+  <!-- row 2 -->
+  <rect x="60" y="268" width="1080" height="82" rx="12" fill="#F6F5EE"/>
+  <rect x="60" y="268" width="8" height="82" rx="4" fill="#5A6455"/>
+  <text x="84" y="298" font-size="20" font-weight="bold" fill="#1E2A1A">vs cetirizine or loratadine</text>
+  <text x="84" y="324" font-size="17" fill="#5A6455">2022 review</text>
+  <text x="420" y="304" font-size="19" fill="#1E2A1A">No clear difference;</text>
+  <text x="420" y="330" font-size="19" fill="#1E2A1A">effects looked similar</text>
+  <circle cx="816" cy="299" r="9" fill="#5A6455"/>
+  <text x="838" y="304" font-size="18" font-weight="bold" fill="#1E2A1A">Neither option</text>
+  <text x="838" y="330" font-size="18" font-weight="bold" fill="#1E2A1A">clearly ahead</text>
+
+  <!-- row 3 -->
+  <rect x="60" y="358" width="1080" height="82" rx="12" fill="#FFFFFF"/>
+  <rect x="60" y="358" width="8" height="82" rx="4" fill="#4F7F23"/>
+  <text x="84" y="388" font-size="20" font-weight="bold" fill="#1E2A1A">Every type vs sham</text>
+  <text x="84" y="411" font-size="17" fill="#5A6455">2020 network analysis, 39 studies</text>
+  <text x="84" y="431" font-size="17" fill="#5A6455">3,433 people</text>
+  <text x="420" y="394" font-size="19" fill="#1E2A1A">All types beat sham on symptoms;</text>
+  <text x="420" y="420" font-size="19" fill="#1E2A1A">moxibustion ranked top for nose</text>
+  <circle cx="816" cy="389" r="9" fill="#4F7F23"/>
+  <text x="838" y="394" font-size="18" font-weight="bold" fill="#1E2A1A">Most trials were of</text>
+  <text x="838" y="420" font-size="18" font-weight="bold" fill="#1E2A1A">moderate quality</text>
+
+  <!-- row 4 -->
+  <rect x="60" y="448" width="1080" height="68" rx="12" fill="#F6F5EE"/>
+  <rect x="60" y="448" width="8" height="68" rx="4" fill="#5A6455"/>
+  <text x="84" y="488" font-size="20" font-weight="bold" fill="#1E2A1A">Children and teens</text>
+  <text x="420" y="488" font-size="19" fill="#1E2A1A">Too few data to draw conclusions</text>
+  <circle cx="816" cy="482" r="9" fill="#D9D8C6" stroke="#5A6455" stroke-width="2"/>
+  <text x="838" y="488" font-size="18" font-weight="bold" fill="#1E2A1A">Unclear</text>
+
+  <!-- takeaway -->
+  <rect x="60" y="530" width="1080" height="56" rx="12" fill="#1E2A1A"/>
+  <text x="84" y="565" font-size="19" font-weight="bold" fill="#FFFFFF">Both reviews flagged bias and asked for larger trials.</text>
+
+  <text x="60" y="619" font-size="17" fill="#5A6455">Sources: He 2022 (30 trials); Yin 2020 (39 studies)</text>
+</svg>
