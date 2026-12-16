@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -29,7 +29,8 @@
     "Sinus infection or cold? How to tell the difference",
     "Rose geranium oil and other botanical oils used in the nose",
     "What research shows about how the nose filters and humidifies air",
-    "Research on climate, season and nosebleeds"
+    "Research on climate, season and nosebleeds",
+    "Dry, itchy nose in heated offices and classrooms"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -55,11 +56,13 @@
     "openverse:1e863656-14b6-4b92-a76b-275753bdab9e",
     "openverse:720c2cd8-7b30-4a57-a706-798d1d8a8da5",
     "openverse:fb4c7740-6ccd-4273-b547-5b0f5a52f38b",
-    "openverse:6eaca44e-c8af-45c4-83ef-761a55880ec6"
+    "openverse:6eaca44e-c8af-45c4-83ef-761a55880ec6",
+    "openverse:37ed8e5e-8058-4361-b7d1-5782be7f8862",
+    "openverse:3e5e261f-6e13-4230-9952-07bd43c5a94d"
   ],
   "lastPost": {
-    "date": "2026-12-13",
-    "slug": "climate-season-nosebleeds-research",
-    "topic": "Research on climate, season and nosebleeds"
+    "date": "2026-12-16",
+    "slug": "dry-itchy-nose-heated-offices-classrooms",
+    "topic": "Dry, itchy nose in heated offices and classrooms"
   }
 }

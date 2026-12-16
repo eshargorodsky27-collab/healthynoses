@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+<rect width="1200" height="640" rx="24" fill="#E3EEEC"/>
+<text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E">Dry, Itchy Nose at Work or School: Heated Room Fixes</text>
+<text x="60" y="110" font-size="20" fill="#536866">Which relative humidity range is comfortable for the nose?</text>
+
+<!-- Row 1 -->
+<rect x="60" y="134" width="1080" height="56" rx="12" fill="#FFFFFF"/>
+<text x="84" y="169" font-size="20" font-weight="bold" fill="#12302E">Below 30%</text>
+<rect x="290" y="153" width="400" height="18" rx="4" fill="#C9DAD7"/>
+<rect x="290" y="153" width="120" height="18" rx="4" fill="#C7607D"/>
+<text x="720" y="157" font-size="17" fill="#12302E">Very dry. Common in heated rooms</text>
+<text x="720" y="178" font-size="17" fill="#536866">in cold weather.</text>
+
+<!-- Row 2 -->
+<rect x="60" y="198" width="1080" height="56" rx="12" fill="#FFFFFF"/>
+<text x="84" y="233" font-size="20" font-weight="bold" fill="#12302E">30 to 40%</text>
+<rect x="290" y="217" width="400" height="18" rx="4" fill="#C9DAD7"/>
+<rect x="410" y="217" width="40" height="18" fill="#C7607D"/>
+<text x="720" y="232" font-size="17" fill="#12302E">Dry. Some people feel itching or tightness.</text>
+
+<!-- Row 3 highlighted -->
+<rect x="60" y="262" width="1080" height="56" rx="12" fill="#FFFFFF" stroke="#1FA5A0" stroke-width="3"/>
+<text x="84" y="297" font-size="20" font-weight="bold" fill="#1FA5A0">40 to 60%</text>
+<rect x="290" y="281" width="400" height="18" rx="4" fill="#C9DAD7"/>
+<rect x="450" y="281" width="80" height="18" fill="#1FA5A0"/>
+<text x="720" y="296" font-size="17" font-weight="bold" fill="#12302E">Range the overview calls optimal.</text>
+
+<!-- Row 4 -->
+<rect x="60" y="326" width="1080" height="56" rx="12" fill="#FFFFFF"/>
+<text x="84" y="361" font-size="20" font-weight="bold" fill="#12302E">Above 60%</text>
+<rect x="290" y="345" width="400" height="18" rx="4" fill="#C9DAD7"/>
+<rect x="530" y="345" width="160" height="18" rx="4" fill="#536866"/>
+<text x="720" y="351" font-size="17" fill="#12302E">Can feel damp and may favor</text>
+<text x="720" y="372" font-size="17" fill="#536866">mold and dust mites.</text>
+
+<!-- Axis -->
+<line x1="290" y1="392" x2="690" y2="392" stroke="#536866" stroke-width="2"/>
+<line x1="290" y1="388" x2="290" y2="396" stroke="#536866" stroke-width="2"/>
+<line x1="450" y1="388" x2="450" y2="396" stroke="#536866" stroke-width="2"/>
+<line x1="530" y1="388" x2="530" y2="396" stroke="#536866" stroke-width="2"/>
+<line x1="690" y1="388" x2="690" y2="396" stroke="#536866" stroke-width="2"/>
+<text x="290" y="416" font-size="17" fill="#536866" text-anchor="middle">0%</text>
+<text x="450" y="416" font-size="17" fill="#536866" text-anchor="middle">40%</text>
+<text x="530" y="416" font-size="17" fill="#536866" text-anchor="middle">60%</text>
+<text x="690" y="416" font-size="17" fill="#536866" text-anchor="middle">100%</text>
+<text x="84" y="416" font-size="17" fill="#536866">Relative humidity</text>
+
+<!-- Desk fixes -->
+<rect x="60" y="436" width="1080" height="110" rx="16" fill="#EEF4F3"/>
+<text x="84" y="469" font-size="20" font-weight="bold" fill="#12302E">Desk-level fixes when you can't control the building</text>
+<circle cx="92" cy="508" r="8" fill="#1FA5A0"/>
+<text x="114" y="514" font-size="17" fill="#12302E">Move away from heater vents</text>
+<circle cx="452" cy="508" r="8" fill="#1FA5A0"/>
+<text x="474" y="514" font-size="17" fill="#12302E">Use a saline spray or moisturizer</text>
+<circle cx="812" cy="508" r="8" fill="#1FA5A0"/>
+<text x="834" y="514" font-size="17" fill="#12302E">Read a hygrometer to check air</text>
+
+<text x="60" y="590" font-size="17" fill="#536866">Source: 2021 overview by Wolkoff, Azuma and Carrer</text>
+</svg>
