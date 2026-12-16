@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A" textLength="1060" lengthAdjust="spacingAndGlyphs">Humidity and Sinus Symptoms: What 3 Research Reviews Show</text>
+  <text x="60" y="110" font-size="20" fill="#4E5E6E">Each review covers a different piece of the question</text>
+
+  <!-- header -->
+  <rect x="60" y="128" width="1080" height="42" rx="10" fill="#10253A"/>
+  <text x="84" y="156" font-size="18" font-weight="bold" fill="#FFFFFF">Source</text>
+  <text x="414" y="156" font-size="18" font-weight="bold" fill="#FFFFFF">Humidity link</text>
+  <text x="794" y="156" font-size="18" font-weight="bold" fill="#FFFFFF">Main limit</text>
+
+  <!-- row 1 -->
+  <rect x="60" y="176" width="1080" height="92" rx="12" fill="#F5F0E7"/>
+  <rect x="60" y="176" width="10" height="92" rx="5" fill="#1F7AA3"/>
+  <text x="84" y="212" font-size="19" font-weight="bold" fill="#10253A">Nonallergic rhinitis chapter</text>
+  <text x="84" y="242" font-size="17" fill="#4E5E6E">2013 · expert review chapter</text>
+  <text x="414" y="212" font-size="17" fill="#10253A">Humidity changes are a common trigger</text>
+  <text x="414" y="242" font-size="17" fill="#4E5E6E">~7% of Americans (about 22 million)</text>
+  <text x="794" y="212" font-size="17" fill="#10253A">No humidity numbers given</text>
+  <text x="794" y="242" font-size="17" fill="#4E5E6E">Some people have no clear trigger</text>
+
+  <!-- row 2 -->
+  <rect x="60" y="274" width="1080" height="92" rx="12" fill="#F5F0E7"/>
+  <rect x="60" y="274" width="10" height="92" rx="5" fill="#D9774B"/>
+  <text x="84" y="310" font-size="19" font-weight="bold" fill="#10253A">AFRS review in Europe</text>
+  <text x="84" y="340" font-size="17" fill="#4E5E6E">2023 · literature review + 2 cases</text>
+  <text x="414" y="310" font-size="17" fill="#10253A">Hot, humid regions have more AFRS</text>
+  <text x="414" y="340" font-size="17" fill="#4E5E6E">Fungi are more common there</text>
+  <text x="794" y="310" font-size="17" fill="#10253A">Rare disease; no local rates</text>
+  <text x="794" y="340" font-size="17" fill="#4E5E6E">Two cases can't show cause</text>
+
+  <!-- row 3 -->
+  <rect x="60" y="372" width="1080" height="92" rx="12" fill="#F5F0E7"/>
+  <rect x="60" y="372" width="10" height="92" rx="5" fill="#1F7AA3"/>
+  <text x="84" y="408" font-size="19" font-weight="bold" fill="#10253A">Damp buildings and mold</text>
+  <text x="84" y="438" font-size="17" fill="#4E5E6E">2011 · CDC/NIOSH review</text>
+  <text x="414" y="408" font-size="17" fill="#10253A">Damp buildings: nasal, throat symptoms</text>
+  <text x="414" y="438" font-size="17" fill="#4E5E6E">Sinus link is getting more attention</text>
+  <text x="794" y="408" font-size="17" fill="#10253A">About indoor moisture, not weather</text>
+  <text x="794" y="438" font-size="17" fill="#4E5E6E">No safe humidity number set</text>
+
+  <!-- callout -->
+  <rect x="60" y="480" width="1080" height="80" rx="14" fill="#10253A"/>
+  <circle cx="108" cy="520" r="22" fill="#D9774B"/>
+  <text x="108" y="530" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="150" y="514" font-size="20" font-weight="bold" fill="#FFFFFF">None of the three tests a specific humidity number.</text>
+  <text x="150" y="543" font-size="18" fill="#D8CFBE">So no study here shows the best level for sinuses.</text>
+
+  <text x="60" y="598" font-size="17" fill="#4E5E6E">Sources: Settipane 2013; Kokoszka 2023; Park 2011</text>
+</svg>
