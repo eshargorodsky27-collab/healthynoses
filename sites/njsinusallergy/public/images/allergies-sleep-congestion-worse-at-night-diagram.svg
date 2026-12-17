@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Allergies and Sleep: Why Congestion Is Worse at Night</text>
+  <text x="60" y="112" font-size="20" fill="#5A6455">Common bedroom triggers and a simple fix for each</text>
+
+  <!-- header -->
+  <rect x="60" y="134" width="1080" height="42" fill="#1E2A1A"/>
+  <text x="124" y="161" font-size="18" font-weight="bold" fill="#FFFFFF">Bedroom trigger</text>
+  <text x="590" y="161" font-size="18" font-weight="bold" fill="#FFFFFF">What helps</text>
+
+  <!-- rows -->
+  <rect x="60" y="176" width="1080" height="58" fill="#FFFFFF"/>
+  <rect x="60" y="234" width="1080" height="58" fill="#F6F5EE"/>
+  <rect x="60" y="292" width="1080" height="58" fill="#FFFFFF"/>
+  <rect x="60" y="350" width="1080" height="58" fill="#F6F5EE"/>
+  <rect x="60" y="408" width="1080" height="58" fill="#FFFFFF"/>
+  <rect x="60" y="466" width="1080" height="58" fill="#F6F5EE"/>
+  <rect x="60" y="524" width="1080" height="1" fill="#D9D8C6"/>
+
+  <!-- numbers -->
+  <g fill="#4F7F23">
+    <circle cx="92" cy="205" r="15"/>
+    <circle cx="92" cy="263" r="15"/>
+    <circle cx="92" cy="321" r="15"/>
+    <circle cx="92" cy="379" r="15"/>
+    <circle cx="92" cy="437" r="15"/>
+    <circle cx="92" cy="495" r="15"/>
+  </g>
+  <g font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <text x="92" y="211">1</text>
+    <text x="92" y="269">2</text>
+    <text x="92" y="327">3</text>
+    <text x="92" y="385">4</text>
+    <text x="92" y="443">5</text>
+    <text x="92" y="501">6</text>
+  </g>
+
+  <!-- triggers -->
+  <g font-size="19" font-weight="bold" fill="#1E2A1A">
+    <text x="124" y="212">Dust mites in bedding</text>
+    <text x="124" y="270">Pet dander</text>
+    <text x="124" y="328">Pollen on hair and skin</text>
+    <text x="124" y="386">Open windows</text>
+    <text x="124" y="444">Damp rooms and mold</text>
+    <text x="124" y="502">Very dry heated air</text>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#C98A12" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M500 205 H550 M541 196 L550 205 L541 214"/>
+    <path d="M500 263 H550 M541 254 L550 263 L541 272"/>
+    <path d="M500 321 H550 M541 312 L550 321 L541 330"/>
+    <path d="M500 379 H550 M541 370 L550 379 L541 388"/>
+    <path d="M500 437 H550 M541 428 L550 437 L541 446"/>
+    <path d="M500 495 H550 M541 486 L550 495 L541 504"/>
+  </g>
+
+  <!-- fixes -->
+  <g font-size="18" fill="#1E2A1A">
+    <text x="590" y="212">Zippered covers; wash sheets weekly in hot water</text>
+    <text x="590" y="270">Keep pets off the bed, ideally out of the bedroom</text>
+    <text x="590" y="328">Shower and rinse hair before bed in pollen season</text>
+    <text x="590" y="386">Keep shut on high-pollen days; use air conditioning</text>
+    <text x="590" y="444">Fix leaks; keep indoor humidity around 30 to 50%</text>
+    <text x="590" y="502">Use a clean humidifier carefully, not overdone</text>
+  </g>
+
+  <!-- takeaway -->
+  <text x="60" y="566" font-size="19" font-weight="bold" fill="#4F7F23">Lying flat also lets swelling and mucus build up.</text>
+  <text x="60" y="598" font-size="17" fill="#5A6455">Allergic rhinitis affects nearly 1 in 6 Americans.</text>
+  <text x="60" y="620" font-size="17" fill="#5A6455">Sources: AAO-HNSF guideline 2015; Sleep Med Reviews 2011</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -27,7 +27,8 @@
     "Allergy testing: skin prick test vs blood test",
     "Pollen-food allergy syndrome (oral allergy syndrome): why raw apples, melon or carrots make your mouth itch during pollen season, and what research shows about cross-reactivity and relief",
     "Does local honey help seasonal allergies? What clinical trials have found about honey and allergic rhinitis symptoms",
-    "Does acupuncture help allergic rhinitis? What randomized trials and reviews found about sneezing, congestion and runny nose relief"
+    "Does acupuncture help allergic rhinitis? What randomized trials and reviews found about sneezing, congestion and runny nose relief",
+    "Allergies and sleep: why congestion is worse at night"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -57,11 +58,13 @@
     "openverse:b9d11536-cf89-4e03-8381-34fbe781811d",
     "openverse:5913abd7-85f6-4de7-b2a3-102980a6b803",
     "openverse:b80efee2-f237-4f5c-828e-e2b384cb248b",
-    "openverse:ff3d9434-8013-4ee3-a0a8-f77574ca5e05"
+    "openverse:ff3d9434-8013-4ee3-a0a8-f77574ca5e05",
+    "openverse:5dd41aed-5213-486a-bc3d-3c97cce019ea",
+    "openverse:4484cd8a-5e1d-4b49-b159-375e3ce66da2"
   ],
   "lastPost": {
-    "date": "2026-12-16",
-    "slug": "acupuncture-allergic-rhinitis-trials-reviews",
-    "topic": "Does acupuncture help allergic rhinitis? What randomized trials and reviews found about sneezing, congestion and runny nose relief"
+    "date": "2026-12-17",
+    "slug": "allergies-sleep-congestion-worse-at-night",
+    "topic": "Allergies and sleep: why congestion is worse at night"
   }
 }
