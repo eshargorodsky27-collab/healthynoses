@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Sea Breeze and Pollen:</text>
+  <text x="60" y="118" font-size="34" font-weight="bold" fill="#10253A">What the Shore Wind Does to Allergies</text>
+  <text x="60" y="152" font-size="20" fill="#4E5E6E">Wind direction matters more than distance from the water</text>
+
+  <!-- Left card -->
+  <rect x="60" y="180" width="520" height="335" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="60" y="180" width="520" height="56" rx="16" fill="#1F7AA3"/>
+  <rect x="60" y="212" width="520" height="24" fill="#1F7AA3"/>
+  <text x="84" y="218" font-size="24" font-weight="bold" fill="#FFFFFF">Wind from the ocean</text>
+
+  <rect x="80" y="252" width="480" height="72" rx="10" fill="#D8CFBE"/>
+  <path d="M90 252 H280 V324 H90 Q80 324 80 314 V262 Q80 252 90 252 Z" fill="#1F7AA3"/>
+  <text x="100" y="276" font-size="17" font-weight="bold" fill="#FFFFFF">SEA</text>
+  <text x="540" y="276" font-size="17" font-weight="bold" fill="#10253A" text-anchor="end">LAND</text>
+  <line x1="110" y1="304" x2="490" y2="304" stroke="#10253A" stroke-width="4"/>
+  <path d="M490 292 L514 304 L490 316 Z" fill="#10253A"/>
+
+  <circle cx="92" cy="362" r="5" fill="#1F7AA3"/>
+  <text x="108" y="368" font-size="17" fill="#10253A">Air crossed open water: usually low in pollen</text>
+  <circle cx="92" cy="400" r="5" fill="#1F7AA3"/>
+  <text x="108" y="406" font-size="17" fill="#10253A">Inland pollen is pushed away from the shore</text>
+  <circle cx="92" cy="438" r="5" fill="#1F7AA3"/>
+  <text x="108" y="444" font-size="17" fill="#10253A">Spain: coastal pollen fell in winds off the sea</text>
+  <text x="84" y="490" font-size="19" font-weight="bold" fill="#1F7AA3">Good time for plans near the water</text>
+
+  <!-- Right card -->
+  <rect x="620" y="180" width="520" height="335" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="620" y="180" width="520" height="56" rx="16" fill="#D9774B"/>
+  <rect x="620" y="212" width="520" height="24" fill="#D9774B"/>
+  <text x="644" y="218" font-size="24" font-weight="bold" fill="#FFFFFF">Wind from the land</text>
+
+  <rect x="640" y="252" width="480" height="72" rx="10" fill="#D8CFBE"/>
+  <path d="M920 252 H1110 Q1120 252 1120 262 V314 Q1120 324 1110 324 H920 Z" fill="#1F7AA3"/>
+  <text x="660" y="276" font-size="17" font-weight="bold" fill="#10253A">LAND</text>
+  <text x="1100" y="276" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="end">SEA</text>
+  <circle cx="700" cy="296" r="5" fill="#D9774B"/>
+  <circle cx="750" cy="290" r="5" fill="#D9774B"/>
+  <circle cx="800" cy="298" r="5" fill="#D9774B"/>
+  <circle cx="850" cy="291" r="5" fill="#D9774B"/>
+  <circle cx="895" cy="297" r="5" fill="#D9774B"/>
+  <line x1="680" y1="311" x2="1050" y2="311" stroke="#D9774B" stroke-width="4"/>
+  <path d="M1050 300 L1074 311 L1050 322 Z" fill="#D9774B"/>
+
+  <circle cx="652" cy="362" r="5" fill="#D9774B"/>
+  <text x="668" y="368" font-size="17" fill="#10253A">Air crossed land: carries more pollen</text>
+  <circle cx="652" cy="400" r="5" fill="#D9774B"/>
+  <text x="668" y="406" font-size="17" fill="#10253A">Hot, dry west wind can push pollen to shore</text>
+  <circle cx="652" cy="438" r="5" fill="#D9774B"/>
+  <text x="668" y="444" font-size="17" fill="#10253A">Spain: inland pollen rose in hot, dry winds</text>
+  <text x="644" y="490" font-size="19" font-weight="bold" fill="#D9774B">Keep windows shut, shorten outdoor time</text>
+
+  <!-- Bottom strip -->
+  <rect x="60" y="529" width="1080" height="62" rx="14" fill="#F5F0E7" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="84" y="554" font-size="18" font-weight="bold" fill="#10253A">The coast is not automatically allergen-free</text>
+  <text x="84" y="578" font-size="17" fill="#4E5E6E">NJ 2021: no significant mold spore gap, coast vs Pinelands</text>
+  <line x1="700" y1="541" x2="700" y2="579" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="724" y="554" font-size="18" font-weight="bold" fill="#1F7AA3">Sea breeze effect: up to 130 km inland</text>
+  <text x="724" y="578" font-size="17" fill="#4E5E6E">Local surroundings still matter most</text>
+
+  <text x="60" y="618" font-size="17" fill="#4E5E6E">Sources: 2021 New Jersey spore study; 2021 Spain pollen study</text>
+</svg>

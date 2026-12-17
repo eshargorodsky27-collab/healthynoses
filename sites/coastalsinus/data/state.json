@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -24,7 +24,8 @@
     "Fall weather swings at the shore and sinus symptoms",
     "Sinus CT scans: when you need one",
     "Sinus pressure when flying or diving",
-    "Research on humidity and sinus symptoms"
+    "Research on humidity and sinus symptoms",
+    "Pollen near the coast: what sea breezes do to allergy season"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -62,11 +63,13 @@
     "openverse:3bbdd2dd-4954-4d46-9c3d-12c09648e999",
     "openverse:ff44284e-c85c-4369-9342-752a6e498025",
     "openverse:a3a7f6b7-85ee-4447-8384-c135ada6cef7",
-    "openverse:6fede494-64db-4628-a23e-7f479f9e59e0"
+    "openverse:6fede494-64db-4628-a23e-7f479f9e59e0",
+    "openverse:44721eb6-08ed-4a5e-862d-89c4550656d2",
+    "openverse:0ab9b5fa-32ac-439e-9a71-1780eaef67f9"
   ],
   "lastPost": {
-    "date": "2026-12-16",
-    "slug": "humidity-sinus-symptoms-research-reviews",
-    "topic": "Research on humidity and sinus symptoms"
+    "date": "2026-12-17",
+    "slug": "sea-breeze-pollen-shore-allergy-season",
+    "topic": "Pollen near the coast: what sea breezes do to allergy season"
   }
 }
