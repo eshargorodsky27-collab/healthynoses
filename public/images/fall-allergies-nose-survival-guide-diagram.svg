@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E" textLength="1060" lengthAdjust="spacingAndGlyphs">Fall Allergies and Your Nose: A Practical Survival Guide</text>
+  <text x="60" y="108" font-size="20" fill="#536866">Mold and mites can keep symptoms going after pollen drops</text>
+
+  <!-- table header -->
+  <rect x="60" y="128" width="1080" height="40" fill="#1FA5A0"/>
+  <text x="84" y="154" font-size="18" font-weight="bold" fill="#FFFFFF">Trigger</text>
+  <text x="330" y="154" font-size="18" font-weight="bold" fill="#FFFFFF">Where it comes from</text>
+  <text x="700" y="154" font-size="18" font-weight="bold" fill="#FFFFFF">Why fall is hard</text>
+
+  <!-- rows -->
+  <rect x="60" y="168" width="1080" height="84" fill="#FFFFFF"/>
+  <rect x="60" y="252" width="1080" height="84" fill="#EEF4F3"/>
+  <rect x="60" y="336" width="1080" height="84" fill="#FFFFFF"/>
+  <rect x="60" y="168" width="8" height="84" fill="#C7607D"/>
+  <rect x="60" y="252" width="8" height="84" fill="#1FA5A0"/>
+  <rect x="60" y="336" width="8" height="84" fill="#1FA5A0"/>
+  <line x1="60" y1="252" x2="1140" y2="252" stroke="#C9DAD7" stroke-width="2"/>
+  <line x1="60" y1="336" x2="1140" y2="336" stroke="#C9DAD7" stroke-width="2"/>
+  <line x1="60" y1="420" x2="1140" y2="420" stroke="#C9DAD7" stroke-width="2"/>
+
+  <!-- ragweed -->
+  <text x="84" y="206" font-size="21" font-weight="bold" fill="#12302E">Ragweed pollen</text>
+  <text x="84" y="232" font-size="17" fill="#C7607D" font-weight="bold">Main fall trigger</text>
+  <text x="330" y="204" font-size="17" fill="#12302E">Weedy plants in fields,</text>
+  <text x="330" y="228" font-size="17" fill="#12302E">roadsides and vacant lots</text>
+  <text x="700" y="204" font-size="17" fill="#12302E">Pollen is released in late summer and fall,</text>
+  <text x="700" y="228" font-size="17" fill="#12302E">and it travels on the wind</text>
+
+  <!-- mold -->
+  <text x="84" y="290" font-size="21" font-weight="bold" fill="#12302E">Mold spores</text>
+  <text x="84" y="316" font-size="17" fill="#536866">Damp, cool weather</text>
+  <text x="330" y="288" font-size="17" fill="#12302E">Damp leaf piles, wet soil,</text>
+  <text x="330" y="312" font-size="17" fill="#12302E">damp basements</text>
+  <text x="700" y="288" font-size="17" fill="#12302E">Wet leaves and cooler, damp weather</text>
+  <text x="700" y="312" font-size="17" fill="#12302E">support mold growth</text>
+
+  <!-- dust mites -->
+  <text x="84" y="374" font-size="21" font-weight="bold" fill="#12302E">Dust mites</text>
+  <text x="84" y="400" font-size="17" fill="#536866">Year-round in homes</text>
+  <text x="330" y="372" font-size="17" fill="#12302E">Bedding, carpets,</text>
+  <text x="330" y="396" font-size="17" fill="#12302E">upholstered furniture</text>
+  <text x="700" y="372" font-size="17" fill="#12302E">Homes are closed up, and heating</text>
+  <text x="700" y="396" font-size="17" fill="#12302E">stirs up dust</text>
+
+  <!-- cards -->
+  <rect x="60" y="440" width="500" height="140" rx="14" fill="#FFFFFF"/>
+  <text x="84" y="472" font-size="20" font-weight="bold" fill="#12302E">Ragweed, the main fall trigger</text>
+  <text x="84" y="539" font-size="46" font-weight="bold" fill="#C7607D">50–90%</text>
+  <text x="250" y="518" font-size="17" fill="#12302E">of seasonal pollen rhinitis cases</text>
+  <text x="250" y="543" font-size="17" fill="#12302E">in Quebec were linked to ragweed</text>
+
+  <rect x="580" y="440" width="560" height="140" rx="14" fill="#FFFFFF"/>
+  <rect x="580" y="440" width="8" height="140" fill="#C7607D"/>
+  <text x="612" y="472" font-size="20" font-weight="bold" fill="#C7607D">See a doctor for:</text>
+  <text x="612" y="502" font-size="17" fill="#12302E">Wheezing, fever or facial pain</text>
+  <text x="612" y="528" font-size="17" fill="#12302E">One-sided blockage or repeated nosebleeds</text>
+  <text x="612" y="554" font-size="17" fill="#12302E">Symptoms that medicine does not control</text>
+
+  <text x="60" y="613" font-size="17" fill="#536866">Source: 2019 Quebec report; Quebec figures only.</text>
+</svg>
