@@ -1,5 +1,5 @@
 {
-  "slot": 0,
+  "slot": 1,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -31,7 +31,8 @@
     "What research shows about how the nose filters and humidifies air",
     "Research on climate, season and nosebleeds",
     "Dry, itchy nose in heated offices and classrooms",
-    "Seasonal allergies and your nose: a fall survival guide"
+    "Seasonal allergies and your nose: a fall survival guide",
+    "Steroid Nasal Sprays and Nosebleeds: Why Flonase-Type Sprays Can Dry or Irritate the Nose and How to Use Them Correctly"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -61,11 +62,13 @@
     "openverse:37ed8e5e-8058-4361-b7d1-5782be7f8862",
     "openverse:3e5e261f-6e13-4230-9952-07bd43c5a94d",
     "openverse:48b08d6f-e260-440d-b95a-bef9b2f85747",
-    "openverse:db1a4f59-6bdd-4b42-a497-69f94f500ad2"
+    "openverse:db1a4f59-6bdd-4b42-a497-69f94f500ad2",
+    "openverse:1ce1ec4a-da7e-4868-9d1e-eb63699d0223",
+    "openverse:ff1bebc9-cdf2-4442-a352-29034e1361e9"
   ],
   "lastPost": {
-    "date": "2026-12-17",
-    "slug": "fall-allergies-nose-survival-guide",
-    "topic": "Seasonal allergies and your nose: a fall survival guide"
+    "date": "2026-12-19",
+    "slug": "steroid-nasal-spray-nosebleeds-dryness",
+    "topic": "Steroid Nasal Sprays and Nosebleeds: Why Flonase-Type Sprays Can Dry or Irritate the Nose and How to Use Them Correctly"
   }
 }
