@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A" textLength="1060" lengthAdjust="spacingAndGlyphs">Biologics for Nasal Polyps: Who Qualifies and What to Ask</text>
+  <text x="60" y="112" font-size="20" fill="#4E5E6E">Surgery vs dupilumab in 4 pooled studies (724 people)</text>
+
+  <!-- table -->
+  <rect x="60" y="140" width="1080" height="292" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="60" y="140" width="1080" height="44" fill="#10253A"/>
+  <text x="80" y="169" font-size="18" font-weight="bold" fill="#FFFFFF">Measure</text>
+  <text x="380" y="169" font-size="18" font-weight="bold" fill="#FFFFFF">What the pooled studies found</text>
+  <text x="860" y="169" font-size="18" font-weight="bold" fill="#FFFFFF">Edge</text>
+
+  <rect x="61" y="184" width="1078" height="62" fill="#FFFFFF"/>
+  <text x="80" y="222" font-size="18" font-weight="bold" fill="#10253A">Polyp score</text>
+  <text x="380" y="222" font-size="18" fill="#10253A">Dupilumab was inferior to surgery</text>
+  <rect x="860" y="197" width="250" height="36" rx="18" fill="#D9774B"/>
+  <text x="985" y="221" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Surgery</text>
+
+  <rect x="61" y="246" width="1078" height="62" fill="#F5F0E7"/>
+  <text x="80" y="284" font-size="18" font-weight="bold" fill="#10253A">Nasal congestion score</text>
+  <text x="380" y="284" font-size="18" fill="#10253A">Dupilumab was superior</text>
+  <rect x="860" y="259" width="250" height="36" rx="18" fill="#1F7AA3"/>
+  <text x="985" y="283" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Dupilumab</text>
+
+  <rect x="61" y="308" width="1078" height="62" fill="#FFFFFF"/>
+  <text x="80" y="346" font-size="18" font-weight="bold" fill="#10253A">SNOT-22 symptoms</text>
+  <text x="380" y="346" font-size="18" fill="#10253A">Surgery better to ~6 months; similar at ~1 year</text>
+  <rect x="860" y="321" width="250" height="36" rx="18" fill="#D8CFBE"/>
+  <text x="985" y="345" font-size="17" font-weight="bold" fill="#10253A" text-anchor="middle">Similar at 1 year</text>
+
+  <rect x="61" y="370" width="1078" height="61" fill="#F5F0E7"/>
+  <text x="80" y="408" font-size="18" font-weight="bold" fill="#10253A">Smell (UPSIT-40)</text>
+  <text x="380" y="408" font-size="18" fill="#10253A">Surgery better early; dupilumab higher at ~1 year</text>
+  <rect x="860" y="383" width="250" height="36" rx="18" fill="#1F7AA3"/>
+  <text x="985" y="407" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Dupilumab at 1 year</text>
+
+  <!-- left box -->
+  <rect x="60" y="450" width="530" height="128" rx="14" fill="#1F7AA3"/>
+  <text x="84" y="482" font-size="17" font-weight="bold" fill="#F5F0E7">KEY QUESTION TO ASK</text>
+  <text x="84" y="513" font-size="23" font-weight="bold" fill="#FFFFFF">Will I need ongoing treatment?</text>
+  <text x="84" y="543" font-size="17" fill="#FFFFFF">A 2018 review: none of these drugs showed</text>
+  <text x="84" y="565" font-size="17" fill="#FFFFFF">lasting effects after being stopped.</text>
+
+  <!-- right box -->
+  <rect x="610" y="450" width="530" height="128" rx="14" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="634" y="482" font-size="17" font-weight="bold" fill="#D9774B">REAL-WORLD CHECK</text>
+  <text x="634" y="513" font-size="23" font-weight="bold" fill="#10253A">64 studies, 3,921 patients</text>
+  <text x="634" y="543" font-size="17" fill="#4E5E6E">Most time points improved; few people</text>
+  <text x="634" y="565" font-size="17" fill="#4E5E6E">stopped because of side effects.</text>
+
+  <text x="60" y="612" font-size="17" fill="#4E5E6E">Sources: 2024 and 2025 meta-analyses; 2018 review</text>
+</svg>
