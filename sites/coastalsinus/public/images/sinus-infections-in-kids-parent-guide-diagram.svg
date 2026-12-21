@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Sinus Infections in Kids: What Parents Should Know</text>
+  <text x="60" y="112" font-size="20" fill="#4E5E6E">Cold or bacterial sinus infection? Compare the pattern.</text>
+
+  <!-- Header -->
+  <rect x="250" y="136" width="390" height="48" rx="10" fill="#1F7AA3"/>
+  <text x="445" y="167" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">More like a cold</text>
+  <rect x="650" y="136" width="490" height="48" rx="10" fill="#D9774B"/>
+  <text x="895" y="167" font-size="20" font-weight="bold" fill="#10253A" text-anchor="middle">More like a bacterial sinus infection</text>
+
+  <!-- Row 1 -->
+  <rect x="60" y="192" width="1080" height="56" rx="10" fill="#FFFFFF"/>
+  <text x="80" y="226" font-size="19" font-weight="bold" fill="#10253A">Timing</text>
+  <text x="270" y="217" font-size="17" fill="#10253A">Peaks in a few days, then</text>
+  <text x="270" y="238" font-size="17" fill="#10253A">slowly improves</text>
+  <text x="670" y="217" font-size="17" fill="#10253A">Lasts more than about 10 days</text>
+  <text x="670" y="238" font-size="17" fill="#10253A">with no improvement</text>
+
+  <!-- Row 2 -->
+  <rect x="60" y="254" width="1080" height="56" rx="10" fill="#F5F0E7"/>
+  <text x="80" y="288" font-size="19" font-weight="bold" fill="#10253A">Course</text>
+  <text x="270" y="288" font-size="17" fill="#10253A">Steady improvement</text>
+  <text x="670" y="288" font-size="17" fill="#10253A">Gets better, then clearly worse again</text>
+
+  <!-- Row 3 -->
+  <rect x="60" y="316" width="1080" height="56" rx="10" fill="#FFFFFF"/>
+  <text x="80" y="350" font-size="19" font-weight="bold" fill="#10253A">Fever</text>
+  <text x="270" y="350" font-size="17" fill="#10253A">Mild or brief</text>
+  <text x="670" y="341" font-size="17" fill="#10253A">High fever with thick nasal discharge</text>
+  <text x="670" y="362" font-size="17" fill="#10253A">for several days</text>
+
+  <!-- Row 4 -->
+  <rect x="60" y="378" width="1080" height="56" rx="10" fill="#F5F0E7"/>
+  <text x="80" y="412" font-size="19" font-weight="bold" fill="#10253A">Nose, cough</text>
+  <text x="270" y="412" font-size="17" fill="#10253A">Runny nose, cough</text>
+  <text x="670" y="403" font-size="17" fill="#10253A">Nasal discharge or daytime cough</text>
+  <text x="670" y="424" font-size="17" fill="#10253A">that will not fade</text>
+
+  <!-- Urgent strip -->
+  <rect x="60" y="450" width="1080" height="102" rx="14" fill="#10253A"/>
+  <rect x="60" y="450" width="10" height="102" rx="4" fill="#D9774B"/>
+  <text x="92" y="482" font-size="20" font-weight="bold" fill="#FFFFFF">Needs urgent care right away:</text>
+  <circle cx="100" cy="513" r="6" fill="#D9774B"/>
+  <text x="116" y="519" font-size="17" fill="#FFFFFF">Swelling, redness or pain</text>
+  <text x="116" y="540" font-size="17" fill="#FFFFFF">around an eye</text>
+  <circle cx="500" cy="513" r="6" fill="#D9774B"/>
+  <text x="516" y="519" font-size="17" fill="#FFFFFF">A stiff neck</text>
+  <circle cx="780" cy="513" r="6" fill="#D9774B"/>
+  <text x="796" y="519" font-size="17" fill="#FFFFFF">Severe headache with fever</text>
+
+  <text x="60" y="584" font-size="17" fill="#4E5E6E">Time cutoffs are rules of thumb. A doctor decides.</text>
+  <text x="60" y="612" font-size="17" fill="#4E5E6E">Source: Paediatric Respiratory Reviews, 2025 review.</text>
+</svg>

@@ -1,5 +1,5 @@
 {
-  "slot": 0,
+  "slot": 1,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -26,7 +26,8 @@
     "Sinus pressure when flying or diving",
     "Research on humidity and sinus symptoms",
     "Pollen near the coast: what sea breezes do to allergy season",
-    "Biologic medicines for nasal polyps"
+    "Biologic medicines for nasal polyps",
+    "Sinus infections in kids: what parents should know"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -68,11 +69,13 @@
     "openverse:44721eb6-08ed-4a5e-862d-89c4550656d2",
     "openverse:0ab9b5fa-32ac-439e-9a71-1780eaef67f9",
     "openverse:1893ad94-3f70-4b3f-b320-b9f18c7b236b",
-    "openverse:ff6d4d64-2f69-442f-ba1b-fdd93f1d01c9"
+    "openverse:ff6d4d64-2f69-442f-ba1b-fdd93f1d01c9",
+    "openverse:aae781e0-1b48-48cc-acaa-57da3a594adf",
+    "openverse:4f6deed6-18b3-4cea-9434-e1839cf5db58"
   ],
   "lastPost": {
-    "date": "2026-12-19",
-    "slug": "nasal-polyp-biologics-who-qualifies-questions",
-    "topic": "Biologic medicines for nasal polyps"
+    "date": "2026-12-21",
+    "slug": "sinus-infections-in-kids-parent-guide",
+    "topic": "Sinus infections in kids: what parents should know"
   }
 }
