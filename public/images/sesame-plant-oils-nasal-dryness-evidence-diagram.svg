@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+<text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E">Sesame Oil for Nasal Dryness:</text>
+<text x="60" y="118" font-size="34" font-weight="bold" fill="#12302E">What 2 Studies Can and Can't Tell Us</text>
+<text x="60" y="153" font-size="20" fill="#536866">Neither study tested sesame oil alone in an ordinary dry nose</text>
+
+<rect x="60" y="176" width="1080" height="44" rx="10" fill="#12302E"/>
+<text x="76" y="205" font-size="18" font-weight="bold" fill="#FFFFFF">Feature</text>
+<text x="276" y="205" font-size="18" font-weight="bold" fill="#FFFFFF">Mayo Clinic survey</text>
+<text x="716" y="205" font-size="18" font-weight="bold" fill="#FFFFFF">Iranian Nigella sativa trial</text>
+
+<rect x="60" y="224" width="1080" height="60" fill="#FFFFFF"/>
+<rect x="60" y="284" width="1080" height="60" fill="#EEF4F3"/>
+<rect x="60" y="344" width="1080" height="60" fill="#FFFFFF"/>
+<rect x="60" y="404" width="1080" height="60" fill="#EEF4F3"/>
+<rect x="60" y="464" width="1080" height="60" rx="0" fill="#FFFFFF" stroke="#C7607D" stroke-width="2"/>
+<line x1="260" y1="224" x2="260" y2="524" stroke="#C9DAD7" stroke-width="2"/>
+<line x1="700" y1="224" x2="700" y2="524" stroke="#C9DAD7" stroke-width="2"/>
+
+<g font-size="17" fill="#12302E">
+<text x="76" y="260" font-weight="bold">Design</text>
+<text x="276" y="260">Chart review + mailed survey</text>
+<text x="716" y="260">Randomized, double-blind trial</text>
+
+<text x="76" y="320" font-weight="bold">People</text>
+<text x="276" y="310">20 replies, breast cancer patients</text>
+<text x="276" y="332" fill="#536866">(40 were identified)</text>
+<text x="716" y="320">53 people, chronic sinus disease</text>
+
+<text x="76" y="380" font-weight="bold">Sesame oil was</text>
+<text x="276" y="380">One part of a rose geranium spray</text>
+<text x="716" y="380">The placebo (26 people)</text>
+
+<text x="76" y="440" font-weight="bold">Reported</text>
+<text x="276" y="430">All 20 reported some benefit</text>
+<text x="276" y="452" fill="#536866">No control group</text>
+<text x="716" y="430">Day-28 SNOT-22: 19.08 vs 37.15</text>
+<text x="716" y="452" fill="#536866">(Nigella vs sesame oil, lower = better)</text>
+
+<text x="76" y="500" font-weight="bold" fill="#C7607D">Can't show</text>
+<text x="276" y="500" font-weight="bold">Whether sesame oil works alone</text>
+<text x="716" y="500" font-weight="bold">Whether sesame oil helps dryness</text>
+</g>
+
+<rect x="60" y="538" width="1080" height="46" rx="12" fill="#1FA5A0"/>
+<text x="84" y="568" font-size="19" font-weight="bold" fill="#FFFFFF">Frequent nosebleeds, crusting that won't clear, or sores? See a doctor.</text>
+
+<text x="60" y="616" font-size="17" fill="#536866">Source: Mayo Clinic survey (2020); Guilan University trial (2021)</text>
+</svg>
