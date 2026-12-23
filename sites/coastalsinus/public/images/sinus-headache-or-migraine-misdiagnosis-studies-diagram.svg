@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Sinus Headache or Migraine?</text>
+  <text x="60" y="118" font-size="34" font-weight="bold" fill="#10253A">What Studies Show on Misdiagnosis</text>
+  <text x="60" y="152" font-size="20" fill="#4E5E6E">Figures reported in three published reviews</text>
+
+  <!-- chart tracks -->
+  <rect x="330" y="215" width="400" height="40" rx="6" fill="#F5F0E7"/>
+  <rect x="330" y="305" width="400" height="40" rx="6" fill="#F5F0E7"/>
+  <rect x="330" y="395" width="400" height="40" rx="6" fill="#F5F0E7"/>
+
+  <!-- gridlines -->
+  <line x1="330" y1="205" x2="330" y2="445" stroke="#D8CFBE" stroke-width="2"/>
+  <line x1="530" y1="205" x2="530" y2="445" stroke="#D8CFBE" stroke-width="2" stroke-dasharray="6 6"/>
+  <line x1="730" y1="205" x2="730" y2="445" stroke="#D8CFBE" stroke-width="2"/>
+
+  <!-- bars -->
+  <rect x="530" y="215" width="120" height="40" rx="6" fill="#1F7AA3"/>
+  <rect x="330" y="305" width="160" height="40" rx="6" fill="#D9774B"/>
+  <rect x="330" y="395" width="200" height="40" rx="6" fill="#10253A"/>
+
+  <!-- bar values -->
+  <text x="590" y="243" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">50–80%</text>
+  <text x="410" y="333" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">40%</text>
+  <text x="430" y="423" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">over 50%</text>
+
+  <!-- row labels -->
+  <text x="60" y="231" font-size="17" font-weight="bold" fill="#10253A">Migraine/primary headache</text>
+  <text x="60" y="251" font-size="17" fill="#4E5E6E">mislabeled as sinus (review)</text>
+  <text x="60" y="321" font-size="17" font-weight="bold" fill="#10253A">Children with migraine told</text>
+  <text x="60" y="341" font-size="17" fill="#4E5E6E">'sinus headache' before</text>
+  <text x="60" y="411" font-size="17" font-weight="bold" fill="#10253A">Children with migraine and</text>
+  <text x="60" y="431" font-size="17" fill="#4E5E6E">nose/eye symptoms (2 studies)</text>
+
+  <!-- axis labels -->
+  <text x="330" y="470" font-size="17" fill="#4E5E6E" text-anchor="middle">0%</text>
+  <text x="530" y="470" font-size="17" fill="#4E5E6E" text-anchor="middle">50%</text>
+  <text x="730" y="470" font-size="17" fill="#4E5E6E" text-anchor="middle">100%</text>
+
+  <!-- caveat card -->
+  <rect x="790" y="190" width="350" height="290" rx="16" fill="#FFFFFF"/>
+  <rect x="790" y="190" width="8" height="290" rx="4" fill="#D9774B"/>
+  <text x="820" y="228" font-size="22" font-weight="bold" fill="#10253A">Read with care</text>
+  <text x="820" y="264" font-size="17" fill="#10253A">These are reviews of other</text>
+  <text x="820" y="288" font-size="17" fill="#10253A">research, not new trials.</text>
+  <text x="820" y="312" font-size="17" fill="#10253A">They cannot say how common</text>
+  <text x="820" y="336" font-size="17" fill="#10253A">the mix-up is for any one</text>
+  <text x="820" y="360" font-size="17" fill="#10253A">person.</text>
+  <text x="820" y="398" font-size="17" fill="#4E5E6E">The 50–80% range is wide:</text>
+  <text x="820" y="422" font-size="17" fill="#4E5E6E">different studies, patients</text>
+  <text x="820" y="446" font-size="17" fill="#4E5E6E">and diagnosis definitions.</text>
+
+  <!-- takeaway strip -->
+  <rect x="60" y="500" width="1080" height="80" rx="16" fill="#1F7AA3"/>
+  <text x="90" y="534" font-size="20" font-weight="bold" fill="#FFFFFF">A 2021 neurology review: most sinus headache presentations</text>
+  <text x="90" y="562" font-size="20" fill="#FFFFFF">are migraine and need migraine-directed treatment.</text>
+
+  <text x="60" y="613" font-size="17" fill="#4E5E6E">Sources: reviews, PMIDs 34175774, 34148140, 32002685</text>
+</svg>

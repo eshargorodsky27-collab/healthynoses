@@ -1,5 +1,5 @@
 {
-  "slot": 1,
+  "slot": 2,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -27,7 +27,8 @@
     "Research on humidity and sinus symptoms",
     "Pollen near the coast: what sea breezes do to allergy season",
     "Biologic medicines for nasal polyps",
-    "Sinus infections in kids: what parents should know"
+    "Sinus infections in kids: what parents should know",
+    "Sinus Headache or Migraine? What Studies Show About Misdiagnosis and Treatment"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -71,11 +72,13 @@
     "openverse:1893ad94-3f70-4b3f-b320-b9f18c7b236b",
     "openverse:ff6d4d64-2f69-442f-ba1b-fdd93f1d01c9",
     "openverse:aae781e0-1b48-48cc-acaa-57da3a594adf",
-    "openverse:4f6deed6-18b3-4cea-9434-e1839cf5db58"
+    "openverse:4f6deed6-18b3-4cea-9434-e1839cf5db58",
+    "openverse:0fe0ee92-d488-4897-a110-59976eeaffd9",
+    "openverse:5c17c22f-8a75-47dc-85c9-3d1449d0ee76"
   ],
   "lastPost": {
-    "date": "2026-12-21",
-    "slug": "sinus-infections-in-kids-parent-guide",
-    "topic": "Sinus infections in kids: what parents should know"
+    "date": "2026-12-23",
+    "slug": "sinus-headache-or-migraine-misdiagnosis-studies",
+    "topic": "Sinus Headache or Migraine? What Studies Show About Misdiagnosis and Treatment"
   }
 }
