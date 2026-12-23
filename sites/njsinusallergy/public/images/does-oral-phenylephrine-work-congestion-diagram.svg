@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Does Oral Phenylephrine Work for Congestion?</text>
+  <text x="60" y="112" font-size="20" fill="#5A6455">What three reviews say about decongestant pills</text>
+
+  <!-- Table header -->
+  <rect x="60" y="136" width="1080" height="44" rx="10" fill="#4F7F23"/>
+  <text x="80" y="165" font-size="18" font-weight="bold" fill="#FFFFFF">Source</text>
+  <text x="340" y="165" font-size="18" font-weight="bold" fill="#FFFFFF">Design</text>
+  <text x="700" y="165" font-size="18" font-weight="bold" fill="#FFFFFF">Finding</text>
+
+  <!-- Row backgrounds -->
+  <rect x="60" y="184" width="1080" height="76" fill="#FFFFFF"/>
+  <rect x="60" y="260" width="1080" height="76" fill="#F6F5EE"/>
+  <rect x="60" y="336" width="1080" height="76" fill="#FFFFFF"/>
+  <line x1="60" y1="260" x2="1140" y2="260" stroke="#D9D8C6" stroke-width="1.5"/>
+  <line x1="60" y1="336" x2="1140" y2="336" stroke="#D9D8C6" stroke-width="1.5"/>
+  <line x1="60" y1="412" x2="1140" y2="412" stroke="#D9D8C6" stroke-width="1.5"/>
+
+  <!-- Row 1 -->
+  <text x="80" y="216" font-size="22" font-weight="bold" fill="#1E2A1A">2018</text>
+  <text x="80" y="242" font-size="17" fill="#5A6455">Weinberger &amp; Hendeles</text>
+  <text x="340" y="217" font-size="17" fill="#1E2A1A">Narrative review of over-the-counter</text>
+  <text x="340" y="241" font-size="17" fill="#1E2A1A">respiratory medicines</text>
+  <circle cx="670" cy="222" r="14" fill="#C98A12"/>
+  <path d="M664 216 L676 228 M676 216 L664 228" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="700" y="217" font-size="18" font-weight="bold" fill="#1E2A1A">No data supported oral use</text>
+  <text x="700" y="241" font-size="18" font-weight="bold" fill="#1E2A1A">as a decongestant</text>
+
+  <!-- Row 2 -->
+  <text x="80" y="292" font-size="22" font-weight="bold" fill="#1E2A1A">2023</text>
+  <text x="80" y="318" font-size="17" fill="#5A6455">Castillo and colleagues</text>
+  <text x="340" y="293" font-size="17" fill="#1E2A1A">Systematic review of 4 studies</text>
+  <text x="340" y="317" font-size="17" fill="#1E2A1A">in adults, versus placebo</text>
+  <circle cx="670" cy="298" r="14" fill="#C98A12"/>
+  <path d="M664 292 L676 304 M676 292 L664 304" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="700" y="293" font-size="18" font-weight="bold" fill="#1E2A1A">Not more effective than placebo</text>
+  <text x="700" y="317" font-size="18" font-weight="bold" fill="#1E2A1A">for nasal congestion</text>
+
+  <!-- Row 3 -->
+  <text x="80" y="368" font-size="22" font-weight="bold" fill="#1E2A1A">2025</text>
+  <text x="80" y="394" font-size="17" fill="#5A6455">Young, Novak, Boylan</text>
+  <text x="340" y="369" font-size="17" fill="#1E2A1A">Pharmacy update for providers,</text>
+  <text x="340" y="393" font-size="17" fill="#1E2A1A">focused on children</text>
+  <circle cx="670" cy="374" r="14" fill="#C98A12"/>
+  <path d="M664 368 L676 380 M676 368 L664 380" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <text x="700" y="369" font-size="18" font-weight="bold" fill="#1E2A1A">FDA proposed removing it from OTC</text>
+  <text x="700" y="393" font-size="18" font-weight="bold" fill="#1E2A1A">products: ineffective at approved doses</text>
+
+  <!-- Better options cards -->
+  <rect x="60" y="432" width="525" height="124" rx="12" fill="#FFFFFF" stroke="#D9D8C6" stroke-width="1.5"/>
+  <rect x="60" y="432" width="10" height="124" rx="4" fill="#4F7F23"/>
+  <text x="92" y="466" font-size="20" font-weight="bold" fill="#4F7F23">Intranasal steroid spray</text>
+  <text x="92" y="496" font-size="17" fill="#1E2A1A">Preferred option for persistent</text>
+  <text x="92" y="520" font-size="17" fill="#1E2A1A">congestion (2018 review)</text>
+
+  <rect x="615" y="432" width="525" height="124" rx="12" fill="#FFFFFF" stroke="#D9D8C6" stroke-width="1.5"/>
+  <rect x="615" y="432" width="10" height="124" rx="4" fill="#4F7F23"/>
+  <text x="647" y="466" font-size="20" font-weight="bold" fill="#4F7F23">Nasal decongestant sprays</text>
+  <text x="647" y="496" font-size="17" fill="#1E2A1A">Short-term trial support in colds</text>
+  <text x="647" y="520" font-size="17" fill="#1E2A1A">Ask a pharmacist before use</text>
+
+  <!-- Sources -->
+  <text x="60" y="590" font-size="17" fill="#5A6455">Sources: Castillo 2023; Weinberger &amp; Hendeles 2018;</text>
+  <text x="60" y="614" font-size="17" fill="#5A6455">Young, Novak &amp; Boylan 2025. FDA action is a proposal.</text>
+</svg>

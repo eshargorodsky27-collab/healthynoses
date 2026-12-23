@@ -1,5 +1,5 @@
 {
-  "slot": 1,
+  "slot": 2,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -30,7 +30,8 @@
     "Does acupuncture help allergic rhinitis? What randomized trials and reviews found about sneezing, congestion and runny nose relief",
     "Allergies and sleep: why congestion is worse at night",
     "Allergy shots and allergy tablets explained",
-    "Seasonal allergies in kids: signs parents miss"
+    "Seasonal allergies in kids: signs parents miss",
+    "Does oral phenylephrine work for nasal congestion? What clinical trials and the FDA advisory review found about this common over-the-counter decongestant"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -64,11 +65,13 @@
     "openverse:5dd41aed-5213-486a-bc3d-3c97cce019ea",
     "openverse:4484cd8a-5e1d-4b49-b159-375e3ce66da2",
     "openverse:19568bdb-5068-47f9-89d7-bbdee630a05d",
-    "openverse:c683ddd8-4639-49bf-b8d7-ec1ed78569df"
+    "openverse:c683ddd8-4639-49bf-b8d7-ec1ed78569df",
+    "openverse:48074200-81d7-43bd-b767-50c2a122a164",
+    "openverse:41cc3395-e3e2-4ee1-bf00-8ab5e5730ab8"
   ],
   "lastPost": {
-    "date": "2026-12-21",
-    "slug": "seasonal-allergies-kids-signs-parents-miss",
-    "topic": "Seasonal allergies in kids: signs parents miss"
+    "date": "2026-12-23",
+    "slug": "does-oral-phenylephrine-work-congestion",
+    "topic": "Does oral phenylephrine work for nasal congestion? What clinical trials and the FDA advisory review found about this common over-the-counter decongestant"
   }
 }
