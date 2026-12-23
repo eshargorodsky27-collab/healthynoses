@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -33,7 +33,8 @@
     "Dry, itchy nose in heated offices and classrooms",
     "Seasonal allergies and your nose: a fall survival guide",
     "Steroid Nasal Sprays and Nosebleeds: Why Flonase-Type Sprays Can Dry or Irritate the Nose and How to Use Them Correctly",
-    "Evidence on sesame oil and plant oils for nasal dryness"
+    "Evidence on sesame oil and plant oils for nasal dryness",
+    "Vaping, Smoking and a Dry Nose: How Nicotine and E-Cigarette Vapor Affect Nasal Moisture, Irritation and Nosebleeds"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -67,11 +68,13 @@
     "openverse:1ce1ec4a-da7e-4868-9d1e-eb63699d0223",
     "openverse:ff1bebc9-cdf2-4442-a352-29034e1361e9",
     "openverse:eab80d6e-2171-4825-bce6-1fe3e4a1260a",
-    "openverse:e74fbf36-698b-4f7c-91a4-b5e09a19e2ea"
+    "openverse:e74fbf36-698b-4f7c-91a4-b5e09a19e2ea",
+    "openverse:08c1ba59-dbb0-4ad7-af1d-f851a8e990d1",
+    "openverse:3a2b141e-6131-4952-99f0-4a7d27c77639"
   ],
   "lastPost": {
-    "date": "2026-12-21",
-    "slug": "sesame-plant-oils-nasal-dryness-evidence",
-    "topic": "Evidence on sesame oil and plant oils for nasal dryness"
+    "date": "2026-12-23",
+    "slug": "vaping-smoking-dry-nose-nosebleeds",
+    "topic": "Vaping, Smoking and a Dry Nose: How Nicotine and E-Cigarette Vapor Affect Nasal Moisture, Irritation and Nosebleeds"
   }
 }

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E">Vaping, Smoking and a Dry Nose: What Research Shows</text>
+  <text x="60" y="112" font-size="20" fill="#536866">Studies tracked bacteria and immune signals, not dryness</text>
+
+  <!-- header -->
+  <rect x="60" y="140" width="1080" height="54" fill="#12302E"/>
+  <text x="80" y="174" font-size="18" fill="#FFFFFF">Compared with nonsmokers</text>
+  <text x="540" y="174" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Nonsmokers</text>
+  <text x="780" y="174" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Smokers</text>
+  <text x="1020" y="174" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">E-cig users</text>
+
+  <!-- row backgrounds -->
+  <rect x="60" y="194" width="1080" height="66" fill="#FFFFFF"/>
+  <rect x="60" y="260" width="1080" height="66" fill="#EEF4F3"/>
+  <rect x="60" y="326" width="1080" height="66" fill="#FFFFFF"/>
+  <rect x="60" y="392" width="1080" height="66" fill="#EEF4F3"/>
+  <line x1="420" y1="194" x2="420" y2="458" stroke="#C9DAD7" stroke-width="2"/>
+
+  <!-- row labels -->
+  <text x="80" y="222" font-size="19" font-weight="bold" fill="#12302E">S. aureus bacteria</text>
+  <text x="80" y="246" font-size="17" fill="#536866">common germ that can infect</text>
+  <text x="80" y="288" font-size="19" font-weight="bold" fill="#12302E">Nasal immune signals</text>
+  <text x="80" y="312" font-size="17" fill="#536866">cytokine patterns</text>
+  <text x="80" y="354" font-size="19" font-weight="bold" fill="#12302E">L. iners bacteria</text>
+  <text x="80" y="378" font-size="17" fill="#536866">often seen as protective</text>
+  <text x="80" y="420" font-size="19" font-weight="bold" fill="#12302E">Dryness or nosebleeds</text>
+  <text x="80" y="444" font-size="17" fill="#536866">directly measured?</text>
+
+  <!-- row 1 -->
+  <rect x="445" y="209" width="190" height="36" rx="18" fill="#C9DAD7"/>
+  <text x="540" y="233" font-size="18" fill="#12302E" text-anchor="middle">Baseline</text>
+  <rect x="685" y="209" width="190" height="36" rx="18" fill="#C7607D"/>
+  <text x="780" y="233" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Higher</text>
+  <rect x="925" y="209" width="190" height="36" rx="18" fill="#C7607D"/>
+  <text x="1020" y="233" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Higher</text>
+
+  <!-- row 2 -->
+  <rect x="445" y="275" width="190" height="36" rx="18" fill="#C9DAD7"/>
+  <text x="540" y="299" font-size="18" fill="#12302E" text-anchor="middle">Baseline</text>
+  <rect x="685" y="275" width="190" height="36" rx="18" fill="#C7607D"/>
+  <text x="780" y="299" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Changed</text>
+  <rect x="925" y="275" width="190" height="36" rx="18" fill="#C7607D"/>
+  <text x="1020" y="299" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Changed most</text>
+
+  <!-- row 3 -->
+  <rect x="445" y="341" width="190" height="36" rx="18" fill="#C9DAD7"/>
+  <text x="540" y="365" font-size="18" fill="#12302E" text-anchor="middle">Baseline</text>
+  <rect x="685" y="341" width="190" height="36" rx="18" fill="#1FA5A0"/>
+  <text x="780" y="365" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">More</text>
+  <rect x="925" y="341" width="190" height="36" rx="18" fill="#C7607D"/>
+  <text x="1020" y="365" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Less</text>
+
+  <!-- row 4 -->
+  <rect x="445" y="407" width="190" height="36" rx="18" fill="#FFFFFF" stroke="#536866" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="540" y="431" font-size="18" fill="#536866" text-anchor="middle">Not measured</text>
+  <rect x="685" y="407" width="190" height="36" rx="18" fill="#FFFFFF" stroke="#536866" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="780" y="431" font-size="18" fill="#536866" text-anchor="middle">Not measured</text>
+  <rect x="925" y="407" width="190" height="36" rx="18" fill="#FFFFFF" stroke="#536866" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="1020" y="431" font-size="18" fill="#536866" text-anchor="middle">Not measured</text>
+
+  <!-- takeaway -->
+  <rect x="60" y="476" width="1080" height="74" fill="#FFFFFF"/>
+  <rect x="60" y="476" width="10" height="74" fill="#1FA5A0"/>
+  <text x="92" y="508" font-size="19" font-weight="bold" fill="#12302E">Links, not proof: studies show association only.</text>
+  <text x="92" y="534" font-size="19" fill="#12302E">A 2019 review: don't call e-cigarettes safer yet.</text>
+
+  <!-- source -->
+  <text x="60" y="582" font-size="17" fill="#536866">Sources: Hickman 2024, Payton 2022, Kar 2019 review.</text>
+  <text x="60" y="606" font-size="17" fill="#536866">Immune study groups: 14 nonsmokers, 13 smokers, 17 vapers.</text>
+</svg>
