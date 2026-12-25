@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -31,7 +31,8 @@
     "Allergies and sleep: why congestion is worse at night",
     "Allergy shots and allergy tablets explained",
     "Seasonal allergies in kids: signs parents miss",
-    "Does oral phenylephrine work for nasal congestion? What clinical trials and the FDA advisory review found about this common over-the-counter decongestant"
+    "Does oral phenylephrine work for nasal congestion? What clinical trials and the FDA advisory review found about this common over-the-counter decongestant",
+    "Chronic sinusitis: when sinus symptoms last 12 weeks or more"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -67,11 +68,13 @@
     "openverse:19568bdb-5068-47f9-89d7-bbdee630a05d",
     "openverse:c683ddd8-4639-49bf-b8d7-ec1ed78569df",
     "openverse:48074200-81d7-43bd-b767-50c2a122a164",
-    "openverse:41cc3395-e3e2-4ee1-bf00-8ab5e5730ab8"
+    "openverse:41cc3395-e3e2-4ee1-bf00-8ab5e5730ab8",
+    "openverse:68c3278f-4d59-4b6a-be79-6915eaea3fb9",
+    "openverse:d6cac696-d83b-4a3e-8cc3-bf91a3f035a9"
   ],
   "lastPost": {
-    "date": "2026-12-23",
-    "slug": "does-oral-phenylephrine-work-congestion",
-    "topic": "Does oral phenylephrine work for nasal congestion? What clinical trials and the FDA advisory review found about this common over-the-counter decongestant"
+    "date": "2026-12-25",
+    "slug": "chronic-sinusitis-12-weeks-guide",
+    "topic": "Chronic sinusitis: when sinus symptoms last 12 weeks or more"
   }
 }
