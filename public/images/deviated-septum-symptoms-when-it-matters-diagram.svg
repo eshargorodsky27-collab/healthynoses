@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E">Deviated Septum: Symptoms and When It Really Matters</text>
+  <text x="60" y="112" font-size="20" fill="#536866">Is a blocked nostril always the septum? Compare the causes.</text>
+
+  <!-- header -->
+  <rect x="60" y="136" width="1080" height="44" fill="#12302E"/>
+  <text x="84" y="165" font-size="18" font-weight="bold" fill="#FFFFFF">Cause</text>
+  <text x="330" y="165" font-size="18" font-weight="bold" fill="#FFFFFF">Typical pattern</text>
+  <text x="720" y="165" font-size="18" font-weight="bold" fill="#FFFFFF">Clue</text>
+
+  <!-- rows -->
+  <rect x="60" y="180" width="1080" height="56" fill="#FFFFFF"/>
+  <rect x="60" y="236" width="1080" height="56" fill="#EEF4F3"/>
+  <rect x="60" y="292" width="1080" height="56" fill="#FFFFFF"/>
+  <rect x="60" y="348" width="1080" height="56" fill="#EEF4F3"/>
+  <rect x="60" y="404" width="1080" height="56" fill="#FFFFFF"/>
+  <rect x="60" y="460" width="1080" height="56" fill="#EEF4F3"/>
+
+  <!-- accents -->
+  <rect x="60" y="180" width="8" height="56" fill="#1FA5A0"/>
+  <rect x="60" y="236" width="8" height="56" fill="#C7607D"/>
+
+  <!-- grid lines -->
+  <line x1="310" y1="180" x2="310" y2="516" stroke="#C9DAD7" stroke-width="2"/>
+  <line x1="700" y1="180" x2="700" y2="516" stroke="#C9DAD7" stroke-width="2"/>
+  <line x1="60" y1="516" x2="1140" y2="516" stroke="#C9DAD7" stroke-width="2"/>
+
+  <!-- row 1 -->
+  <text x="84" y="214" font-size="18" font-weight="bold" fill="#1FA5A0">Deviated septum</text>
+  <text x="330" y="214" font-size="18" font-weight="bold" fill="#12302E">Same side blocked most days</text>
+  <text x="720" y="214" font-size="18" fill="#12302E">Little change with colds or seasons</text>
+
+  <!-- row 2 -->
+  <text x="84" y="270" font-size="18" font-weight="bold" fill="#C7607D">Normal nasal cycle</text>
+  <text x="330" y="270" font-size="18" fill="#12302E">Sides swap during the day</text>
+  <text x="720" y="270" font-size="18" fill="#12302E">Blockage moves from side to side</text>
+
+  <!-- row 3 -->
+  <text x="84" y="326" font-size="18" font-weight="bold" fill="#12302E">Allergies</text>
+  <text x="330" y="326" font-size="18" fill="#12302E">Both sides, with sneezing and itching</text>
+  <text x="720" y="326" font-size="18" fill="#12302E">Tied to seasons, dust or pets</text>
+
+  <!-- row 4 -->
+  <text x="84" y="382" font-size="18" font-weight="bold" fill="#12302E">Cold or sinus infection</text>
+  <text x="330" y="382" font-size="18" fill="#12302E">Both sides, often with mucus</text>
+  <text x="720" y="382" font-size="18" fill="#12302E">Starts suddenly, fades in days to weeks</text>
+
+  <!-- row 5 -->
+  <text x="84" y="438" font-size="18" font-weight="bold" fill="#12302E">Nasal polyps</text>
+  <text x="330" y="438" font-size="18" fill="#12302E">Often both sides, reduced smell</text>
+  <text x="720" y="438" font-size="18" fill="#12302E">Slowly worsening blockage</text>
+
+  <!-- row 6 -->
+  <text x="84" y="494" font-size="18" font-weight="bold" fill="#12302E">Swollen turbinates</text>
+  <text x="330" y="494" font-size="18" fill="#12302E">One or both sides</text>
+  <text x="720" y="494" font-size="18" fill="#12302E">Often goes with allergies or irritation</text>
+
+  <!-- takeaway -->
+  <rect x="60" y="534" width="1080" height="50" rx="12" fill="#FFFFFF" stroke="#1FA5A0" stroke-width="2"/>
+  <circle cx="90" cy="559" r="8" fill="#1FA5A0"/>
+  <text x="112" y="566" font-size="19" font-weight="bold" fill="#12302E">One side blocked week after week makes the septum more likely.</text>
+
+  <text x="60" y="618" font-size="17" fill="#536866">Source: article comparison. A doctor must look inside the nose to confirm.</text>
+</svg>
