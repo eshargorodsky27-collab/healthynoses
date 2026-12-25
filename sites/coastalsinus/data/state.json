@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -28,7 +28,9 @@
     "Pollen near the coast: what sea breezes do to allergy season",
     "Biologic medicines for nasal polyps",
     "Sinus infections in kids: what parents should know",
-    "Sinus Headache or Migraine? What Studies Show About Misdiagnosis and Treatment"
+    "Sinus Headache or Migraine? What Studies Show About Misdiagnosis and Treatment",
+    "Wildfire Smoke and Poor Air Quality Days at the Shore: How They Affect Your Sinuses and What Helps",
+    "Dust Mites in Humid Shore Homes and Seasonal Rentals: Do They Trigger Sinus Symptoms and What Helps?"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -74,11 +76,13 @@
     "openverse:aae781e0-1b48-48cc-acaa-57da3a594adf",
     "openverse:4f6deed6-18b3-4cea-9434-e1839cf5db58",
     "openverse:0fe0ee92-d488-4897-a110-59976eeaffd9",
-    "openverse:5c17c22f-8a75-47dc-85c9-3d1449d0ee76"
+    "openverse:5c17c22f-8a75-47dc-85c9-3d1449d0ee76",
+    "openverse:695f73fe-fc7b-4e38-adc7-52151362ca41",
+    "openverse:15d7fc47-51fb-4e9b-adc5-46ecfc03cff4"
   ],
   "lastPost": {
-    "date": "2026-12-23",
-    "slug": "sinus-headache-or-migraine-misdiagnosis-studies",
-    "topic": "Sinus Headache or Migraine? What Studies Show About Misdiagnosis and Treatment"
+    "date": "2026-12-25",
+    "slug": "dust-mites-shore-homes-rentals-sinus",
+    "topic": "Dust Mites in Humid Shore Homes and Seasonal Rentals: Do They Trigger Sinus Symptoms and What Helps?"
   }
 }

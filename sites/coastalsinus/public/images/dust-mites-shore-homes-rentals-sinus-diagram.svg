@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Dust Mites in Humid Shore Homes and Rentals:</text>
+  <text x="60" y="118" font-size="34" font-weight="bold" fill="#10253A">Sinus Symptoms</text>
+  <text x="60" y="150" font-size="20" fill="#4E5E6E">How humid air can lead to stuffy, uncomfortable sinuses</text>
+
+  <!-- Card 1 -->
+  <rect x="60" y="175" width="246" height="255" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <circle cx="96" cy="212" r="18" fill="#1F7AA3"/>
+  <text x="96" y="219" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="124" y="219" font-size="22" font-weight="bold" fill="#10253A">Humid air</text>
+  <text x="80" y="268" font-size="17" fill="#4E5E6E">Mites need humid air to</text>
+  <text x="80" y="294" font-size="17" fill="#4E5E6E">survive. Reviews note more</text>
+  <text x="80" y="320" font-size="17" fill="#4E5E6E">mites in humid coastal</text>
+  <text x="80" y="346" font-size="17" fill="#4E5E6E">areas.</text>
+  <rect x="80" y="380" width="110" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="135" y="401" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Cause</text>
+
+  <path d="M316 292 L328 302 L316 312" fill="none" stroke="#1F7AA3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 2 -->
+  <rect x="338" y="175" width="246" height="255" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <circle cx="374" cy="212" r="18" fill="#1F7AA3"/>
+  <text x="374" y="219" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="402" y="219" font-size="22" font-weight="bold" fill="#10253A">Droppings</text>
+  <text x="358" y="268" font-size="17" fill="#4E5E6E">The main allergen comes</text>
+  <text x="358" y="294" font-size="17" fill="#4E5E6E">from droppings. Adults</text>
+  <text x="358" y="320" font-size="17" fill="#4E5E6E">are only about 1/4 to</text>
+  <text x="358" y="346" font-size="17" fill="#4E5E6E">1/3 mm long.</text>
+  <rect x="358" y="380" width="110" height="30" rx="15" fill="#1F7AA3"/>
+  <text x="413" y="401" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Trigger</text>
+
+  <path d="M594 292 L606 302 L594 312" fill="none" stroke="#1F7AA3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 3 -->
+  <rect x="616" y="175" width="246" height="255" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <circle cx="652" cy="212" r="18" fill="#D9774B"/>
+  <text x="652" y="219" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="680" y="219" font-size="21" font-weight="bold" fill="#10253A">Allergic rhinitis</text>
+  <text x="636" y="268" font-size="17" fill="#4E5E6E">Mites mostly cause</text>
+  <text x="636" y="294" font-size="17" fill="#4E5E6E">allergic rhinitis. The nasal</text>
+  <text x="636" y="320" font-size="17" fill="#4E5E6E">lining swells and makes</text>
+  <text x="636" y="346" font-size="17" fill="#4E5E6E">extra mucus.</text>
+  <rect x="636" y="380" width="110" height="30" rx="15" fill="#D9774B"/>
+  <text x="691" y="401" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Reaction</text>
+
+  <path d="M872 292 L884 302 L872 312" fill="none" stroke="#D9774B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Card 4 -->
+  <rect x="894" y="175" width="246" height="255" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <circle cx="930" cy="212" r="18" fill="#D9774B"/>
+  <text x="930" y="219" font-size="20" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="958" y="219" font-size="21" font-weight="bold" fill="#10253A">Sinus symptoms</text>
+  <text x="914" y="268" font-size="17" fill="#4E5E6E">Swelling can make sinus</text>
+  <text x="914" y="294" font-size="17" fill="#4E5E6E">symptoms feel worse.</text>
+  <text x="914" y="320" font-size="17" fill="#4E5E6E">Mites do not directly</text>
+  <text x="914" y="346" font-size="17" fill="#4E5E6E">cause a bacterial infection.</text>
+  <rect x="914" y="380" width="110" height="30" rx="15" fill="#D9774B"/>
+  <text x="969" y="401" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Result</text>
+
+  <!-- Bottom boxes -->
+  <rect x="60" y="456" width="346" height="125" rx="16" fill="#F5F0E7" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="60" y="456" width="10" height="125" rx="4" fill="#1F7AA3"/>
+  <text x="90" y="490" font-size="21" font-weight="bold" fill="#10253A">Worth doing</text>
+  <text x="90" y="520" font-size="17" fill="#4E5E6E">Cleaning and humidity control</text>
+  <text x="90" y="545" font-size="17" fill="#4E5E6E">(about 30-50% indoors)</text>
+
+  <rect x="427" y="456" width="346" height="125" rx="16" fill="#F5F0E7" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="427" y="456" width="10" height="125" rx="4" fill="#D9774B"/>
+  <text x="457" y="490" font-size="21" font-weight="bold" fill="#10253A">Often not enough</text>
+  <text x="457" y="520" font-size="17" fill="#4E5E6E">One review: efforts to cut mite</text>
+  <text x="457" y="545" font-size="17" fill="#4E5E6E">exposure have often fallen short.</text>
+
+  <rect x="794" y="456" width="346" height="125" rx="16" fill="#10253A"/>
+  <text x="820" y="490" font-size="21" font-weight="bold" fill="#FFFFFF">Changes the allergy</text>
+  <text x="820" y="520" font-size="17" fill="#FFFFFF">Immunotherapy is the option</text>
+  <text x="820" y="545" font-size="17" fill="#FFFFFF">shown to change the allergy itself.</text>
+
+  <text x="60" y="613" font-size="17" fill="#4E5E6E">Sources: reviews cited as PMID 25354663, 29936683, 40234356.</text>
+</svg>
