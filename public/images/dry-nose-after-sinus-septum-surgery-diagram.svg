@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+<text x="60" y="78" font-size="34" font-weight="700" fill="#12302E">Dry Nose After Sinus or Septum Surgery:</text>
+<text x="60" y="120" font-size="34" font-weight="700" fill="#12302E">What's Normal and What Helps</text>
+<text x="60" y="158" font-size="20" fill="#536866">Dryness is expected; know the warning signs</text>
+
+<!-- Card 1 -->
+<rect x="60" y="180" width="340" height="332" rx="16" fill="#FFFFFF"/>
+<path d="M60 196 a16 16 0 0 1 16 -16 h308 a16 16 0 0 1 16 16 v28 h-340 z" fill="#1FA5A0"/>
+<text x="80" y="209" font-size="20" font-weight="700" fill="#FFFFFF">Expected while healing</text>
+<g font-size="17" fill="#12302E">
+<circle cx="86" cy="262" r="6" fill="#1FA5A0"/><text x="104" y="268">Dryness and crusting</text>
+<circle cx="86" cy="304" r="6" fill="#1FA5A0"/><text x="104" y="310">A stuffed, tight feeling</text>
+<circle cx="86" cy="346" r="6" fill="#1FA5A0"/><text x="104" y="352">Less normal mucus for a while</text>
+<circle cx="86" cy="388" r="6" fill="#1FA5A0"/><text x="104" y="394">Lining often needs weeks</text>
+<circle cx="86" cy="430" r="6" fill="#1FA5A0"/><text x="104" y="436">Follow your surgeon's timeline</text>
+</g>
+<rect x="80" y="456" width="300" height="38" rx="10" fill="#EEF4F3"/>
+<text x="94" y="481" font-size="17" fill="#536866">Surgery swells and irritates lining</text>
+
+<!-- Card 2 -->
+<rect x="430" y="180" width="340" height="332" rx="16" fill="#FFFFFF"/>
+<path d="M430 196 a16 16 0 0 1 16 -16 h308 a16 16 0 0 1 16 16 v28 h-340 z" fill="#1FA5A0"/>
+<text x="450" y="209" font-size="20" font-weight="700" fill="#FFFFFF">What helps</text>
+<g font-size="17" fill="#12302E">
+<circle cx="458" cy="262" r="10" fill="#1FA5A0"/><path d="M453 262 l4 4 l7 -8" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+<text x="480" y="268">Saline spray or rinse as directed</text>
+<circle cx="458" cy="302" r="10" fill="#1FA5A0"/><path d="M453 302 l4 4 l7 -8" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+<text x="480" y="308">Surgeon-approved ointment</text>
+<circle cx="458" cy="342" r="10" fill="#1FA5A0"/><path d="M453 342 l4 4 l7 -8" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+<text x="480" y="348">Humidifier and enough water</text>
+<circle cx="458" cy="382" r="10" fill="#1FA5A0"/><path d="M453 382 l4 4 l7 -8" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+<text x="480" y="388">Leave crusts alone</text>
+</g>
+<line x1="450" y1="410" x2="750" y2="410" stroke="#C9DAD7" stroke-width="2"/>
+<g font-size="17" fill="#12302E">
+<circle cx="458" cy="440" r="10" fill="#C7607D"/><path d="M453 435 l10 10 M463 435 l-10 10" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+<text x="480" y="446">Don't pick or pull crusts</text>
+<circle cx="458" cy="482" r="10" fill="#C7607D"/><path d="M453 477 l10 10 M463 477 l-10 10" stroke="#FFFFFF" stroke-width="2.5" fill="none"/>
+<text x="480" y="488">No blowing until cleared</text>
+</g>
+
+<!-- Card 3 -->
+<rect x="800" y="180" width="340" height="332" rx="16" fill="#FFFFFF"/>
+<path d="M800 196 a16 16 0 0 1 16 -16 h308 a16 16 0 0 1 16 16 v28 h-340 z" fill="#C7607D"/>
+<text x="820" y="209" font-size="20" font-weight="700" fill="#FFFFFF">Call the surgeon right away</text>
+<g font-size="17" fill="#12302E">
+<circle cx="826" cy="264" r="6" fill="#C7607D"/><text x="844" y="270">Heavy bleeding</text>
+<circle cx="826" cy="308" r="6" fill="#C7607D"/><text x="844" y="314">Fever</text>
+<circle cx="826" cy="352" r="6" fill="#C7607D"/><text x="844" y="358">Vision changes</text>
+<circle cx="826" cy="396" r="6" fill="#C7607D"/><text x="844" y="402">Severe headache</text>
+<circle cx="826" cy="440" r="6" fill="#C7607D"/><text x="844" y="446">Constant clear, watery drainage</text>
+<text x="844" y="470">from one side</text>
+</g>
+
+<!-- Evidence strip -->
+<rect x="60" y="526" width="525" height="72" rx="14" fill="#EEF4F3" stroke="#C9DAD7" stroke-width="2"/>
+<text x="80" y="553" font-size="17" font-weight="700" fill="#12302E">93-patient trial: ointment in one nostril</text>
+<text x="80" y="579" font-size="17" fill="#536866">Less dryness and crusting at 14 days</text>
+<rect x="615" y="526" width="525" height="72" rx="14" fill="#EEF4F3" stroke="#C9DAD7" stroke-width="2"/>
+<text x="635" y="553" font-size="17" font-weight="700" fill="#12302E">95 patients, partial middle turbinate removal</text>
+<text x="635" y="579" font-size="17" fill="#536866">2.1% high ENS scores; 6.3% had crusting</text>
+
+<text x="60" y="624" font-size="17" fill="#536866">Studies covered sinus surgery, not septoplasty alone.</text>
+</svg>
