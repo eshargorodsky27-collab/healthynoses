@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="640" rx="24" fill="#E3EEEC"/>
+<text x="60" y="78" font-size="34" font-weight="bold" fill="#12302E" textLength="1070" lengthAdjust="spacingAndGlyphs">Nasal Strips and Nasal Valve Collapse: What 3 Studies Show</text>
+<text x="60" y="110" font-size="20" fill="#536866">Three small studies, three different questions</text>
+
+<text x="80" y="152" font-size="17" font-weight="bold" fill="#536866">STUDY</text>
+<text x="300" y="152" font-size="17" font-weight="bold" fill="#536866">HOW IT WAS DONE</text>
+<text x="570" y="152" font-size="17" font-weight="bold" fill="#1FA5A0">WHAT IT FOUND</text>
+<text x="880" y="152" font-size="17" font-weight="bold" fill="#C7607D">WHAT IT CANNOT TELL US</text>
+
+<!-- Row 1 -->
+<rect x="60" y="168" width="1080" height="108" rx="14" fill="#FFFFFF"/>
+<rect x="60" y="168" width="8" height="108" rx="4" fill="#1FA5A0"/>
+<text x="80" y="196" font-size="17" font-weight="bold" fill="#12302E">2016 review</text>
+<text x="80" y="218" font-size="17" fill="#536866">of nasal dilators</text>
+<text x="300" y="196" font-size="17" fill="#12302E">Counted only objective</text>
+<text x="300" y="218" font-size="17" fill="#12302E">results, such as airflow</text>
+<text x="300" y="240" font-size="17" fill="#12302E">and airway resistance</text>
+<text x="570" y="196" font-size="17" font-weight="bold" fill="#1FA5A0">5 studies support strips</text>
+<text x="570" y="218" font-size="17" fill="#12302E">4 support nasal clips</text>
+<text x="570" y="240" font-size="17" fill="#12302E">1 stent, 0 septal stimulators</text>
+<text x="880" y="196" font-size="17" fill="#12302E">Counts do not show</text>
+<text x="880" y="218" font-size="17" fill="#12302E">how big the effect is</text>
+<text x="880" y="240" font-size="17" fill="#12302E">or help with sleep</text>
+
+<!-- Row 2 -->
+<rect x="60" y="284" width="1080" height="108" rx="14" fill="#FFFFFF"/>
+<rect x="60" y="284" width="8" height="108" rx="4" fill="#1FA5A0"/>
+<text x="80" y="312" font-size="17" font-weight="bold" fill="#12302E">2019 snoring study</text>
+<text x="80" y="334" font-size="17" fill="#536866">41 people who snore</text>
+<text x="300" y="312" font-size="17" fill="#12302E">Strip vs internal dilator</text>
+<text x="300" y="334" font-size="17" fill="#12302E">Open study: all knew</text>
+<text x="300" y="356" font-size="17" fill="#12302E">which device they used</text>
+<text x="570" y="312" font-size="17" font-weight="bold" fill="#1FA5A0">Both cut snoring time</text>
+<text x="570" y="334" font-size="17" fill="#12302E">and improved sleep quality</text>
+<text x="570" y="356" font-size="17" fill="#12302E">Internal dilator did better</text>
+<text x="880" y="312" font-size="17" fill="#12302E">No placebo group</text>
+<text x="880" y="334" font-size="17" fill="#12302E">Sleep quality self-rated</text>
+<text x="880" y="356" font-size="17" fill="#12302E">Not tested in sleep apnea</text>
+
+<!-- Row 3 -->
+<rect x="60" y="400" width="1080" height="108" rx="14" fill="#FFFFFF"/>
+<rect x="60" y="400" width="8" height="108" rx="4" fill="#1FA5A0"/>
+<text x="80" y="428" font-size="17" font-weight="bold" fill="#12302E">2017 athlete study</text>
+<text x="80" y="450" font-size="17" fill="#536866">13 healthy triathletes</text>
+<text x="300" y="428" font-size="17" fill="#12302E">Two strip types vs none,</text>
+<text x="300" y="450" font-size="17" fill="#12302E">random order, treadmill</text>
+<text x="300" y="472" font-size="17" fill="#12302E">test to exhaustion</text>
+<text x="570" y="428" font-size="17" font-weight="bold" fill="#1FA5A0">Higher nasal oxygen uptake</text>
+<text x="570" y="450" font-size="17" fill="#12302E">Longer nasal breathing</text>
+<text x="570" y="472" font-size="17" fill="#12302E">Airflow felt better after</text>
+<text x="570" y="494" font-size="17" fill="#12302E">exercise</text>
+<text x="880" y="428" font-size="17" fill="#12302E">Very small group</text>
+<text x="880" y="450" font-size="17" fill="#12302E">No nose problems, so may</text>
+<text x="880" y="472" font-size="17" fill="#12302E">not apply to valve collapse</text>
+
+<!-- Takeaway -->
+<rect x="60" y="520" width="1080" height="60" rx="14" fill="#12302E"/>
+<text x="84" y="546" font-size="17" font-weight="bold" fill="#FFFFFF">Strips: a short-term, low-risk way to open the nasal valve.</text>
+<text x="84" y="567" font-size="17" fill="#C9DAD7">None show they fix the cause of blockage or sleep apnea.</text>
+
+<text x="60" y="610" font-size="17" fill="#536866">Sources: JAMA Facial Plast Surg 2016; Acta Biomed 2019</text>
+<text x="1140" y="610" font-size="17" fill="#536866" text-anchor="end">Auris Nasus Larynx 2017</text>
+</svg>
