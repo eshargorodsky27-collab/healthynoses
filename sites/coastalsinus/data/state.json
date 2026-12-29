@@ -1,5 +1,5 @@
 {
-  "slot": 0,
+  "slot": 1,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -31,7 +31,8 @@
     "Sinus Headache or Migraine? What Studies Show About Misdiagnosis and Treatment",
     "Wildfire Smoke and Poor Air Quality Days at the Shore: How They Affect Your Sinuses and What Helps",
     "Dust Mites in Humid Shore Homes and Seasonal Rentals: Do They Trigger Sinus Symptoms and What Helps?",
-    "Turbinate Reduction for Chronic Nasal Blockage: What the Procedure Involves, Who It Helps and How Recovery Goes"
+    "Turbinate Reduction for Chronic Nasal Blockage: What the Procedure Involves, Who It Helps and How Recovery Goes",
+    "Losing your sense of smell from sinus disease"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -81,11 +82,13 @@
     "openverse:695f73fe-fc7b-4e38-adc7-52151362ca41",
     "openverse:15d7fc47-51fb-4e9b-adc5-46ecfc03cff4",
     "openverse:51286496-1b6e-4018-b818-66d8b16357b6",
-    "openverse:ca7eb2fd-4bbb-4ba6-865f-5e705c8ddf05"
+    "openverse:ca7eb2fd-4bbb-4ba6-865f-5e705c8ddf05",
+    "openverse:492ce81f-0de4-46ca-b7eb-af36bd94c92a",
+    "openverse:0f53850a-2fed-4ca8-81c2-83dd3b843dbe"
   ],
   "lastPost": {
-    "date": "2026-12-27",
-    "slug": "turbinate-reduction-procedure-recovery-guide",
-    "topic": "Turbinate Reduction for Chronic Nasal Blockage: What the Procedure Involves, Who It Helps and How Recovery Goes"
+    "date": "2026-12-29",
+    "slug": "loss-of-smell-sinus-disease-guide",
+    "topic": "Losing your sense of smell from sinus disease"
   }
 }

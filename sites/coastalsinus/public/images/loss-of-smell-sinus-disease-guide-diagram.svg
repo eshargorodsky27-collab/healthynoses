@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Loss of Smell From Sinus Disease:</text>
+  <text x="60" y="118" font-size="34" font-weight="bold" fill="#10253A">Causes, Recovery, Next Steps</text>
+  <text x="60" y="154" font-size="20" fill="#4E5E6E">Who reports a smell that comes and goes, by likely cause</text>
+
+  <!-- Left card: bar chart -->
+  <rect x="60" y="176" width="640" height="392" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="84" y="214" font-size="20" font-weight="bold" fill="#10253A">Share with a smell that comes and goes</text>
+  <line x1="280" y1="238" x2="280" y2="486" stroke="#4E5E6E" stroke-width="2"/>
+
+  <text x="84" y="291" font-size="18" fill="#10253A">Sinus disease</text>
+  <rect x="280" y="260" width="297" height="48" fill="#1F7AA3"/>
+  <text x="590" y="294" font-size="24" font-weight="bold" fill="#1F7AA3">42.4%</text>
+
+  <text x="84" y="371" font-size="18" fill="#10253A">After viral infection</text>
+  <rect x="280" y="340" width="196" height="48" fill="#D9774B"/>
+  <text x="489" y="374" font-size="24" font-weight="bold" fill="#D9774B">28%</text>
+
+  <text x="84" y="451" font-size="18" fill="#10253A">After head trauma</text>
+  <rect x="280" y="420" width="82" height="48" fill="#4E5E6E"/>
+  <text x="375" y="454" font-size="24" font-weight="bold" fill="#4E5E6E">11.7%</text>
+
+  <line x1="84" y1="500" x2="676" y2="500" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="84" y="528" font-size="17" fill="#4E5E6E">482 patients at one smell and taste clinic</text>
+  <text x="84" y="554" font-size="17" fill="#4E5E6E">Fluctuation hints at sinus disease, not proof.</text>
+
+  <!-- Right card -->
+  <rect x="730" y="176" width="410" height="392" rx="16" fill="#F5F0E7" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="754" y="214" font-size="20" font-weight="bold" fill="#10253A">Will smell come back on its own?</text>
+
+  <text x="754" y="264" font-size="34" font-weight="bold" fill="#1F7AA3">Up to 60%</text>
+  <text x="754" y="290" font-size="17" fill="#10253A">recover after a viral infection</text>
+
+  <text x="754" y="340" font-size="34" font-weight="bold" fill="#D9774B">Up to 20%</text>
+  <text x="754" y="366" font-size="17" fill="#10253A">recover after head injury</text>
+
+  <line x1="754" y1="392" x2="1116" y2="392" stroke="#D8CFBE" stroke-width="2"/>
+
+  <text x="754" y="426" font-size="20" font-weight="bold" fill="#10253A">Smell training</text>
+  <text x="754" y="456" font-size="17" fill="#10253A">Sniff set scents twice a day, for months.</text>
+  <text x="754" y="482" font-size="17" fill="#10253A">No serious side effects reported,</text>
+  <text x="754" y="508" font-size="17" fill="#10253A">but the studies are mostly weak.</text>
+  <text x="754" y="540" font-size="17" fill="#4E5E6E">Ask a doctor which steps fit you.</text>
+
+  <text x="60" y="596" font-size="17" fill="#4E5E6E">Sources: Laryngoscope 2020 clinic study (482 patients);</text>
+  <text x="60" y="620" font-size="17" fill="#4E5E6E">StatPearls entry on olfactory training.</text>
+</svg>
