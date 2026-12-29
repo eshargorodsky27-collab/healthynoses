@@ -1,5 +1,5 @@
 {
-  "slot": 0,
+  "slot": 1,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -33,7 +33,8 @@
     "Seasonal allergies in kids: signs parents miss",
     "Does oral phenylephrine work for nasal congestion? What clinical trials and the FDA advisory review found about this common over-the-counter decongestant",
     "Chronic sinusitis: when sinus symptoms last 12 weeks or more",
-    "Indoor allergies in winter: dry heat, dust and closed windows"
+    "Indoor allergies in winter: dry heat, dust and closed windows",
+    "Can you develop allergies as an adult? Why seasonal allergies can start in your 30s, 40s or later, including after moving to New Jersey"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -73,11 +74,13 @@
     "openverse:68c3278f-4d59-4b6a-be79-6915eaea3fb9",
     "openverse:d6cac696-d83b-4a3e-8cc3-bf91a3f035a9",
     "openverse:140b16a9-fc83-4563-ac13-dd463eb5d9c6",
-    "openverse:bd337191-e882-440d-b411-3ebd0053002b"
+    "openverse:bd337191-e882-440d-b411-3ebd0053002b",
+    "openverse:72c7d462-ace5-4358-85b8-12c5e7e11e7b",
+    "openverse:b8a03e4b-631d-4ff2-8d9a-71a9e73a4b42"
   ],
   "lastPost": {
-    "date": "2026-12-27",
-    "slug": "indoor-allergies-winter-dry-heat-dust",
-    "topic": "Indoor allergies in winter: dry heat, dust and closed windows"
+    "date": "2026-12-29",
+    "slug": "adult-onset-allergies-why-they-start",
+    "topic": "Can you develop allergies as an adult? Why seasonal allergies can start in your 30s, 40s or later, including after moving to New Jersey"
   }
 }
