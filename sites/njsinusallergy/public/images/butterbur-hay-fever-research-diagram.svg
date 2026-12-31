@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Butterbur for Hay Fever: What Trials and Reviews Found</text>
+  <text x="60" y="112" font-size="20" fill="#5A6455">29 trials, 1,879 people; butterbur in 5 studies</text>
+
+  <rect x="60" y="136" width="1080" height="44" rx="10" fill="#1E2A1A"/>
+  <text x="80" y="164" font-size="17" font-weight="bold" fill="#FFFFFF">Comparison</text>
+  <text x="450" y="164" font-size="17" font-weight="bold" fill="#FFFFFF">Result</text>
+  <text x="1020" y="164" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Certainty</text>
+
+  <rect x="60" y="188" width="1080" height="64" rx="10" fill="#FFFFFF" stroke="#D9D8C6"/>
+  <text x="80" y="214" font-size="17" font-weight="bold" fill="#1E2A1A">Herbs vs placebo</text>
+  <text x="80" y="238" font-size="17" fill="#5A6455">total nasal symptoms</text>
+  <text x="450" y="214" font-size="17" font-weight="bold" fill="#1E2A1A">Small improvement</text>
+  <text x="450" y="238" font-size="17" fill="#5A6455">5 studies, 249 people</text>
+  <rect x="920" y="203" width="200" height="34" rx="17" fill="#C98A12"/>
+  <text x="1020" y="226" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Very low to low</text>
+
+  <rect x="60" y="258" width="1080" height="64" rx="10" fill="#F6F5EE" stroke="#D9D8C6"/>
+  <text x="80" y="284" font-size="17" font-weight="bold" fill="#1E2A1A">Herbs vs placebo</text>
+  <text x="80" y="308" font-size="17" fill="#5A6455">quality of life (RQLQ)</text>
+  <text x="450" y="284" font-size="17" font-weight="bold" fill="#1E2A1A">Better scores</text>
+  <text x="450" y="308" font-size="17" fill="#5A6455">3 studies, 148 people</text>
+  <rect x="920" y="273" width="200" height="34" rx="17" fill="#C98A12"/>
+  <text x="1020" y="296" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Very low to low</text>
+
+  <rect x="60" y="328" width="1080" height="64" rx="10" fill="#FFFFFF" stroke="#D9D8C6"/>
+  <text x="80" y="354" font-size="17" font-weight="bold" fill="#1E2A1A">Herbs vs antihistamine</text>
+  <text x="80" y="378" font-size="17" fill="#5A6455">total nasal symptoms</text>
+  <text x="450" y="354" font-size="17" font-weight="bold" fill="#1E2A1A">No clear difference</text>
+  <text x="450" y="378" font-size="17" fill="#5A6455">2 studies, 149 people</text>
+  <rect x="920" y="343" width="200" height="34" rx="17" fill="#4F7F23"/>
+  <text x="1020" y="366" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Moderate</text>
+
+  <rect x="60" y="398" width="1080" height="64" rx="10" fill="#F6F5EE" stroke="#D9D8C6"/>
+  <text x="80" y="424" font-size="17" font-weight="bold" fill="#1E2A1A">Herbs added to other care</text>
+  <text x="80" y="448" font-size="17" fill="#5A6455">nasal treatment, SNOT-22</text>
+  <text x="450" y="424" font-size="17" font-weight="bold" fill="#1E2A1A">Better scores</text>
+  <text x="450" y="448" font-size="17" fill="#5A6455">2 studies, 124 people</text>
+  <rect x="920" y="413" width="200" height="34" rx="17" fill="#4F7F23"/>
+  <text x="1020" y="436" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Moderate</text>
+
+  <rect x="60" y="480" width="525" height="96" rx="12" fill="#FFFFFF" stroke="#C98A12" stroke-width="2"/>
+  <text x="80" y="508" font-size="17" font-weight="bold" fill="#C98A12">Key limit</text>
+  <text x="80" y="534" font-size="17" fill="#1E2A1A">Numbers pool all single herbs together,</text>
+  <text x="80" y="558" font-size="17" fill="#1E2A1A">not butterbur-only results.</text>
+
+  <rect x="615" y="480" width="525" height="96" rx="12" fill="#FFFFFF" stroke="#4F7F23" stroke-width="2"/>
+  <text x="635" y="508" font-size="17" font-weight="bold" fill="#4F7F23">Safety is unsettled</text>
+  <text x="635" y="534" font-size="17" fill="#1E2A1A">Raw butterbur has compounds that can harm</text>
+  <text x="635" y="558" font-size="17" fill="#1E2A1A">the liver. Long-term safety is not settled.</text>
+
+  <text x="60" y="610" font-size="17" fill="#5A6455">Source: 2024 PLoS One review of single-plant trials</text>
+</svg>

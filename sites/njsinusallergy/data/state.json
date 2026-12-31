@@ -1,5 +1,5 @@
 {
-  "slot": 1,
+  "slot": 2,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -34,7 +34,9 @@
     "Does oral phenylephrine work for nasal congestion? What clinical trials and the FDA advisory review found about this common over-the-counter decongestant",
     "Chronic sinusitis: when sinus symptoms last 12 weeks or more",
     "Indoor allergies in winter: dry heat, dust and closed windows",
-    "Can you develop allergies as an adult? Why seasonal allergies can start in your 30s, 40s or later, including after moving to New Jersey"
+    "Can you develop allergies as an adult? Why seasonal allergies can start in your 30s, 40s or later, including after moving to New Jersey",
+    "Does vitamin D affect allergic rhinitis? What clinical trials and reviews found about vitamin D levels, supplements and hay fever symptoms",
+    "Does butterbur help hay fever? What randomized trials and reviews found about butterbur extract, allergy symptom relief compared with antihistamines, and safety concerns such as product quality and liver risk"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -76,11 +78,13 @@
     "openverse:140b16a9-fc83-4563-ac13-dd463eb5d9c6",
     "openverse:bd337191-e882-440d-b411-3ebd0053002b",
     "openverse:72c7d462-ace5-4358-85b8-12c5e7e11e7b",
-    "openverse:b8a03e4b-631d-4ff2-8d9a-71a9e73a4b42"
+    "openverse:b8a03e4b-631d-4ff2-8d9a-71a9e73a4b42",
+    "openverse:e68cdbf5-6f8e-41e4-89ce-fb7986200185",
+    "openverse:54016cee-66f7-4f8c-aed3-c62235a3e066"
   ],
   "lastPost": {
-    "date": "2026-12-29",
-    "slug": "adult-onset-allergies-why-they-start",
-    "topic": "Can you develop allergies as an adult? Why seasonal allergies can start in your 30s, 40s or later, including after moving to New Jersey"
+    "date": "2026-12-31",
+    "slug": "butterbur-hay-fever-research",
+    "topic": "Does butterbur help hay fever? What randomized trials and reviews found about butterbur extract, allergy symptom relief compared with antihistamines, and safety concerns such as product quality and liver risk"
   }
 }
