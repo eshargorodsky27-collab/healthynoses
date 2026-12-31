@@ -1,5 +1,5 @@
 {
-  "slot": 1,
+  "slot": 2,
   "usedTopics": [
     "How long does a sinus infection last, and when to worry",
     "Saline irrigation for chronic sinusitis: what the trials found",
@@ -32,7 +32,8 @@
     "Wildfire Smoke and Poor Air Quality Days at the Shore: How They Affect Your Sinuses and What Helps",
     "Dust Mites in Humid Shore Homes and Seasonal Rentals: Do They Trigger Sinus Symptoms and What Helps?",
     "Turbinate Reduction for Chronic Nasal Blockage: What the Procedure Involves, Who It Helps and How Recovery Goes",
-    "Losing your sense of smell from sinus disease"
+    "Losing your sense of smell from sinus disease",
+    "Steroid Nasal Sprays for Chronic Sinusitis: What Trials Show About Benefits and Safety"
   ],
   "usedPhotos": [
     "openverse:1440b90a-ee9b-45ea-ba2e-aa2c2795e6a5",
@@ -84,11 +85,13 @@
     "openverse:51286496-1b6e-4018-b818-66d8b16357b6",
     "openverse:ca7eb2fd-4bbb-4ba6-865f-5e705c8ddf05",
     "openverse:492ce81f-0de4-46ca-b7eb-af36bd94c92a",
-    "openverse:0f53850a-2fed-4ca8-81c2-83dd3b843dbe"
+    "openverse:0f53850a-2fed-4ca8-81c2-83dd3b843dbe",
+    "openverse:1ce1ec4a-da7e-4868-9d1e-eb63699d0223",
+    "openverse:c4ca078a-1f98-40e9-8374-c3e763464991"
   ],
   "lastPost": {
-    "date": "2026-12-29",
-    "slug": "loss-of-smell-sinus-disease-guide",
-    "topic": "Losing your sense of smell from sinus disease"
+    "date": "2026-12-31",
+    "slug": "steroid-nasal-sprays-chronic-sinusitis-research",
+    "topic": "Steroid Nasal Sprays for Chronic Sinusitis: What Trials Show About Benefits and Safety"
   }
 }

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Steroid Nasal Sprays for Chronic Sinusitis:</text>
+  <text x="60" y="118" font-size="34" font-weight="bold" fill="#10253A">What Research Shows</text>
+  <text x="60" y="150" font-size="20" fill="#4E5E6E">Three recent papers compared: what each says about sprays</text>
+
+  <!-- header -->
+  <rect x="60" y="168" width="1080" height="38" rx="10" fill="#10253A"/>
+  <text x="84" y="193" font-size="17" font-weight="bold" fill="#FFFFFF">Paper</text>
+  <text x="404" y="193" font-size="17" font-weight="bold" fill="#FFFFFF">What it says about sprays</text>
+  <text x="804" y="193" font-size="17" font-weight="bold" fill="#FFFFFF">Main limit</text>
+
+  <!-- row 1 -->
+  <rect x="60" y="214" width="1080" height="88" rx="12" fill="#FFFFFF"/>
+  <rect x="60" y="214" width="8" height="88" rx="4" fill="#1F7AA3"/>
+  <text x="84" y="248" font-size="19" font-weight="bold" fill="#10253A">Wilcox et al., 2025</text>
+  <text x="84" y="276" font-size="17" fill="#4E5E6E">Overview of sinusitis</text>
+  <text x="404" y="248" font-size="17" fill="#10253A">Sprays reduce inflammation;</text>
+  <text x="404" y="274" font-size="17" fill="#10253A">surgery kept for refractory cases</text>
+  <text x="804" y="248" font-size="17" fill="#10253A">Review, not a trial</text>
+  <text x="804" y="274" font-size="17" fill="#10253A">No numbers on improvement</text>
+
+  <!-- row 2 -->
+  <rect x="60" y="310" width="1080" height="88" rx="12" fill="#FFFFFF"/>
+  <rect x="60" y="310" width="8" height="88" rx="4" fill="#1F7AA3"/>
+  <text x="84" y="344" font-size="19" font-weight="bold" fill="#10253A">Kratchmarov et al., 2025</text>
+  <text x="84" y="372" font-size="17" fill="#4E5E6E">Review of biologics</text>
+  <text x="404" y="337" font-size="17" fill="#10253A">Sprays and surgery sometimes fail</text>
+  <text x="404" y="361" font-size="17" fill="#10253A">to control polyp disease; 3 biologics</text>
+  <text x="404" y="385" font-size="17" fill="#10253A">are now approved for that group</text>
+  <text x="804" y="344" font-size="17" fill="#10253A">Focuses on polyps;</text>
+  <text x="804" y="370" font-size="17" fill="#10253A">an author discloses industry ties</text>
+
+  <!-- row 3 -->
+  <rect x="60" y="406" width="1080" height="88" rx="12" fill="#FFFFFF"/>
+  <rect x="60" y="406" width="8" height="88" rx="4" fill="#D9774B"/>
+  <text x="84" y="440" font-size="19" font-weight="bold" fill="#10253A">Han et al., SYNAPSE, 2021</text>
+  <text x="84" y="468" font-size="17" fill="#4E5E6E">Phase 3 randomised trial</text>
+  <text x="404" y="440" font-size="17" fill="#10253A">Adults with severe, recurring polyps</text>
+  <text x="404" y="466" font-size="17" fill="#10253A">93 centres in 11 countries</text>
+  <text x="804" y="440" font-size="17" font-weight="bold" fill="#D9774B">Tested a biologic,</text>
+  <text x="804" y="466" font-size="17" font-weight="bold" fill="#D9774B">not a spray</text>
+
+  <!-- takeaway -->
+  <rect x="60" y="508" width="1080" height="76" rx="14" fill="#1F7AA3"/>
+  <text x="90" y="540" font-size="20" font-weight="bold" fill="#FFFFFF">No head-to-head spray trial here: these papers show</text>
+  <text x="90" y="568" font-size="20" font-weight="bold" fill="#FFFFFF">where sprays fit, not the benefit for any one person.</text>
+
+  <text x="60" y="618" font-size="17" fill="#4E5E6E">Sources: Wilcox 2025; Kratchmarov 2025; Han 2021 (SYNAPSE)</text>
+</svg>
