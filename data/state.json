@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Dry nose from CPAP machines and how to stay comfortable",
     "New research on indoor humidity and respiratory infections",
@@ -37,7 +37,8 @@
     "Vaping, Smoking and a Dry Nose: How Nicotine and E-Cigarette Vapor Affect Nasal Moisture, Irritation and Nosebleeds",
     "Deviated septum: symptoms and when it matters",
     "Dry Nose After Sinus or Septum Surgery: What's Normal During Healing, What Helps, and When to Call Your Surgeon",
-    "Nasal dilator strips and nasal valve collapse: do external nasal strips actually improve breathing and sleep?"
+    "Nasal dilator strips and nasal valve collapse: do external nasal strips actually improve breathing and sleep?",
+    "Pregnancy and Your Nose: Why Stuffiness, Dryness and Nosebleeds Happen and Which Remedies Are Considered Safe"
   ],
   "usedPhotos": [
     "openverse:501a0cd2-56f7-4944-9b97-6f9a44eb71fa",
@@ -78,11 +79,13 @@
     "openverse:f8deb761-5dfc-44b5-9d9b-47cdbda40b69",
     "openverse:99caf3fc-05cc-4d9e-bfdc-e3f60c4ef90e",
     "openverse:7e7d6324-a04c-4e41-98ce-0aff92c33d3f",
-    "openverse:25db82c7-4e4b-433a-8184-5317cda3cd94"
+    "openverse:25db82c7-4e4b-433a-8184-5317cda3cd94",
+    "openverse:25cd0680-e145-41e1-914d-86a7d030707c",
+    "openverse:a9c8c428-d0ca-46ab-801b-4d2199ba0389"
   ],
   "lastPost": {
-    "date": "2026-12-29",
-    "slug": "nasal-strips-nasal-valve-collapse-studies",
-    "topic": "Nasal dilator strips and nasal valve collapse: do external nasal strips actually improve breathing and sleep?"
+    "date": "2026-12-31",
+    "slug": "pregnancy-stuffy-nose-nosebleeds-remedies",
+    "topic": "Pregnancy and Your Nose: Why Stuffiness, Dryness and Nosebleeds Happen and Which Remedies Are Considered Safe"
   }
 }
