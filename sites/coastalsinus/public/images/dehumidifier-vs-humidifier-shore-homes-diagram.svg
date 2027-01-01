@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#E9E2D4"/>
+
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#10253A">Dehumidifier vs Humidifier for Shore Homes</text>
+  <text x="60" y="110" font-size="20" fill="#4E5E6E">Let a $10-$15 hygrometer pick the device, not a guess</text>
+
+  <text x="60" y="146" font-size="17" fill="#4E5E6E">Indoor relative humidity</text>
+
+  <!-- scale -->
+  <rect x="60" y="156" width="324" height="56" fill="#D9774B"/>
+  <rect x="384" y="156" width="216" height="56" fill="#F5F0E7"/>
+  <rect x="600" y="156" width="108" height="56" fill="#D8CFBE"/>
+  <rect x="708" y="156" width="432" height="56" fill="#1F7AA3"/>
+  <rect x="60" y="156" width="1080" height="56" rx="0" fill="none" stroke="#10253A" stroke-width="2"/>
+
+  <text x="222" y="191" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Too dry: humidifier</text>
+  <text x="492" y="191" font-size="18" font-weight="bold" fill="#10253A" text-anchor="middle">Neither (aim 40-50%)</text>
+  <text x="654" y="191" font-size="18" font-weight="bold" fill="#10253A" text-anchor="middle">Watch</text>
+  <text x="924" y="191" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Too damp: dehumidifier</text>
+
+  <g stroke="#10253A" stroke-width="2">
+    <line x1="60" y1="212" x2="60" y2="222"/>
+    <line x1="384" y1="212" x2="384" y2="222"/>
+    <line x1="600" y1="212" x2="600" y2="222"/>
+    <line x1="708" y1="212" x2="708" y2="222"/>
+    <line x1="1140" y1="212" x2="1140" y2="222"/>
+  </g>
+  <g font-size="17" fill="#10253A" text-anchor="middle">
+    <text x="70" y="244">0%</text>
+    <text x="384" y="244">30%</text>
+    <text x="600" y="244">50%</text>
+    <text x="708" y="244">60%</text>
+    <text x="1128" y="244">100%</text>
+  </g>
+
+  <!-- card 1 -->
+  <rect x="60" y="270" width="344" height="256" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="84" y="288" width="56" height="8" rx="4" fill="#D9774B"/>
+  <text x="84" y="330" font-size="24" font-weight="bold" fill="#10253A">Humidifier</text>
+  <text x="84" y="372" font-size="30" font-weight="bold" fill="#D9774B">Below 30%</text>
+  <text x="84" y="418" font-size="17" fill="#10253A">Dry, scratchy nose, static shocks</text>
+  <text x="84" y="448" font-size="17" fill="#10253A">Typical: December to March</text>
+  <text x="84" y="478" font-size="17" fill="#10253A">Forced-air heat dries the air</text>
+  <text x="84" y="508" font-size="17" fill="#10253A">Stop before the room hits 50%</text>
+
+  <!-- card 2 -->
+  <rect x="428" y="270" width="344" height="256" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="452" y="288" width="56" height="8" rx="4" fill="#1F7AA3"/>
+  <text x="452" y="330" font-size="24" font-weight="bold" fill="#10253A">Dehumidifier</text>
+  <text x="452" y="372" font-size="30" font-weight="bold" fill="#1F7AA3">Above 60%</text>
+  <text x="452" y="418" font-size="17" fill="#10253A">Musty smell, window condensation</text>
+  <text x="452" y="448" font-size="17" fill="#10253A">Typical: June to September</text>
+  <text x="452" y="478" font-size="17" fill="#10253A">Common after storms</text>
+  <text x="452" y="508" font-size="17" fill="#10253A">Set it to 45% to 50%</text>
+
+  <!-- card 3 -->
+  <rect x="796" y="270" width="344" height="256" rx="16" fill="#FFFFFF" stroke="#D8CFBE" stroke-width="2"/>
+  <rect x="820" y="288" width="56" height="8" rx="4" fill="#10253A"/>
+  <text x="820" y="330" font-size="24" font-weight="bold" fill="#10253A">Keep humidifiers clean</text>
+  <text x="820" y="372" font-size="30" font-weight="bold" fill="#10253A">Daily + every 3 days</text>
+  <text x="820" y="418" font-size="17" fill="#10253A">Empty, rinse and dry daily</text>
+  <text x="820" y="448" font-size="17" fill="#10253A">Disinfect about every 3 days</text>
+  <text x="820" y="478" font-size="17" fill="#10253A">Dirty units can spray what grows</text>
+  <text x="820" y="508" font-size="17" fill="#10253A">in them into the air</text>
+
+  <!-- source -->
+  <line x1="60" y1="556" x2="1140" y2="556" stroke="#D8CFBE" stroke-width="2"/>
+  <text x="60" y="584" font-size="17" fill="#4E5E6E">Source: 2026 Environmental Research study of 771 homes.</text>
+  <text x="60" y="608" font-size="17" fill="#4E5E6E">Mold or mildew linked to more diverse dust microbes;</text>
+  <text x="640" y="608" font-size="17" fill="#4E5E6E">sinus symptoms were not measured.</text>
+</svg>
