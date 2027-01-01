@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Helvetica Neue, Arial, sans-serif">
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#ECEBDF"/>
+
+  <text x="60" y="78" font-size="34" font-weight="bold" fill="#1E2A1A">Rebound Congestion From Nasal Spray:</text>
+  <text x="60" y="118" font-size="34" font-weight="bold" fill="#1E2A1A">How Long Is Too Long?</text>
+  <text x="60" y="152" font-size="20" fill="#5A6455">Days of decongestant spray use vs. what studies found</text>
+
+  <!-- Row 1 -->
+  <text x="100" y="205" font-size="17" font-weight="bold" fill="#1E2A1A">Many US oxymetazoline labels: stop after 3 days</text>
+  <rect x="100" y="214" width="1000" height="26" fill="#F6F5EE" stroke="#D9D8C6"/>
+  <rect x="100" y="214" width="107" height="26" fill="#4F7F23"/>
+  <text x="112" y="233" font-size="17" font-weight="bold" fill="#FFFFFF">3 days</text>
+
+  <!-- Row 2 -->
+  <text x="100" y="277" font-size="17" font-weight="bold" fill="#1E2A1A">Oxymetazoline: no evidence of rebound at 7 days</text>
+  <rect x="100" y="286" width="1000" height="26" fill="#F6F5EE" stroke="#D9D8C6"/>
+  <rect x="100" y="286" width="107" height="26" fill="#4F7F23"/>
+  <rect x="207" y="286" width="143" height="26" fill="#C98A12"/>
+  <text x="112" y="305" font-size="17" font-weight="bold" fill="#FFFFFF">7 days</text>
+
+  <!-- Row 3 -->
+  <text x="100" y="349" font-size="17" font-weight="bold" fill="#1E2A1A">Xylometazoline: no evidence of rebound at 10 days</text>
+  <rect x="100" y="358" width="1000" height="26" fill="#F6F5EE" stroke="#D9D8C6"/>
+  <rect x="100" y="358" width="107" height="26" fill="#4F7F23"/>
+  <rect x="207" y="358" width="250" height="26" fill="#C98A12"/>
+  <text x="112" y="377" font-size="17" font-weight="bold" fill="#FFFFFF">10 days</text>
+
+  <!-- Row 4 -->
+  <text x="100" y="421" font-size="17" font-weight="bold" fill="#1E2A1A">Oxymetazoline at label dosing: none up to 4 weeks</text>
+  <rect x="100" y="430" width="1000" height="26" fill="#F6F5EE" stroke="#D9D8C6"/>
+  <rect x="100" y="430" width="107" height="26" fill="#4F7F23"/>
+  <rect x="207" y="430" width="893" height="26" fill="#C98A12"/>
+  <text x="112" y="449" font-size="17" font-weight="bold" fill="#FFFFFF">28 days</text>
+
+  <!-- Axis -->
+  <line x1="100" y1="472" x2="1100" y2="472" stroke="#5A6455" stroke-width="2"/>
+  <line x1="100" y1="472" x2="100" y2="480" stroke="#5A6455" stroke-width="2"/>
+  <line x1="207" y1="472" x2="207" y2="480" stroke="#5A6455" stroke-width="2"/>
+  <line x1="350" y1="472" x2="350" y2="480" stroke="#5A6455" stroke-width="2"/>
+  <line x1="457" y1="472" x2="457" y2="480" stroke="#5A6455" stroke-width="2"/>
+  <line x1="1100" y1="472" x2="1100" y2="480" stroke="#5A6455" stroke-width="2"/>
+  <text x="100" y="501" font-size="17" fill="#5A6455" text-anchor="middle">0</text>
+  <text x="207" y="501" font-size="17" fill="#5A6455" text-anchor="middle">3</text>
+  <text x="350" y="501" font-size="17" fill="#5A6455" text-anchor="middle">7</text>
+  <text x="457" y="501" font-size="17" fill="#5A6455" text-anchor="middle">10</text>
+  <text x="1100" y="501" font-size="17" fill="#5A6455" text-anchor="middle">28 days</text>
+
+  <!-- Legend -->
+  <rect x="100" y="524" width="18" height="18" fill="#4F7F23"/>
+  <text x="128" y="540" font-size="17" fill="#1E2A1A">Within the label limit</text>
+  <rect x="380" y="524" width="18" height="18" fill="#C98A12"/>
+  <text x="408" y="540" font-size="17" fill="#1E2A1A">Past the label: risk is less certain</text>
+
+  <!-- Takeaway -->
+  <text x="100" y="578" font-size="17" font-weight="bold" fill="#4F7F23">If stuck in the cycle: stop the spray, ask about a steroid spray</text>
+
+  <text x="60" y="614" font-size="17" fill="#5A6455">Source: 2026 J Pharm Pract review of 18 articles; label limit per many US labels</text>
+</svg>

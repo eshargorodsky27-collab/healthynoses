@@ -1,5 +1,5 @@
 {
-  "slot": 2,
+  "slot": 3,
   "usedTopics": [
     "Ragweed season in New Jersey: when it peaks and how to get through it",
     "Research on longer pollen seasons in the United States",
@@ -36,7 +36,8 @@
     "Indoor allergies in winter: dry heat, dust and closed windows",
     "Can you develop allergies as an adult? Why seasonal allergies can start in your 30s, 40s or later, including after moving to New Jersey",
     "Does vitamin D affect allergic rhinitis? What clinical trials and reviews found about vitamin D levels, supplements and hay fever symptoms",
-    "Does butterbur help hay fever? What randomized trials and reviews found about butterbur extract, allergy symptom relief compared with antihistamines, and safety concerns such as product quality and liver risk"
+    "Does butterbur help hay fever? What randomized trials and reviews found about butterbur extract, allergy symptom relief compared with antihistamines, and safety concerns such as product quality and liver risk",
+    "Decongestant nasal spray rebound congestion (rhinitis medicamentosa): why sprays like oxymetazoline can make a stuffy nose worse after a few days, how long is too long, and how to stop safely"
   ],
   "usedPhotos": [
     "openverse:ac01745d-6c98-4395-89ef-673197c5a1d1",
@@ -80,11 +81,13 @@
     "openverse:72c7d462-ace5-4358-85b8-12c5e7e11e7b",
     "openverse:b8a03e4b-631d-4ff2-8d9a-71a9e73a4b42",
     "openverse:e68cdbf5-6f8e-41e4-89ce-fb7986200185",
-    "openverse:54016cee-66f7-4f8c-aed3-c62235a3e066"
+    "openverse:54016cee-66f7-4f8c-aed3-c62235a3e066",
+    "openverse:fa1cbcc7-536b-49b0-8762-d6fe958991db",
+    "openverse:3e7da5df-3bb1-49e5-b5fc-5db47d294d0c"
   ],
   "lastPost": {
-    "date": "2026-12-31",
-    "slug": "butterbur-hay-fever-research",
-    "topic": "Does butterbur help hay fever? What randomized trials and reviews found about butterbur extract, allergy symptom relief compared with antihistamines, and safety concerns such as product quality and liver risk"
+    "date": "2027-01-01",
+    "slug": "rebound-congestion-nasal-spray-guide",
+    "topic": "Decongestant nasal spray rebound congestion (rhinitis medicamentosa): why sprays like oxymetazoline can make a stuffy nose worse after a few days, how long is too long, and how to stop safely"
   }
 }
